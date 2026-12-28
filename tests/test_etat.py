@@ -62,18 +62,14 @@ class TestEtat(unittest.TestCase):
 
     def test_detecteurs_v2(self):
         md = (
-            "<!-- p. 1 -->\n"
-            "<!-- pied-page: Page 1 -->\n\n"
+            "<!-- p. 1 -->\n\n"
             "# Chapitre\n\n"
             "### Saut de niveau\n\n"
-            '<!-- tableau id=p001-t01 pages=1 unite="(en M€)" -->\n'
+            "<!-- tableau id=p001-t01 pages=1 -->\n"
             "Légende libre\n\n"
             "| A | B |\n| --- | --- |\n| x | 1 |\n"
             "<!-- /tableau -->\n\n"
             "Source : INSEE.\n\n"
-            "<!-- champs id=p001-c01 -->\n"
-            "- **Objectif :** Aider\n"
-            "<!-- /champs -->\n\n"
             "[^1]: première note\n\n"
             "[^1]: doublon sur la page 1\n"
         )
@@ -82,12 +78,9 @@ class TestEtat(unittest.TestCase):
         self.assertEqual(
             controles,
             {
-                "pied-page-obsolete",
                 "saut-niveau-titre",
-                "tableau-attribut-obsolete",
                 "tableau-texte-non-type",
                 "pied-de-tableau-hors-bloc",
-                "champs-sans-deux-points",
                 "note-en-double-page",
             },
         )

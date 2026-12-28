@@ -80,18 +80,17 @@ class TestFormatMarkdown(unittest.TestCase):
         )
         self.assertEqual([r.get("ligne") for r in t["rangees"]], [1, 2, None, None])
 
-    def test_compatibilite_v1(self):
-        v1 = (
+    def test_texte_libre_tolere_hors_strict(self):
+        md = (
             ENTETE
-            + "---\n\n<!-- p. 12 -->\n<!-- pied-page: Page 12 -->\n\n"
-            + '<!-- tableau id=p012-t1 pages=12 unite="(en euros)" -->\n'
+            + "---\n\n<!-- p. 12 -->\n\n"
+            + "<!-- tableau id=p012-t1 pages=12 -->\n"
             + "Récapitulation\n\n| A | B |\n| --- | --- |\n| x | 1 |\n\n(*) Note libre.\n<!-- /tableau -->\n"
         )
-        _, blocs = fmt.lire(v1)
-        self.assertEqual([b["type"] for b in blocs], ["pied-page", "paragraphe", "tableau", "paragraphe"])
-        self.assertEqual(blocs[1]["legende_de"], "p012-t1")
-        self.assertEqual(blocs[2]["tableau"]["unite"], "(en euros)")
-        self.assertEqual(blocs[3]["note_de"], "p012-t1")
+        _, blocs = fmt.lire(md)
+        self.assertEqual([b["type"] for b in blocs], ["paragraphe", "tableau", "paragraphe"])
+        self.assertEqual(blocs[0]["legende_de"], "p012-t1")
+        self.assertEqual(blocs[2]["note_de"], "p012-t1")
 
     def test_figure_et_encadre_et_champs(self):
         doc = fmt.ecrire_document(
@@ -239,25 +238,25 @@ class TestFormatMarkdown(unittest.TestCase):
 
     def test_refus_v2(self):
         grille = "| A | B |\n| --- | --- |\n| 1 | 2 |\n"
-        # Champs fermés (toujours vérifiés)
+        # Règles v2 toujours vérifiées (même hors strict)
         self.refus("<!-- tableau id=t1 -->\n- **Inconnu** : x\n\n" + grille + "<!-- /tableau -->", "champ inconnu")
         self.refus("<!-- tableau id=t1 -->\n- **Source** : x\n\n" + grille + "<!-- /tableau -->", "mal placé")
         self.refus("<!-- tableau id=t1 -->\n" + grille + "\n- **Titre** : x\n<!-- /tableau -->", "mal placé")
         self.refus("<!-- tableau id=t1 -->\n" + grille + "\n- **Source** : a\n- **Source** : b\n<!-- /tableau -->", "répété")
-        self.refus('<!-- tableau id=t1 unite="M€" -->\n- **Unité** : M€\n\n' + grille + "<!-- /tableau -->", "déjà donné en attribut")
+        self.refus('<!-- tableau id=t1 unite="M€" -->\n' + grille + "<!-- /tableau -->", "attribut inconnu")
+        self.refus('<!-- tableau id=t1 titre="T" -->\n' + grille + "<!-- /tableau -->", "attribut inconnu")
+        self.refus("<!-- p. 1 -->\n<!-- pied-page: 1 -->\n", "commentaire inconnu")
+        self.refus("<!-- champs id=c1 -->\n- **Clé** sans deux points\n<!-- /champs -->", "« - **Libellé** : valeur »")
         self.refus("<!-- figure id=f1 -->\nTexte libre\n<!-- /figure -->", "texte libre dans figure")
         self.refus("<!-- figure id=f1 -->\n- **Source** : A\n- **Titre** : B\n<!-- /figure -->", "mal placé")
         self.refus("<!-- encadre id=e1 -->\n<!-- encadre id=e2 -->\nx\n<!-- /encadre -->\n<!-- /encadre -->", "dans un encadré")
         self.refus("<!-- encadre id=e1 -->\n<!-- tableau id=e1 -->\n" + grille + "<!-- /tableau -->\n<!-- /encadre -->", "id déjà employé")
-        # Mode strict v2
+        # Mode strict v2 (écarts restants suivis dans etat/)
         self.refus("<!-- tableau id=t1 -->\nLégende libre\n\n" + grille + "<!-- /tableau -->", "texte libre dans tableau", strict=True)
-        self.refus('<!-- tableau id=t1 unite="M€" -->\n' + grille + "<!-- /tableau -->", "obsolète en v2", strict=True)
-        self.refus("<!-- p. 1 -->\n<!-- pied-page: 1 -->\n", "pied-page est obsolète", strict=True)
         self.refus("<!-- p. 1 -->\n\n[^1]: a\n\n[^1]: b\n", "déjà définie sur la page 1", strict=True)
         # Même numéro de note sur deux pages distinctes : autorisé en strict
         fmt.lire(ENTETE + "---\n\n<!-- p. 1 -->\n\n[^1]: a\n\n<!-- p. 2 -->\n\n[^1]: b\n", strict=True)
         self.refus("# Titre\n\n### Saut\n", "saut de niveau", strict=True)
-        self.refus("<!-- champs id=c1 -->\n- **Clé** sans deux points\n<!-- /champs -->", "« - **Libellé** : valeur »", strict=True)
 
 
 if __name__ == "__main__":

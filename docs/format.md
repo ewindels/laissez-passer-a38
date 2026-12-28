@@ -168,7 +168,7 @@ Les blocs se séparent par une ligne vide. Dans l'ordre du document :
 | Bloc | Écriture | Règle |
 | --- | --- | --- |
 | Page | `<!-- p. 12 -->` | Avant le premier bloc de chaque page. Numéro de page du PDF. |
-| Titre courant | `<!-- entete-page: Programme 178 -->` | Juste après le marqueur de page, **uniquement** s'il porte un contexte absent du flux (mission, programme de la page). Le chrome répétitif (numéro de page, titre du rapport, URL, pieds de page) est omis. Pas de `--` dans le texte. (`<!-- pied-page: … -->` est obsolète en v2.) |
+| Titre courant | `<!-- entete-page: Programme 178 -->` | Juste après le marqueur de page, **uniquement** s'il porte un contexte absent du flux (mission, programme de la page). Le chrome répétitif (numéro de page, titre du rapport, URL, pieds de page) est omis. Pas de `--` dans le texte. |
 | Titre | `## Texte` | De `#` à `######`. Réservé **exclusivement au plan logique** du document (ni page de couverture redondante avec l'en-tête YAML, ni titre de tableau, figure ou encadré). Le niveau est continu (pas de saut de `#` à `###`). Une source qui a plus de six niveaux de titre fond les niveaux en trop dans le sixième (section 9). |
 | Paragraphe | lignes de texte | Les lignes d'un paragraphe se suivent sans ligne vide. Les artefacts purement mécaniques (césures de fin de ligne, lettrines) sont recollés. Une ligne qui commencerait comme un autre bloc (`#`, `- `, `\|`, `<!--`, `[^`, `1. `, `> `, `\`) s'échappe par `\`. |
 | Liste | `- texte` | Un élément par ligne. Les puces typographiques du PDF (`●`, `❑`, `▪`, `➢`) se convertissent en `- `. |
@@ -176,7 +176,7 @@ Les blocs se séparent par une ligne vide. Dans l'ordre du document :
 | Tableau | région `<!-- tableau … -->` … `<!-- /tableau -->` | Section 5. |
 | Figure / Graphique | région `<!-- figure … -->` … `<!-- /figure -->` | Section 5.7. |
 | Encadré | région `<!-- encadre … -->` … `<!-- /encadre -->` | Section 5.8. |
-| Champs (fiche) | région `<!-- champs id=… [pages=…] -->` … `<!-- /champs -->` | Une ligne par champ : `- **Libellé** : valeur` (l'ancienne forme `- **Libellé** valeur` reste lue en compatibilité). `id` obligatoire, unique dans le document (même espace que tableaux, figures et encadrés, section 7). |
+| Champs (fiche) | région `<!-- champs id=… [pages=…] -->` … `<!-- /champs -->` | Une ligne par champ : `- **Libellé** : valeur`. `id` obligatoire, unique dans le document (même espace que tableaux, figures et encadrés, section 7). |
 | Sommaire | région `<!-- sommaire -->` … `<!-- /sommaire -->` | `- Titre — p. 12`, deux espaces de retrait par niveau. Conservé en tête de document (fusionné en un seul bloc s'il s'étale sur plusieurs pages) : sert de table d'orientation et de contrôle croisé avec les titres `#`. |
 
 Tout autre commentaire HTML est refusé. La provenance d'un passage est sa page et le titre sous lequel il est ;
@@ -237,10 +237,6 @@ Les attributs de `<!-- tableau … -->` sont **strictement techniques** :
 | `pages` | `12` ou `12-13` : les pages du PDF où le tableau est imprimé. |
 | `feuille`, `plage` | Pour un tableur, à la place de `pages` : le nom de l'onglet et la plage (`A3:H469`). |
 | `lignes` | Quand une rangée imprime plusieurs lignes de montants : les termes de la légende qui dit le sens de chaque ligne, tels qu'imprimés et dans l'ordre, séparés par `\|` (`lignes="Prévision LFI 2025\|Consommation 2025"`, `lignes="2026\|2027\|2028"`). Voir section 5.5. |
-
-Les anciens attributs v1 `unite` et `titre` sont **obsolètes** (remplacés par les champs `- **Unité** : …` et
-`- **Titre** : …` dans le corps de la région) : ils restent lus en compatibilité sur le corpus v1, refusés en
-mode `--strict`, et ne peuvent pas être combinés avec le champ correspondant.
 
 Tout autre attribut est refusé. Une valeur s'écrit entre guillemets dès qu'elle a une espace (`&quot;` pour un
 guillemet).
@@ -417,16 +413,15 @@ change (tous, si elle change le lecteur), et les en-têtes de tout le corpus.
   l'année n'est pas le millésime, une relation ou un identifiant inconnus, un erratum incomplet ; une grille hors
   d'une région, une région non fermée, un attribut inconnu, un `id` de bloc absent ou employé deux fois, `pages`
   mal formé ou avec `feuille` ; dans `tableau` ou `figure`, un champ inconnu, mal placé (avant/après la grille) ou
-  répété (hors `Note`), ou un attribut obsolète `unite`/`titre` combiné avec son champ ; dans `figure`, du texte
-  libre hors champ connu ; une rangée qui n'a pas le nombre de cellules de l'en-tête, une rangée de séparation mal
-  formée, un niveau qui saute, un `+` sans rangée au-dessus ; avec `lignes`, moins de deux termes ou un terme
+  répété (hors `Note`) ; dans `figure`, du texte libre hors champ connu ; dans `champs`, une ligne qui ne suit pas
+  `- **Libellé** : valeur` ; une rangée qui n'a pas le nombre de cellules de l'en-tête, une rangée de séparation
+  mal formée, un niveau qui saute, un `+` sans rangée au-dessus ; avec `lignes`, moins de deux termes ou un terme
   répété, aucune colonne des termes, une ligne à montants sans terme dans une rangée de plusieurs lignes, des
   termes hors d'ordre ou répétés dans une rangée ; un commentaire inconnu ; un caractère de contrôle (sauf la
   tabulation), qui n'est que du bruit d'extraction.
 - **En mode strict** (`python3 -m outils.verifier --strict …`, soit `lire(texte, strict=True)`), `lire` refuse en
-  outre les formes v1 obsolètes : texte libre non rattaché à un champ connu dans `<!-- tableau -->`, attributs
-  `unite`/`titre` sur `<!-- tableau -->`, `<!-- pied-page: … -->`, définitions `[^n]:` en doublon sur une même
-  page, et sauts de niveau dans les titres `#`.
+  outre les écarts restants suivis dans `etat/` : texte libre non rattaché à un champ connu dans `<!-- tableau -->`,
+  définitions `[^n]:` en doublon sur une même page, et sauts de niveau dans les titres `#`.
 - **Dans le corpus** : un fichier qui ne porte pas le nom de son `id` ou n'est pas rangé selon la section 2.2 ;
   un `id` employé deux fois ; une série dans plusieurs dossiers, ou un dossier qui mêle plusieurs séries ; deux
   éditions d'une série au même millésime ; une relation vers un `id` qui n'existe pas.
