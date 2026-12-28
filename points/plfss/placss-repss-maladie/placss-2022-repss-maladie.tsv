@@ -1,0 +1,25 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p130-t386	*	*			statut:realisation
+p130-t386	*	1			exercice:2015
+p130-t386	*	2			exercice:2016
+p130-t386	*	3			exercice:2017
+p130-t386	*	4			exercice:2018
+p130-t386	*	5			exercice:2019
+p130-t386	0	*			grandeur:part-de-la-population territoire:territoires-de-vie-sante-sous-denses unite:pourcentage
+p130-t386	1	*			grandeur:accessibilite-potentielle-localisee territoire:territoires-de-vie-sante-sous-denses unite:consultation-par-an-et-par-habitant
+p130-t386	2	*			grandeur:accessibilite-potentielle-localisee unite:consultation-par-an-et-par-habitant
+p130-t386	0	1	6.6		
+p130-t386	0	2	8.2		
+p130-t386	0	3	11.3		
+p130-t386	0	4	13.4		
+p130-t386	0	5	15.1		
+p130-t386	1	1	2.2		
+p130-t386	1	2	2.2		
+p130-t386	1	3	2.2		
+p130-t386	1	4	2.1		
+p130-t386	1	5	2.1		
+p130-t386	2	1	3.8		
+p130-t386	2	2	3.7		
+p130-t386	2	3	3.6		
+p130-t386	2	4	3.5		
+p130-t386	2	5	3.5		

@@ -1,0 +1,203 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p130-t434	*	*			exercice:2021 statut:realisation temps-de-travail:temps-complet
+p130-t434	*	1			employeur:fonction-publique-de-l-etat-hors-enseignants
+p130-t434	*	2			employeur:fonction-publique-territoriale
+p130-t434	*	3			employeur:fonction-publique-hospitaliere
+p130-t434	*	4			employeur:fonction-publique-hors-enseignants
+p130-t434	*	5			employeur:secteur-prive
+p130-t434	0	*			grandeur:duree-annuelle-du-travail unite:heure
+p130-t434	1	*			grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
+p130-t434	2	*			grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p130-t434	3	*			grandeur:jours-de-conges unite:jour
+p130-t434	0	1	1661		
+p130-t434	0	2	1579		
+p130-t434	0	3	1605		
+p130-t434	0	4	1612		
+p130-t434	0	5	1662		
+p130-t434	1	1	40.3		
+p130-t434	1	2	38.2		
+p130-t434	1	3	38.7		
+p130-t434	1	4	39		
+p130-t434	1	5	38.9		
+p130-t434	2	1	90.5		
+p130-t434	2	2	47.6		
+p130-t434	2	3	80.6		
+p130-t434	2	4	70.2		
+p130-t434	2	5	56.8		
+p130-t434	3	1	40.8		
+p130-t434	3	2	32.3		
+p130-t434	3	3	30.6		
+p130-t434	3	4	34.7		
+p130-t434	3	5	26.8		
+p133-t135	*	*			exercice:2021 statut:realisation temps-de-travail:temps-complet
+p133-t135	*	1			employeur:fonction-publique-hors-enseignants population:hommes
+p133-t135	*	2			employeur:fonction-publique-hors-enseignants population:femmes
+p133-t135	*	3			employeur:fonction-publique-hors-enseignants
+p133-t135	*	4			employeur:secteur-prive population:hommes
+p133-t135	*	5			employeur:secteur-prive population:femmes
+p133-t135	*	6			employeur:secteur-prive
+p133-t135	0	*			grandeur:duree-annuelle-du-travail unite:heure
+p133-t135	1	*			grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
+p133-t135	2	*			grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p133-t135	3	*			grandeur:jours-de-conges unite:jour
+p133-t135	0	1	1666		
+p133-t135	0	2	1574		
+p133-t135	0	3	1612		
+p133-t135	0	4	1706		
+p133-t135	0	5	1595		
+p133-t135	0	6	1662		
+p133-t135	1	1	39.5		
+p133-t135	1	2	38.7		
+p133-t135	1	3	39		
+p133-t135	1	4	39.5		
+p133-t135	1	5	38		
+p133-t135	1	6	38.9		
+p133-t135	2	1	85.5		
+p133-t135	2	2	59.3		
+p133-t135	2	3	70.2		
+p133-t135	2	4	61.6		
+p133-t135	2	5	49.6		
+p133-t135	2	6	56.8		
+p133-t135	3	1	36.3		
+p133-t135	3	2	33.5		
+p133-t135	3	3	34.7		
+p133-t135	3	4	26.9		
+p133-t135	3	5	26.7		
+p133-t135	3	6	26.8		
+p133-t310	*	*			exercice:2021 statut:realisation temps-de-travail:temps-complet
+p133-t310	*	1			employeur:fonction-publique-de-l-etat-hors-enseignants population:hommes
+p133-t310	*	2			employeur:fonction-publique-de-l-etat-hors-enseignants population:femmes
+p133-t310	*	3			employeur:fonction-publique-territoriale population:hommes
+p133-t310	*	4			employeur:fonction-publique-territoriale population:femmes
+p133-t310	*	5			employeur:fonction-publique-hospitaliere population:hommes
+p133-t310	*	6			employeur:fonction-publique-hospitaliere population:femmes
+p133-t310	0	*			grandeur:duree-annuelle-du-travail unite:heure
+p133-t310	1	*			grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
+p133-t310	2	*			grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p133-t310	3	*			grandeur:jours-de-conges unite:jour
+p133-t310	0	1	1717		
+p133-t310	0	2	1592		
+p133-t310	0	3	1594		
+p133-t310	0	4	1567		
+p133-t310	0	5	1725		
+p133-t310	0	6	1569		
+p133-t310	1	1	40.9		
+p133-t310	1	2	39.6		
+p133-t310	1	3	37.6		
+p133-t310	1	4	38.6		
+p133-t310	1	5	40.4		
+p133-t310	1	6	38.1		
+p133-t310	2	1	106.2		
+p133-t310	2	2	71.2		
+p133-t310	2	3	56.5		
+p133-t310	2	4	41.1		
+p133-t310	2	5	108.2		
+p133-t310	2	6	72.4		
+p133-t310	3	1	41.5		
+p133-t310	3	2	39.8		
+p133-t310	3	3	31.4		
+p133-t310	3	4	33		
+p133-t310	3	5	34.3		
+p133-t310	3	6	29.5		
+p134-t135	*	*			employeur:fonction-publique-hors-enseignants exercice:2021 statut:realisation temps-de-travail:temps-complet
+p134-t135	*	1			population:cadres-et-professions-intellectuelles-superieures
+p134-t135	*	2			population:professions-intermediaires
+p134-t135	*	3			population:employes-et-ouvriers
+p134-t135	0	*			grandeur:duree-annuelle-du-travail unite:heure
+p134-t135	1	*			grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
+p134-t135	2	*			grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p134-t135	3	*			grandeur:jours-de-conges unite:jour
+p134-t135	0	1	1800		
+p134-t135	0	2	1547		
+p134-t135	0	3	1582		
+p134-t135	0	4	1612		
+p134-t135	1	1	42.6		
+p134-t135	1	2	38		
+p134-t135	1	3	38.3		
+p134-t135	1	4	39		
+p134-t135	2	1	128.6		
+p134-t135	2	2	69		
+p134-t135	2	3	48.2		
+p134-t135	2	4	70.2		
+p134-t135	3	1	37.7		
+p134-t135	3	2	37.4		
+p134-t135	3	3	31.6		
+p134-t135	3	4	34.7		
+p134-t434	*	*			employeur:fonction-publique-hors-enseignants exercice:2021 statut:realisation
+p134-t434	*	1			grandeur:duree-annuelle-du-travail temps-de-travail:temps-complet unite:heure
+p134-t434	*	2			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-complet unite:heure
+p134-t434	*	3			grandeur:nombre-moyen-d-heures-supplementaires temps-de-travail:temps-complet unite:heure
+p134-t434	*	4			grandeur:jours-de-conges temps-de-travail:temps-complet unite:jour
+p134-t434	*	5			grandeur:part-des-effectifs unite:pourcentage
+p134-t434	0	*			population:cadres-administratifs-et-techniques
+p134-t434	1	*			population:professions-intermediaires-de-la-sante-et-du-travail-social
+p134-t434	2	*			population:professions-intermediaires-de-l-administration-et-de-la-securite
+p134-t434	3	*			population:employes-administratifs
+p134-t434	4	*			population:agents-de-service
+p134-t434	5	*			population:aides-soignants-et-assimiles
+p134-t434	6	*			population:policiers-militaires-et-pompiers
+p134-t434	7	*			population:ouvriers
+p134-t434	0	1	1756		
+p134-t434	0	2	41.5		
+p134-t434	0	3	137.8		
+p134-t434	0	4	36.8		
+p134-t434	0	5	12		
+p134-t434	1	1	1544		
+p134-t434	1	2	37.8		
+p134-t434	1	3	80.2		
+p134-t434	1	4	32.4		
+p134-t434	1	5	13		
+p134-t434	2	1	1595		
+p134-t434	2	2	38.5		
+p134-t434	2	3	68.2		
+p134-t434	2	4	39.5		
+p134-t434	2	5	10		
+p134-t434	3	1	1511		
+p134-t434	3	2	36.9		
+p134-t434	3	3	36.7		
+p134-t434	3	4	30.8		
+p134-t434	3	5	13		
+p134-t434	4	1	1466		
+p134-t434	4	2	36.8		
+p134-t434	4	3	25.2		
+p134-t434	4	4	34.2		
+p134-t434	4	5	9		
+p134-t434	5	1	1406		
+p134-t434	5	2	36.3		
+p134-t434	5	3	49.2		
+p134-t434	5	4	31.2		
+p134-t434	5	5	11		
+p134-t434	6	1	1784		
+p134-t434	6	2	41.5		
+p134-t434	6	3	115.6		
+p134-t434	6	4	36.9		
+p134-t434	6	5	8		
+p134-t434	7	1	1548		
+p134-t434	7	2	36.6		
+p134-t434	7	3	29.3		
+p134-t434	7	4	28.4		
+p134-t434	7	5	9		
+p135-t240	*	*			employeur:fonction-publique-hors-enseignants exercice:2021 statut:realisation temps-de-travail:temps-complet
+p135-t240	*	1			population:moins-de-30-ans
+p135-t240	*	2			population:30-49-ans
+p135-t240	*	3			population:50-ans-ou-plus
+p135-t240	0	*			grandeur:duree-annuelle-du-travail unite:heure
+p135-t240	1	*			grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
+p135-t240	2	*			grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p135-t240	3	*			grandeur:jours-de-conges unite:jour
+p135-t240	0	1	1639		
+p135-t240	0	2	1621		
+p135-t240	0	3	1591		
+p135-t240	0	4	1612		
+p135-t240	1	1	38.7		
+p135-t240	1	2	39.1		
+p135-t240	1	3	39		
+p135-t240	1	4	39		
+p135-t240	2	1	89.8		
+p135-t240	2	2	69.8		
+p135-t240	2	3	63.3		
+p135-t240	2	4	70.2		
+p135-t240	3	1	33.8		
+p135-t240	3	2	34.9		
+p135-t240	3	3	34.6		
+p135-t240	3	4	34.7		

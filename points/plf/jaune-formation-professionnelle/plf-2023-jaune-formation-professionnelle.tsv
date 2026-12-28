@@ -1,0 +1,50 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p130-t448	*	*			dispositif:compte-personnel-de-formation exercice:2021 statut:realisation
+p130-t448	*	2			situation:non-inscrits-a-france-travail
+p130-t448	*	3			situation:inscrits-a-france-travail
+p130-t448	0	*			grandeur:entrees-en-formation unite:nombre
+p130-t448	2	*			grandeur:part-de-beneficiaires population:femmes unite:pourcentage
+p130-t448	3	*			grandeur:part-de-beneficiaires population:hommes unite:pourcentage
+p130-t448	5	*			grandeur:part-de-beneficiaires population:moins-de-25-ans unite:pourcentage
+p130-t448	6	*			grandeur:part-de-beneficiaires population:25-39-ans unite:pourcentage
+p130-t448	7	*			grandeur:part-de-beneficiaires population:40-49-ans unite:pourcentage
+p130-t448	8	*			grandeur:part-de-beneficiaires population:50-ans-ou-plus unite:pourcentage
+p130-t448	10	*			grandeur:part-de-beneficiaires population:prequalification unite:pourcentage
+p130-t448	11	*			grandeur:part-de-beneficiaires population:cap-ou-bep unite:pourcentage
+p130-t448	12	*			grandeur:part-de-beneficiaires population:baccalaureat-ou-brevet-professionnel unite:pourcentage
+p130-t448	13	*			grandeur:part-de-beneficiaires population:bac-2-ou-superieur unite:pourcentage
+p130-t448	0	1	2097271		
+p130-t448	0	2	1436046		
+p130-t448	0	3	661225		
+p130-t448	2	1	50		
+p130-t448	2	2	50		
+p130-t448	2	3	50		
+p130-t448	3	1	50		
+p130-t448	3	2	50		
+p130-t448	3	3	50		
+p130-t448	5	1	10		
+p130-t448	5	2	9		
+p130-t448	5	3	12		
+p130-t448	6	1	45		
+p130-t448	6	2	44		
+p130-t448	6	3	48		
+p130-t448	7	1	23		
+p130-t448	7	2	24		
+p130-t448	7	3	22		
+p130-t448	8	1	22		
+p130-t448	8	2	24		
+p130-t448	8	3	18		
+p130-t448	10	1	17		
+p130-t448	10	2	16		
+p130-t448	10	3	19		
+p130-t448	11	1	24		
+p130-t448	11	2	22		
+p130-t448	11	3	28		
+p130-t448	12	1	22		
+p130-t448	12	2	22		
+p130-t448	12	3	24		
+p130-t448	13	1	37		
+p130-t448	13	2	40		
+p130-t448	13	3	30		
+p130-t448	15	2	82		grandeur:part-de-beneficiaires population:non-cadres unite:pourcentage
+p130-t448	16	2	18		grandeur:part-de-beneficiaires population:ingenieurs-et-cadres unite:pourcentage

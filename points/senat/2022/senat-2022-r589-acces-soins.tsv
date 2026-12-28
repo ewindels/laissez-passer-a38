@@ -1,0 +1,39 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p022-t168	*	*			exercice:2021 statut:realisation
+p022-t168	*	1			grandeur:patients-sans-medecin-traitant unite:personne
+p022-t168	*	2			grandeur:taux-de-patients-sans-medecin-traitant unite:pourcentage
+p022-t168	1	*			population:hommes
+p022-t168	2	*			population:femmes
+p022-t168	3	*			population:patients-sans-ald
+p022-t168	4	*			population:patients-en-ald
+p022-t168	5	*			population:17-29-ans
+p022-t168	6	*			population:30-39-ans
+p022-t168	7	*			population:40-49-ans
+p022-t168	8	*			population:50-59-ans
+p022-t168	9	*			population:60-69-ans
+p022-t168	10	*			population:70-79-ans
+p022-t168	11	*			population:80-ans-ou-plus
+p022-t168	0	1	5959000		
+p022-t168	0	2	11		
+p022-t168	1	1	3409000		
+p022-t168	1	2	13.3		
+p022-t168	2	1	2551000		
+p022-t168	2	2	9		
+p022-t168	3	1	5339000		
+p022-t168	3	2	12.9		
+p022-t168	4	1	620000		
+p022-t168	4	2	4.9		
+p022-t168	5	1	2136000		
+p022-t168	5	2	20.8		
+p022-t168	6	1	1055000		
+p022-t168	6	2	12.5		
+p022-t168	7	1	904000		
+p022-t168	7	2	10.6		
+p022-t168	8	1	754000		
+p022-t168	8	2	8.5		
+p022-t168	9	1	546000		
+p022-t168	9	2	6.9		
+p022-t168	10	1	335000		
+p022-t168	10	2	5.6		
+p022-t168	11	1	228000		
+p022-t168	11	2	5.7		
