@@ -14,7 +14,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 109
+    tableau: p109-t394
+    cellule: ['bonus', '2023 › montant']
+    imprime: '1 195,'
+    correct: '1 195'
+    motif: 'Décimale tombée à l’impression : le total (1 400,5) moins la prime à la conversion (205,1) donne 1 195,4.'
 ---
 
 <!-- p. 1 -->

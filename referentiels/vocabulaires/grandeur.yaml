@@ -206,3 +206,21 @@ valeurs:
   part-des-entrees-avec-cofinancement:
     nom: Part des entrées en formation avec cofinancement
     # par celui que dit la clé financeur ; une entrée peut en avoir plusieurs
+  tarif:
+    nom: Tarif d'une taxe, hors TVA
+  tarif-tva-comprise:
+    nom: Tarif d'une taxe, TVA comprise
+  logements:
+    nom: Logements
+    # le parc ; les logements qu'une aide a financés sont ses `beneficiaires`
+  montant-des-travaux:
+    nom: Montant des travaux
+    # les travaux qu'une aide subventionne ; l'aide elle-même est un `montant`
+  taux-de-subvention:
+    nom: Taux de subvention
+    # la part des travaux que paie l'aide
+  gain-energetique:
+    nom: Gain énergétique
+    # la baisse de consommation d'un logement rénové, en %
+  economie-d-energie:
+    nom: Économie d'énergie, par an

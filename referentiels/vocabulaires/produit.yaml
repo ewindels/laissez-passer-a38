@@ -18,3 +18,5 @@ valeurs:
     nom: Tabac à rouler
   autres-tabacs:
     nom: Autres tabacs
+  voitures-particulieres:
+    nom: Voitures particulières

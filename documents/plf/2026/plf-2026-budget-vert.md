@@ -14,7 +14,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 270
+    tableau: p271-t133
+    cellule: ['1er quintile', 'Ménages bénéficiaires › Répartition']
+    imprime: '13,1, %'
+    correct: '13,1 %'
+    motif: 'Virgule en trop : 32 100 ménages sur 245 900 font 13,1 %.'
 ---
 
 <!-- p. 1 -->

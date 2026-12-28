@@ -1,0 +1,24 @@
+cle: performance-energetique
+sens: "la classe du diagnostic de performance énergétique (DPE) du logement"
+absent: "toutes les classes"
+valeurs:
+  a:
+    nom: "Classe A"
+  b:
+    nom: "Classe B"
+  c:
+    nom: "Classe C"
+  d:
+    nom: "Classe D"
+  e:
+    nom: "Classe E"
+  f:
+    nom: "Classe F"
+  g:
+    nom: "Classe G"
+  a-a-d:
+    nom: "Classes A à D"
+  passoire:
+    nom: "Passoire énergétique (classes F et G)"
+  tres-energivore:
+    nom: "Très énergivore (plus de 450 kWh/m² par an en énergie finale)"

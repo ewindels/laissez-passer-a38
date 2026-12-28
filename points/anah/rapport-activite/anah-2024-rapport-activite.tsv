@@ -1,0 +1,121 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p081-t251	*	*			avancement:engage dispositif:maprimerenov-par-geste statut:realisation
+p081-t251	*	2			grandeur:beneficiaires unite:logement
+p081-t251	*	3			grandeur:montant unite:euro
+p081-t251	*	4			calcul:moyenne grandeur:montant unite:euro
+p081-t251	0	*			exercice:2024 revenu:menages-superieurs statut-d-occupation:proprietaire-bailleur
+p081-t251	1	*			exercice:2023 revenu:menages-superieurs statut-d-occupation:proprietaire-bailleur
+p081-t251	2	*			exercice:2024 revenu:menages-intermediaires statut-d-occupation:proprietaire-bailleur
+p081-t251	3	*			exercice:2023 revenu:menages-intermediaires statut-d-occupation:proprietaire-bailleur
+p081-t251	4	*			exercice:2024 revenu:menages-modestes statut-d-occupation:proprietaire-bailleur
+p081-t251	5	*			exercice:2023 revenu:menages-modestes statut-d-occupation:proprietaire-bailleur
+p081-t251	6	*			exercice:2024 revenu:menages-tres-modestes statut-d-occupation:proprietaire-bailleur
+p081-t251	7	*			exercice:2023 revenu:menages-tres-modestes statut-d-occupation:proprietaire-bailleur
+p081-t251	8	*			exercice:2024 revenu:menages-superieurs statut-d-occupation:proprietaire-occupant
+p081-t251	9	*			exercice:2023 revenu:menages-superieurs statut-d-occupation:proprietaire-occupant
+p081-t251	10	*			exercice:2024 revenu:menages-intermediaires statut-d-occupation:proprietaire-occupant
+p081-t251	11	*			exercice:2023 revenu:menages-intermediaires statut-d-occupation:proprietaire-occupant
+p081-t251	12	*			exercice:2024 revenu:menages-modestes statut-d-occupation:proprietaire-occupant
+p081-t251	13	*			exercice:2023 revenu:menages-modestes statut-d-occupation:proprietaire-occupant
+p081-t251	14	*			exercice:2024 revenu:menages-tres-modestes statut-d-occupation:proprietaire-occupant
+p081-t251	15	*			exercice:2023 revenu:menages-tres-modestes statut-d-occupation:proprietaire-occupant
+p081-t251	16	*			exercice:2024
+p081-t251	17	*			exercice:2023
+p081-t251	0	2	130		
+p081-t251	0	3	200000	1000000	
+p081-t251	0	4	1706		
+p081-t251	1	2	1410		
+p081-t251	1	3	2600000	1000000	
+p081-t251	1	4	1821		
+p081-t251	2	2	3259		
+p081-t251	2	3	7200000	1000000	
+p081-t251	2	4	2220		
+p081-t251	3	2	6274		
+p081-t251	3	3	14400000	1000000	
+p081-t251	3	4	2294		
+p081-t251	4	2	2061		
+p081-t251	4	3	6700000	1000000	
+p081-t251	4	4	3328		
+p081-t251	5	2	3886		
+p081-t251	5	3	11900000	1000000	
+p081-t251	5	4	3079		
+p081-t251	6	2	3565		
+p081-t251	6	3	16500000	1000000	
+p081-t251	6	4	4627		
+p081-t251	7	2	7316		
+p081-t251	7	3	32800000	1000000	
+p081-t251	7	4	4489		
+p081-t251	8	2	635		
+p081-t251	8	3	1500000	1000000	
+p081-t251	8	4	2280		
+p081-t251	9	2	11017		
+p081-t251	9	3	25700000	1000000	
+p081-t251	9	4	2329		
+p081-t251	10	2	79493		
+p081-t251	10	3	158900000	1000000	
+p081-t251	10	4	1999		
+p081-t251	11	2	150445		
+p081-t251	11	3	342300000	1000000	
+p081-t251	11	4	2275		
+p081-t251	12	2	59549		
+p081-t251	12	3	198800000	1000000	
+p081-t251	12	4	3339		
+p081-t251	13	2	112672		
+p081-t251	13	3	392700000	1000000	
+p081-t251	13	4	3485		
+p081-t251	14	2	100735		
+p081-t251	14	3	513800000	1000000	
+p081-t251	14	4	5101		
+p081-t251	15	2	212106		
+p081-t251	15	3	1129600000	1000000	
+p081-t251	15	4	5325.5		
+p081-t251	16	2	249427		
+p081-t251	16	3	903600000	1000000	
+p081-t251	16	4	3622		
+p081-t251	17	2	505126		
+p081-t251	17	3	1952100000	1000000	
+p081-t251	17	4	3864.5		
+p082-t104	*	*			avancement:engage statut:realisation
+p082-t104	*	2			grandeur:beneficiaires unite:logement
+p082-t104	*	3			grandeur:montant unite:euro
+p082-t104	*	4			calcul:moyenne grandeur:montant unite:euro
+p082-t104	0	*			dispositif:maprimerenov-renovations-d-ampleur exercice:2024 statut-d-occupation:proprietaire-occupant
+p082-t104	1	*			dispositif:maprimerenov-renovations-d-ampleur exercice:2023 statut-d-occupation:proprietaire-occupant
+p082-t104	2	*			dispositif:maprimerenov-renovations-d-ampleur exercice:2024 statut-d-occupation:proprietaire-bailleur
+p082-t104	3	*			dispositif:maprimerenov-renovations-d-ampleur exercice:2023 statut-d-occupation:proprietaire-bailleur
+p082-t104	4	*			dispositif:maprimerenov-copropriete exercice:2024
+p082-t104	5	*			dispositif:maprimerenov-copropriete exercice:2023
+p082-t104	6	*			dispositif:maprimerenov-renovation-globale exercice:2024
+p082-t104	7	*			dispositif:maprimerenov-renovation-globale exercice:2023
+p082-t104	8	*			dispositif:maprimerenov-renovations-d-ampleur exercice:2024
+p082-t104	9	*			dispositif:maprimerenov-renovations-d-ampleur exercice:2023
+p082-t104	0	2	38790		
+p082-t104	0	3	1593000000	1000000	
+p082-t104	0	4	41066		
+p082-t104	1	2	30166		
+p082-t104	1	3	470300000	1000000	
+p082-t104	1	4	15589		
+p082-t104	2	2	3756		
+p082-t104	2	3	95300000	1000000	
+p082-t104	2	4	25368		
+p082-t104	3	2	3784		
+p082-t104	3	3	82400000	1000000	
+p082-t104	3	4	21787		
+p082-t104	4	2	37971		
+p082-t104	4	3	448700000	1000000	
+p082-t104	4	4	11818		
+p082-t104	5	2	30167		
+p082-t104	5	3	236500000	1000000	
+p082-t104	5	4	7841		
+p082-t104	6	2	10857		
+p082-t104	6	3	248900000	1000000	
+p082-t104	6	4	22923		
+p082-t104	7	2	7496		
+p082-t104	7	3	57800000	1000000	
+p082-t104	7	4	7712		
+p082-t104	8	2	91374		
+p082-t104	8	3	2386000000	1000000	
+p082-t104	8	4	26109		
+p082-t104	9	2	71613		
+p082-t104	9	3	847000000	1000000	
+p082-t104	9	4	11827		

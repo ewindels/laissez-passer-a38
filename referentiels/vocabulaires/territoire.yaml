@@ -56,3 +56,21 @@ valeurs:
     nom: DOM-TOM
   mayotte:
     nom: Mayotte
+  bordeaux:
+    nom: "Bordeaux"
+  montpellier:
+    nom: "Montpellier"
+  grenoble:
+    nom: "Grenoble"
+  lille:
+    nom: "Lille"
+  pays-basque:
+    nom: "Pays basque"
+  lyon-et-villeurbanne:
+    nom: "Lyon et Villeurbanne"
+  paris:
+    nom: "Paris"
+  plaine-commune:
+    nom: "Plaine Commune"
+  est-ensemble:
+    nom: "Est Ensemble"

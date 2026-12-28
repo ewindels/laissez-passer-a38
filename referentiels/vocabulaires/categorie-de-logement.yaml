@@ -1,0 +1,10 @@
+cle: categorie-de-logement
+sens: "l'usage du logement"
+absent: "tous les logements"
+valeurs:
+  residence-principale:
+    nom: "Résidence principale"
+  residence-secondaire:
+    nom: "Résidence secondaire"
+  logement-vacant:
+    nom: "Logement vacant"

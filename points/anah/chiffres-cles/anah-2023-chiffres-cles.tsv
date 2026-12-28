@@ -1,0 +1,31 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p002-t240	*	*			avancement:engage exercice:2023 statut:realisation
+p002-t240	*	2			statut-d-occupation:proprietaire-occupant
+p002-t240	*	3			statut-d-occupation:proprietaire-bailleur
+p002-t240	0	*			dispositif:maprimerenov-par-geste grandeur:beneficiaires unite:logement
+p002-t240	1	*			dispositif:maprimerenov-par-geste grandeur:montant unite:euro
+p002-t240	2	*			calcul:moyenne dispositif:maprimerenov-par-geste grandeur:montant unite:euro
+p002-t240	3	*			dispositif:maprimerenov-serenite grandeur:beneficiaires unite:logement
+p002-t240	4	*			dispositif:maprimerenov-serenite grandeur:montant unite:euro
+p002-t240	5	*			calcul:moyenne dispositif:maprimerenov-serenite grandeur:montant unite:euro
+p002-t240	0	2	486240		
+p002-t240	0	3	18886		
+p002-t240	0	4	505126		
+p002-t240	1	2	1890300000	1000000	
+p002-t240	1	3	61800000	1000000	
+p002-t240	1	4	1952000000	1000000	
+p002-t240	2	2	3887		
+p002-t240	2	3	3271		
+p002-t240	2	4	3864		
+p002-t240	3	2	30166		
+p002-t240	3	3	3784		
+p002-t240	3	4	33950		
+p002-t240	4	2	470300000	1000000	
+p002-t240	4	3	82400000	1000000	
+p002-t240	4	4	552700000	1000000	
+p002-t240	5	2	15589		
+p002-t240	5	3	21787		
+p002-t240	5	4	16280		
+p002-t240	6	4	30167		dispositif:maprimerenov-copropriete grandeur:beneficiaires unite:logement
+p002-t240	7	4	236500000	1000000	dispositif:maprimerenov-copropriete grandeur:montant unite:euro
+p002-t240	8	4	7841		calcul:moyenne dispositif:maprimerenov-copropriete grandeur:montant unite:euro

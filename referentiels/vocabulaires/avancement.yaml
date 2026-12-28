@@ -1,0 +1,12 @@
+cle: avancement
+sens: "l'étape atteinte par le dossier d'aide que compte ou finance la valeur"
+absent: "non précisé par la source"
+valeurs:
+  depose:
+    nom: "Dossier déposé"
+  engage:
+    nom: "Dossier engagé (aide accordée)"
+  solde-demande:
+    nom: "Paiement du solde demandé"
+  solde:
+    nom: "Dossier soldé (travaux achevés, aide versée)"

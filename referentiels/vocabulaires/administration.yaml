@@ -38,3 +38,7 @@ valeurs:
     nom: France compétences
   assurance-maladie-du-regime-general:
     nom: Assurance maladie du régime général
+  fnal:
+    nom: "Fonds national d'aide au logement (Fnal)"
+  cnaf:
+    nom: "Caisse nationale des allocations familiales (Cnaf)"

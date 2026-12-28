@@ -1,0 +1,156 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p015-t434	*	*			grandeur:beneficiaires
+p015-t434	*	1			exercice:2020 statut:realisation
+p015-t434	*	2			exercice:2021 statut:realisation
+p015-t434	*	3			exercice:2022 statut:realisation
+p015-t434	*	4			exercice:2023 statut:realisation
+p015-t434	*	5			exercice:2024 statut:realisation
+p015-t434	*	6			exercice:2025 statut:realisation
+p015-t434	*	7			edition:2027 exercice:2026 publication:plf statut:prevision
+p015-t434	0	*			depense-fiscale:110222 unite:menage
+p015-t434	1	*			dispositif:certificats-d-economies-d-energie unite:menage
+p015-t434	2	*			avancement:engage dispositif:maprimerenov unite:logement
+p015-t434	3	*			depense-fiscale:210321 unite:logement
+p015-t434	4	*			dispositif:pret-a-taux-zero-ancien-avec-travaux unite:logement
+p015-t434	0	1	386740		
+p015-t434	0	2	125565		
+p015-t434	1	1	1776000	1000	
+p015-t434	1	2	2081000	1000	
+p015-t434	1	3	1207000	1000	
+p015-t434	1	4	1572000	1000	
+p015-t434	1	5	1203000	1000	
+p015-t434	1	6	1710000	1000	
+p015-t434	1	7	1481000	1000	
+p015-t434	2	1	193111		
+p015-t434	2	2	701190		
+p015-t434	2	3	669890		
+p015-t434	2	4	569243		
+p015-t434	2	5	340801		
+p015-t434	2	6	307731		
+p015-t434	2	7	287772		
+p015-t434	3	1	43994		
+p015-t434	3	2	63146		
+p015-t434	3	3	83707		
+p015-t434	3	4	110187		
+p015-t434	3	5	120678		
+p015-t434	3	6	136395		
+p015-t434	3	7	134000		
+p015-t434	4	1	5272		
+p015-t434	4	2	5772		
+p015-t434	4	3	5979		
+p015-t434	4	4	6055		
+p015-t434	4	5	13249		
+p015-t434	4	6	17746		
+p015-t434	4	7	17692		
+p053-t264	*	*			edition:2027 grandeur:economie-d-energie publication:plf unite:megawattheure
+p053-t264	*	1			exercice:2020 statut:realisation
+p053-t264	*	2			exercice:2021 statut:realisation
+p053-t264	*	3			exercice:2022 statut:realisation
+p053-t264	*	4			exercice:2023 statut:realisation
+p053-t264	*	5			exercice:2024 statut:realisation
+p053-t264	*	6			exercice:2025 statut:realisation
+p053-t264	*	7			exercice:2026 statut:prevision
+p053-t264	1	*			depense-fiscale:110222
+p053-t264	2	*			calcul:moyenne depense-fiscale:110222
+p053-t264	3	*			dispositif:maprimerenov-par-geste
+p053-t264	4	*			calcul:moyenne dispositif:maprimerenov-par-geste
+p053-t264	5	*			dispositif:maprimerenov-serenite
+p053-t264	6	*			calcul:moyenne dispositif:maprimerenov-serenite
+p053-t264	7	*			dispositif:maprimerenov-parcours-accompagne
+p053-t264	8	*			calcul:moyenne dispositif:maprimerenov-parcours-accompagne
+p053-t264	9	*			dispositif:loc-avantages-avec-travaux
+p053-t264	10	*			calcul:moyenne dispositif:loc-avantages-avec-travaux
+p053-t264	11	*			dispositif:maprimerenov-copropriete
+p053-t264	12	*			calcul:moyenne dispositif:maprimerenov-copropriete
+p053-t264	13	*			depense-fiscale:210321
+p053-t264	14	*			calcul:moyenne depense-fiscale:210321
+p053-t264	15	*			dispositif:pret-a-taux-zero-ancien-avec-travaux
+p053-t264	16	*			calcul:moyenne dispositif:pret-a-taux-zero-ancien-avec-travaux
+p053-t264	1	1	1400000	1000000	
+p053-t264	1	2	600000	1000000	
+p053-t264	2	1	3.7		
+p053-t264	2	2	3.2		
+p053-t264	3	1	800000	1000000	
+p053-t264	3	2	3700000	1000000	
+p053-t264	3	3	3600000	1000000	
+p053-t264	3	4	2900000	1000000	
+p053-t264	3	5	1500000	1000000	
+p053-t264	3	6	1100000	1000000	
+p053-t264	3	7	900000	1000000	
+p053-t264	4	1	6		
+p053-t264	4	2	6		
+p053-t264	4	3	6.4		
+p053-t264	4	4	6.3		
+p053-t264	4	5	6		
+p053-t264	4	6	6		
+p053-t264	4	7	6		
+p053-t264	5	1	600000	1000000	
+p053-t264	5	2	700000	1000000	
+p053-t264	5	3	600000	1000000	
+p053-t264	5	4	500000	1000000	
+p053-t264	6	1	14.5		
+p053-t264	6	2	17.4		
+p053-t264	6	3	18		
+p053-t264	6	4	16.8		
+p053-t264	7	5	1300000	1000000	
+p053-t264	7	6	1500000	1000000	
+p053-t264	7	7	1600000	1000000	
+p053-t264	8	5	25.6		
+p053-t264	8	6	25.2		
+p053-t264	8	7	24.8		
+p053-t264	9	1	100000	1000000	
+p053-t264	9	2	100000	1000000	
+p053-t264	9	3	70000	1000000	
+p053-t264	9	4	60000	1000000	
+p053-t264	9	5	50000	1000000	
+p053-t264	9	6	40000	1000000	
+p053-t264	9	7	40000	1000000	
+p053-t264	10	1	17.9		
+p053-t264	10	2	17.8		
+p053-t264	10	3	17.1		
+p053-t264	10	4	15.3		
+p053-t264	10	5	14.5		
+p053-t264	10	6	14.5		
+p053-t264	10	7	14.5		
+p053-t264	11	1	40000	1000000	
+p053-t264	11	2	100000	1000000	
+p053-t264	11	3	200000	1000000	
+p053-t264	11	4	200000	1000000	
+p053-t264	11	5	200000	1000000	
+p053-t264	11	6	400000	1000000	
+p053-t264	11	7	400000	1000000	
+p053-t264	12	1	5.9		
+p053-t264	12	2	5.8		
+p053-t264	12	3	6.1		
+p053-t264	12	4	6		
+p053-t264	12	5	6.4		
+p053-t264	12	6	6.4		
+p053-t264	12	7	6.4		
+p053-t264	13	1	300000	1000000	
+p053-t264	13	2	400000	1000000	
+p053-t264	13	3	600000	1000000	
+p053-t264	13	4	700000	1000000	
+p053-t264	13	5	900000	1000000	
+p053-t264	13	6	1000000	1000000	
+p053-t264	13	7	1000000	1000000	
+p053-t264	14	1	7.3		
+p053-t264	14	2	7.3		
+p053-t264	14	3	7.3		
+p053-t264	14	4	7.3		
+p053-t264	14	5	7.3		
+p053-t264	14	6	7.3		
+p053-t264	14	7	7.3		
+p053-t264	15	1	30000	1000000	
+p053-t264	15	2	40000	1000000	
+p053-t264	15	3	60000	1000000	
+p053-t264	15	4	60000	1000000	
+p053-t264	15	5	150000	1000000	
+p053-t264	15	6	200000	1000000	
+p053-t264	15	7	190000	1000000	
+p053-t264	16	1	10.16		
+p053-t264	16	2	10.73		
+p053-t264	16	3	11.47		
+p053-t264	16	4	11.63		
+p053-t264	16	5	12.07		
+p053-t264	16	6	12.17		
+p053-t264	16	7	12.08		

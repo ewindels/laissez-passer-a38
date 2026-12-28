@@ -57,3 +57,13 @@ valeurs:
   complement-de-revenu-des-travailleurs-modestes:
     nom: "Complément de revenu pour les travailleurs modestes, à l'étranger"
     # le dispositif de chaque pays : EITC aux États-Unis, Jobbskatteavdrag en Suède…
+  aides-personnelles-au-logement:
+    nom: "Aides personnelles au logement (APL, ALF et ALS ensemble)"
+  aide-personnalisee-au-logement:
+    nom: "Aide personnalisée au logement (APL)"
+  allocations-de-logement:
+    nom: "Allocations de logement (ALF et ALS ensemble)"
+  allocation-de-logement-familiale:
+    nom: "Allocation de logement familiale (ALF)"
+  allocation-de-logement-sociale:
+    nom: "Allocation de logement sociale (ALS)"
