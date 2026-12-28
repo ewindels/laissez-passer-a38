@@ -246,3 +246,11 @@ p032-t094	14	5	43000000	1000000
 p032-t094	15	2	3061000000	1000000	
 p032-t094	15	3	3032000000	1000000	
 p032-t094	15	5	3171000000	1000000	
+p036-t589	*	*			dispositif:reduction-generale exercice:2010
+p036-t589	1	0	10500000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p036-t589	2	0	1600000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p036-t589	3	0	21900000000	1000000000	administration:robss etape:execution grandeur:cout unite:euro
+p039-t255	*	*			dispositif:exoneration-heures-supplementaires-tepa exercice:2010
+p039-t255	3	0	5000000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p039-t255	4	0	800000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p039-t255	5	0	3200000000	1000000000	administration:robss etape:execution grandeur:cout unite:euro

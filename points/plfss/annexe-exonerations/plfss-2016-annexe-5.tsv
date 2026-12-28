@@ -201,6 +201,14 @@ p010-t054	66	3	60000000	1000000
 p010-t054	67	2	19000000	1000000	dispositif:prime-de-partage-des-profits
 p010-t054	68	2	35020000000	1000000	
 p010-t054	68	3	40555000000	1000000	
+p043-t268	*	*			dispositif:reduction-generale exercice:2014
+p043-t268	2	0	10800000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p043-t268	3	0	1540000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p043-t268	4	0	20883000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p049-t289	*	*			dispositif:deductions-heures-supplementaires exercice:2014
+p049-t289	2	0	2019896		grandeur:beneficiaires statut:realisation unite:salarie
+p049-t289	3	0	538453		grandeur:beneficiaires statut:realisation unite:etablissement
+p049-t289	4	0	494000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
 p307-t332	*	*			administration:robss grandeur:cout unite:euro
 p307-t332	*	2			etape:execution exercice:2014
 p307-t332	*	3			edition:2016 exercice:2015 publication:plfss scenario:tendanciel statut:prevision

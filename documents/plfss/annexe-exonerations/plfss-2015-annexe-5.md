@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 39
+    tableau: p039-t147
+    imprime: "20 698,7 Md€"
+    correct: "20 698,7 M€"
+    motif: "l'unité est le million : l'édition 2016 imprime 20 698,7 M€ pour 2013, et le tableau p009-t206 le même montant en millions"
 ---
 
 <!-- p. 1 -->
@@ -1256,16 +1261,17 @@ Source : DARES, DSS
 
 Des exonérations ciblées renforcent les effets de la réduction dans les zones et secteurs en difficulté ou prioritaires. Le CICE contribue à l’objectif d’amélioration de l’emploi, dans un cadre non limité aux salaires les plus faibles, puisqu’il est calculé en fonction des rémunérations allant jusqu’à 2,5 fois le SMIC annuel.
 
-<!-- tableau id=p039-t147 pages=39 -->
-|  |  |
-| --- | --- |
-| Entrée en vigueur | 1er juillet 2003 pour le régime général Dernière modification entrant en vigueur le 1er janvier 2015 |
-| › Données chiffrées (2013) | 10,8 millions de salariés 1,55 millions d’employeurs Coût : 20 698,7 Md€ |
-| › | Source: ACOSS, CCMSA, et autres régimes concernés données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales |
-| › Évaluation | Dispositif pleinement efficient selon le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 (fiche NS1) |
-| › Textes | Article L. 241-13 et D. 241-7 à D. 241-10 du code de la sécurité sociale. Décret n° 2003-487 du 11 juin 2003 portant application du titre III de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l’emploi et modifiant le code de la sécurité sociale (modifié par décret n° 2005-88 du 4 février 2005). Décret n° 2004-821 du 18 août 2004 portant application à certains régimes spéciaux de sécurité sociale du titre III de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l’emploi, modifié par le décret n° 2005-948 du 2 août 2005. Décret n° 2010-1779 du 31 décembre 2010 relatif aux modalités de calcul de la réduction générale de cotisations patronales de sécurité sociale et pris pour l’application de l’article L. 241-13 du code de la sécurité sociale. Décret n° 2011-2085 du 30 décembre 2011 relatif à l’exonération générale sur les bas salaires et aux taux des cotisations et de la contribution sociale applicable à Mayotte. Décret n° 2011-2086 du 30 décembre 2011 portant adaptation des modalités de calcul de la réduction générale de cotisations patronales de sécurité sociale. Circulaire DSS-5B n° 2003/282 du 12 juin 2003 portant application du titre III de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l’emploi. Circulaire DSS-5B n° 2004/106 du 8 mars 2004 relative au non-cumul de l’aide incitative prévue à l’article 3 de la loi n° 98-461 du 13 juin 1998 d’orientation et d’incitation relative à la réduction du temps de travail avec toute exonération de cotisations patronales de sécurité sociale. Circulaire DSS-5B n° 2004-522 du 2 novembre 2004 portant application à certains régimes spéciaux du titre III de la loi n° 2003-47 du 17 janvier 2003. Circulaire DSS-5B du 19 janvier 2004 relative à la mise en œuvre de la réduction générale de cotisations patronales de sécurité sociale (questions – réponses). Circulaire DSS-5B n° 2005-139 du 15 mars 2005 relative aux nouvelles modalités de calcul de la réduction générale de cotisations patronales de sécurité sociale prévue aux articles L. 241-13 et L. 711-13 du code de la sécurité sociale. Circulaire N° DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N° DSS/5B/2007/422 du 27 novembre 2007 portant diffusion d’un « questions réponses » relatifs aux aspects généraux du dispositif d’exonération des cotisations sociales sur les heures supplémentaires. |
-<!-- /tableau -->
+<!-- champs id=p039-t147 -->
+- **Entrée en vigueur :** 1er juillet 2003 pour le régime général Dernière modification entrant en vigueur le 1er janvier 2015
+- **Données chiffrées (2013) :** 10,8 millions de salariés
+- **Données chiffrées (2013) :** 1,55 millions d’employeurs
+- **Coût :** 20 698,7 Md€
+- **Source :** ACOSS, CCMSA, et autres régimes concernés données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales
+- **Évaluation :** Dispositif pleinement efficient selon le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 (fiche NS1)
+- **Textes :** Article L. 241-13 et D. 241-7 à D. 241-10 du code de la sécurité sociale. Décret n° 2003-487 du 11 juin 2003 portant application du titre III de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l’emploi et modifiant le code de la sécurité sociale (modifié par décret n° 2005-88 du 4 février 2005). Décret n° 2004-821 du 18 août 2004 portant application à certains régimes spéciaux de sécurité sociale du titre III de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l’emploi, modifié par le décret n° 2005-948 du 2 août 2005. Décret n° 2010-1779 du 31 décembre 2010 relatif aux modalités de calcul de la réduction générale de cotisations patronales de sécurité sociale et pris pour l’application de l’article L. 241-13 du code de la sécurité sociale. Décret n° 2011-2085 du 30 décembre 2011 relatif à l’exonération générale sur les bas salaires et aux taux des cotisations et de la contribution sociale applicable à Mayotte. Décret n° 2011-2086 du 30 décembre 2011 portant adaptation des modalités de calcul de la réduction générale de cotisations patronales de sécurité sociale. Circulaire DSS-5B n° 2003/282 du 12 juin 2003 portant application du titre III de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l’emploi. Circulaire DSS-5B n° 2004/106 du 8 mars 2004 relative au non-cumul de l’aide incitative prévue à l’article 3 de la loi n° 98-461 du 13 juin 1998 d’orientation et d’incitation relative à la réduction du temps de travail avec toute exonération de cotisations patronales de sécurité sociale. Circulaire DSS-5B n° 2004-522 du 2 novembre 2004 portant application à certains régimes spéciaux du titre III de la loi n° 2003-47 du 17 janvier 2003. Circulaire DSS-5B du 19 janvier 2004 relative à la mise en œuvre de la réduction générale de cotisations patronales de sécurité sociale (questions – réponses). Circulaire DSS-5B n° 2005-139 du 15 mars 2005 relative aux nouvelles modalités de calcul de la réduction générale de cotisations patronales de sécurité sociale prévue aux articles L. 241-13 et L. 711-13 du code de la sécurité sociale. Circulaire N° DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N° DSS/5B/2007/422 du 27 novembre 2007 portant diffusion d’un « questions réponses » relatifs aux aspects généraux du dispositif d’exonération des cotisations sociales sur les heures supplémentaires.
+<!-- /champs -->
 
 <!-- p. 40 -->
 <!-- entete-page: 1. • Dispositions générales relatives aux modalités de calcul des cotisations -->
@@ -1315,18 +1321,21 @@ Le lissage des effets de seuils prévu à l’article 48 de la LME a été adapt
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
-<!-- tableau id=p042-t166 pages=42 -->
 Aucun autre dispositif ne vise à soutenir le recours aux heures supplémentaires dans les entreprises de moins de 20 salariés.
 
-|  |  |
-| --- | --- |
-| Entrée en vigueur | Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007 |
-| › Données chiffrées (2013) | Champ: tous régimes sauf fonction publique d’Etat Effectifs exonérés : 2 082 600 Etablissements déclarants: 551 112 Coût : 560,6 M€ |
-| › | Source : ACOSS et CCMSA Fiabilité du chiffrage: très bonne |
-| › Compensation | Mesure compensée par l’affectation d’une part de TVA nette en 2013 (0,33% en 2013 et 0,34% en 2014). |
-| › Évaluation | Dispositif jugé peu efficient dans sa version antérieure à la loi de finances rectificative pour 2012 (cf. fiche n° NS2 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011). Non évalué dans sa nouvelle configuration. |
-| › Textes | Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire N°DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012. |
-<!-- /tableau -->
+<!-- champs id=p042-t166 -->
+- **Entrée en vigueur :** Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées (2013) :**
+- **Champ :** tous régimes sauf fonction publique d’Etat
+- **Effectifs exonérés :** 2 082 600
+- **Etablissements déclarants :** 551 112
+- **Coût :** 560,6 M€
+- **Source :** ACOSS et CCMSA
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure compensée par l’affectation d’une part de TVA nette en 2013 (0,33% en 2013 et 0,34% en 2014).
+- **Évaluation :** Dispositif jugé peu efficient dans sa version antérieure à la loi de finances rectificative pour 2012 (cf. fiche n° NS2 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011). Non évalué dans sa nouvelle configuration.
+- **Textes :** Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire N°DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
+<!-- /champs -->
 
 <!-- p. 43 -->
 <!-- entete-page: 1. Dispositions générales relatives aux modalités de calcul des cotisations -->

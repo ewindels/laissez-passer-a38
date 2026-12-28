@@ -327,3 +327,15 @@ p013-t097	63	1	45420000	1000000
 p013-t097	63	2	45420000	1000000	
 p013-t097	64	1	30600000	1000000	
 p013-t097	64	2	30600000	1000000	
+p060-t070	*	*			dispositif:reduction-generale exercice:2018
+p060-t070	2	0	11040000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p060-t070	3	0	1820000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p060-t070	4	0	23213000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p064-t230	*	*			dispositif:baisse-taux-allocations-familiales exercice:2018
+p064-t230	2	0	2060000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p064-t230	3	0	191100		grandeur:beneficiaires statut:realisation unite:etablissement
+p064-t230	4	0	7496000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p071-t295	*	*			dispositif:deductions-heures-supplementaires exercice:2018
+p071-t295	2	0	1948829		grandeur:beneficiaires statut:realisation unite:salarie
+p071-t295	3	0	685042		grandeur:beneficiaires statut:realisation unite:etablissement
+p071-t295	4	0	552000000	1000000	administration:robss etape:execution grandeur:cout unite:euro

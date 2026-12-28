@@ -1,4 +1,12 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p031-t149	*	*			dispositif:reduction-generale exercice:2011
+p031-t149	1	0	10750000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p031-t149	2	0	1550000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p031-t149	3	0	20700000000	1000000000	administration:robss etape:execution grandeur:cout unite:euro
+p033-t592	*	*			dispositif:exoneration-heures-supplementaires-tepa exercice:2011
+p033-t592	3	0	5400000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p033-t592	4	0	900000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p033-t592	5	0	3400000000	1000000000	administration:robss etape:execution grandeur:cout unite:euro
 p244-t103	*	*			administration:robss grandeur:cout unite:euro
 p244-t103	*	3			etape:execution exercice:2011
 p244-t103	*	4			edition:2013 exercice:2012 publication:plfss scenario:tendanciel statut:prevision

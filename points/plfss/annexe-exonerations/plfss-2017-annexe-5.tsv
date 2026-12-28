@@ -173,3 +173,11 @@ p010-t229	43	5	85000000	1000000
 p010-t229	44	2	36000000	1000000	
 p010-t229	44	3	38000000	1000000	
 p010-t229	44	5	38000000	1000000	
+p056-t054	*	*			dispositif:reduction-generale exercice:2015
+p056-t054	2	0	10920000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p056-t054	3	0	1800000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p056-t054	4	0	21184000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p062-t303	*	*			dispositif:deductions-heures-supplementaires exercice:2015
+p062-t303	2	0	1994734		grandeur:beneficiaires statut:realisation unite:salarie
+p062-t303	3	0	641683		grandeur:beneficiaires statut:realisation unite:etablissement
+p062-t303	4	0	479000000	1000000	administration:robss etape:execution grandeur:cout unite:euro

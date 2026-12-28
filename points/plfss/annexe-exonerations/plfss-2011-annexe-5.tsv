@@ -1,4 +1,10 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p037-t187	*	*			dispositif:reduction-generale exercice:2009 grandeur:beneficiaires statut:realisation
+p037-t187	3	0	10480000		unite:salarie
+p037-t187	4	0	1635000		unite:etablissement
+p040-t087	*	*			dispositif:exoneration-heures-supplementaires-tepa exercice:2009 grandeur:beneficiaires statut:realisation
+p040-t087	3	0	5160000		unite:salarie
+p040-t087	4	0	866000		unite:etablissement
 p214-t170	*	*			administration:robss grandeur:cout unite:euro
 p214-t170	*	2			etape:execution exercice:2009
 p214-t170	*	3			edition:2011 exercice:2010 publication:plfss scenario:tendanciel statut:prevision

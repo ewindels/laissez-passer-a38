@@ -1153,15 +1153,15 @@ Sont exclus : les particuliers employeurs, l’État, les collectivités terri
 
 Cette exonération est soumise aux règles détaillées dans la circulaire N°DSS/5B/DGT/2009/145 du 29 mai 2009 relative à la mise en œuvre du mécanisme de conditionnalité des allègements de cotisations sociales.
 
-<!-- tableau id=p037-t187 pages=37 -->
-|  |  |
-| --- | --- |
-| Règles de cumul | Mesure cumulable avec : - la réduction sur l’avantage repas des HCR (cf. fiche n°30), supprimée par le PLF 2011 ; - la déduction forfaitaire des cotisations patronales de sécurité sociale dues au titre des heures supplémentaires (cf. fiche n° 2). |
-| › Entrée en vigueur | 1er juillet 2003 (1er octobre 2007 pour la réduction générale telle que modifiée par la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat). |
-| › Données chiffrées 2009 (source : tous régimes concernés) | Effectifs exonérés : 10 480 000 Établissements déclarants : 1 635 000 |
-| › Compensation | Dispositif d’allègement général compensé par l’affectation d’un ensemble de neuf impôts aux régimes de sécurité sociale concernés. |
-| › Évaluation | Travaux conduits par trois équipes de chercheurs en 2009, sous l’égide de la Direction de l’Animation de la Recherche, des Études et des Statistiques (DARES) |
-<!-- /tableau -->
+<!-- champs id=p037-t187 -->
+- **Règles de cumul :** Mesure cumulable avec : - la réduction sur l’avantage repas des HCR (cf. fiche n°30), supprimée par le PLF 2011 ; - la déduction forfaitaire des cotisations patronales de sécurité sociale dues au titre des heures supplémentaires (cf. fiche n° 2).
+- **Entrée en vigueur :** 1er juillet 2003 (1er octobre 2007 pour la réduction générale telle que modifiée par la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat).
+- **Données chiffrées 2009 (source : tous régimes concernés) :**
+- **Effectifs exonérés :** 10 480 000
+- **Établissements déclarants :** 1 635 000
+- **Compensation :** Dispositif d’allègement général compensé par l’affectation d’un ensemble de neuf impôts aux régimes de sécurité sociale concernés.
+- **Évaluation :** Travaux conduits par trois équipes de chercheurs en 2009, sous l’égide de la Direction de l’Animation de la Recherche, des Études et des Statistiques (DARES)
+<!-- /champs -->
 
 <!-- p. 38 -->
 <!-- pied-page: 35 -->
@@ -1232,14 +1232,15 @@ aux salariés des entreprises entrant dans le champ de l’allègement général
 <!-- p. 40 -->
 <!-- pied-page: 37 -->
 
-<!-- tableau id=p040-t087 pages=40 -->
-| Règles de cumul | La réduction des cotisations salariales est cumulable avec l’application de taux réduits de cotisations. Elle sera alors calculée en tenant compte des taux minorés applicables au salarié (article L. 241-7, III, du code de la sécurité sociale). La déduction forfaitaire des cotisations patronales est cumulable avec des exonérations de cotisations patronales de sécurité sociale dans la limite des cotisations patronales de sécurité sociale ainsi que des cotisations patronales recouvrées suivant les mêmes règles (contribution FNAL, versement transport, contribution solidarité autonomie), restant dues par l’employeur au titre de l’ensemble de la rémunération du salarié concerné. |
-| --- | --- |
-| Entrée en vigueur | Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007. |
-| › Données chiffrées 2009 (tous régimes concernés) | Effectifs exonérés : 5 160 000 Établissements déclarants : 866 000 |
-| › Compensation | Mesure compensée par affectation d’un panier de recettes fiscales (mesure PLF 2008). |
-| › Évaluation | Selon les dispositions du XIV de l’article 1 de la loi TEPA, le Gouvernement a présenté en janvier 2009 le « Rapport au Parlement sur la mise en œuvre de l’article 1 de la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat relatif aux exonérations de charges sur les heures supplémentaires » |
-<!-- /tableau -->
+<!-- champs id=p040-t087 -->
+- **Règles de cumul :** La réduction des cotisations salariales est cumulable avec l’application de taux réduits de cotisations. Elle sera alors calculée en tenant compte des taux minorés applicables au salarié (article L. 241-7, III, du code de la sécurité sociale). La déduction forfaitaire des cotisations patronales est cumulable avec des exonérations de cotisations patronales de sécurité sociale dans la limite des cotisations patronales de sécurité sociale ainsi que des cotisations patronales recouvrées suivant les mêmes règles (contribution FNAL, versement transport, contribution solidarité autonomie), restant dues par l’employeur au titre de l’ensemble de la rémunération du salarié concerné.
+- **Entrée en vigueur :** Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007.
+- **Données chiffrées 2009 (tous régimes concernés) :**
+- **Effectifs exonérés :** 5 160 000
+- **Établissements déclarants :** 866 000
+- **Compensation :** Mesure compensée par affectation d’un panier de recettes fiscales (mesure PLF 2008).
+- **Évaluation :** Selon les dispositions du XIV de l’article 1 de la loi TEPA, le Gouvernement a présenté en janvier 2009 le « Rapport au Parlement sur la mise en œuvre de l’article 1 de la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat relatif aux exonérations de charges sur les heures supplémentaires »
+<!-- /champs -->
 
 <!-- p. 41 -->
 <!-- pied-page: 38 -->

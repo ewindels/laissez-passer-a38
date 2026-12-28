@@ -942,17 +942,18 @@ L’article 16 de la loi de LFSS pour 2012 a supprimé la neutralisation des h
 
 Recensement des autres dispositifs concourant au même objectif
 
-<!-- tableau id=p031-t149 pages=31 -->
 Des exonérations ciblées renforcent les effets de la réduction dans les zones et secteurs en difficulté ou prioritaires (cf. partie 2.A. 4 à 6 de la présente annexe).
 
-|  |  |
-| --- | --- |
-| Entrée en vigueur | 1er juillet 2003 pour le régime général Dernière modification entrée en vigueur le 1er janvier 2012 |
-| › Données chiffrées | 10,75 millions de salariés 1,55 millions d’employeurs Coût : 20,7 Md€ en 2011 |
-| › | Source : ACOSS et CCMSA, données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales |
-| › Évaluation | Cf. fiche n° NS1 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (juin 2011) |
-<!-- /tableau -->
+<!-- champs id=p031-t149 -->
+- **Entrée en vigueur :** 1er juillet 2003 pour le régime général Dernière modification entrée en vigueur le 1er janvier 2012
+- **Données chiffrées :** 10,75 millions de salariés
+- **Données chiffrées :** 1,55 millions d’employeurs
+- **Coût :** 20,7 Md€ en 2011
+- **Source :** ACOSS et CCMSA, données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales
+- **Évaluation :** Cf. fiche n° NS1 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (juin 2011)
+<!-- /champs -->
 
 <!-- p. 32 -->
 <!-- pied-page: 28 -->
@@ -1020,17 +1021,20 @@ La loi de finances rectificative pour 2012 a supprimé le dispositif d’exonér
 
 Recensement des autres dispositifs concourant au même objectif
 
-<!-- tableau id=p033-t592 pages=33 -->
 Aucun autre dispositif ne vise à soutenir le recours aux heures supplémentaires dans les entreprises de moins de 20 salariés.
 
-|  |  |
-| --- | --- |
-| Entrée en vigueur | Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007 |
-| › Données chiffrées | Champ : tous régimes sauf fonction publique d’état Effectifs exonérés : 5,4 millions Etablissements déclarants : 0,9 million Coût : 3,4 Md€ en 2011, prévisions 2012 : 0,5 Md€ |
-| › | Source : ACOSS et CCMSA, données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure compensée par affectation de ressources fiscales en 2012, par l’affectation d’une part de TVA nette en 2013 et une dotation budgétaire à compter de 2014 |
-| › Évaluation | Cf. fiche n° NS2 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (juin 2011) |
-<!-- /tableau -->
+<!-- champs id=p033-t592 -->
+- **Entrée en vigueur :** Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées :**
+- **Champ :** tous régimes sauf fonction publique d’état
+- **Effectifs exonérés :** 5,4 millions
+- **Etablissements déclarants :** 0,9 million
+- **Coût :** 3,4 Md€ en 2011, prévisions 2012 : 0,5 Md€
+- **Source :** ACOSS et CCMSA, données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure compensée par affectation de ressources fiscales en 2012, par l’affectation d’une part de TVA nette en 2013 et une dotation budgétaire à compter de 2014
+- **Évaluation :** Cf. fiche n° NS2 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (juin 2011)
+<!-- /champs -->
 
 <!-- p. 34 -->
 <!-- pied-page: 30 -->

@@ -1167,15 +1167,16 @@ Recensement des autres dispositifs concourant au même objectif
 
 Des exonérations ciblées renforcent les effets de la réduction dans les zones et secteurs en difficulté ou prioritaires (cf. partie 2.A. 4 à 6 de la présente annexe). Le CICE contribue à l’objectif d’amélioration de l’emploi, dans un cadre non limité aux salaires les plus faibles, puisqu’il est calculé en fonction des rémunérations allant jusqu’à 2,5 fois le SMIC annuel.
 
-<!-- tableau id=p036-t174 pages=36 -->
-|  |  |
-| --- | --- |
-| Entrée en vigueur | 1er juillet 2003 pour le régime général Dernière modification entrée en vigueur le 1er janvier 2012 |
-| › Données chiffrées (2012) | 10,36 millions de salariés 1,56 millions d’employeurs Coût : 20,582 Md€ |
-| › | Source : ACOSS, CCMSA, et autres régimes concernés données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales |
-| › Évaluation | Dispositif pleinement efficient selon le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 (fiche NS1) |
-<!-- /tableau -->
+<!-- champs id=p036-t174 -->
+- **Entrée en vigueur :** 1er juillet 2003 pour le régime général Dernière modification entrée en vigueur le 1er janvier 2012
+- **Données chiffrées (2012) :** 10,36 millions de salariés
+- **Données chiffrées (2012) :** 1,56 millions d’employeurs
+- **Coût :** 20,582 Md€
+- **Source :** ACOSS, CCMSA, et autres régimes concernés données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales
+- **Évaluation :** Dispositif pleinement efficient selon le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 (fiche NS1)
+<!-- /champs -->
 
 <!-- p. 37 -->
 <!-- pied-page: 33 -->
@@ -1250,18 +1251,21 @@ La deuxième loi de finances rectificative pour 2012 a supprimé le dispositif d
 
 Recensement des autres dispositifs concourant au même objectif
 
-<!-- tableau id=p039-t149 pages=39 -->
 Aucun autre dispositif ne vise à soutenir le recours aux heures supplémentaires dans les entreprises de moins de 20 salariés. (1)
 
-|  |  |
-| --- | --- |
-| Entrée en vigueur | Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007 |
-| › Données chiffrées (2012) | Champ : tous régimes sauf fonction publique d’état Effectifs exonérés : 4,64 millions Etablissements déclarants : 0,8 million Coût : 2 998 M€(1) |
-| › | Source : ACOSS et CCMSA, données comptables sur 2012, sous l’empire du précédent dispositif jusqu’au 1er septembre 2013 (cotisations salariales et déduction forfaitaire pour les entreprises de moins de 20 et de plus de 20). Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure compensée par l’affectation d’une part de TVA nette en 2013 (0,33 % en 2013 et 0,34 % en 2014). |
-| › Évaluation | Dispositif jugé peu efficient dans sa version antérieure à la loi de finances rectificative pour 2012 (cf. fiche n° NS2 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011). Non évalué dans sa nouvelle configuration. |
-| › Textes | Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire N° DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N° DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N° DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N° DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012. |
-<!-- /tableau -->
+<!-- champs id=p039-t149 -->
+- **Entrée en vigueur :** Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées (2012) :**
+- **Champ :** tous régimes sauf fonction publique d’état
+- **Effectifs exonérés :** 4,64 millions
+- **Etablissements déclarants :** 0,8 million
+- **Coût :** 2 998 M€(1)
+- **Source :** ACOSS et CCMSA, données comptables sur 2012, sous l’empire du précédent dispositif jusqu’au 1er septembre 2013 (cotisations salariales et déduction forfaitaire pour les entreprises de moins de 20 et de plus de 20).
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure compensée par l’affectation d’une part de TVA nette en 2013 (0,33 % en 2013 et 0,34 % en 2014).
+- **Évaluation :** Dispositif jugé peu efficient dans sa version antérieure à la loi de finances rectificative pour 2012 (cf. fiche n° NS2 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011). Non évalué dans sa nouvelle configuration.
+- **Textes :** Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire N° DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N° DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N° DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N° DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
+<!-- /champs -->
 
 (1) Comme indiqué dans l’introduction, pour l’année 2012, les déclarations des employeurs tous régimes confondus permettent de chiffrer à 3,0 Md€ le coût des exonérations sur les heures supplémentaires, en faisant masse de celles effectuées avant et après l’aménagement de la loi TEPA par la loi du 16 août susmentionnée (contre 3,4 Md€ en 2011). La déduction forfaitaire limitée à 1,50 € par heure supplémentaire, dans les entreprises de moins de 20 salariés, devrait engendrer un coût de 549 M€, tous régimes confondus, en 2013.
 

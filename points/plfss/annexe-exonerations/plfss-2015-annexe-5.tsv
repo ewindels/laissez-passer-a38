@@ -227,3 +227,11 @@ p009-t206	73	2	71600000	1000000
 p009-t206	73	3	18300000	1000000	
 p009-t206	74	2	38828000000	1000000	
 p009-t206	74	3	34233000000	1000000	
+p039-t147	*	*			dispositif:reduction-generale exercice:2013
+p039-t147	1	0	10800000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p039-t147	2	0	1550000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p039-t147	3	0	20698700000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p042-t166	*	*			dispositif:deductions-heures-supplementaires exercice:2013
+p042-t166	3	0	2082600		grandeur:beneficiaires statut:realisation unite:salarie
+p042-t166	4	0	551112		grandeur:beneficiaires statut:realisation unite:etablissement
+p042-t166	5	0	560600000	1000000	administration:robss etape:execution grandeur:cout unite:euro

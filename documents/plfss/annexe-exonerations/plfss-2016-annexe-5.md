@@ -1348,17 +1348,19 @@ La baisse du taux de cotisations d’allocations familiales de 1,8 point pour le
 
 Ce dispositif est pleinement efficient selon le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 (fiche NS1).
 
-<!-- tableau id=p043-t268 pages=43 -->
 Ce dispositif n’a pas fait l’objet d’évaluation dans sa version issue de la loi de finance rectificative de sécurité sociale pour 2014.
 
-|  |  |
-| --- | --- |
-| Entrée en vigueur | 1er juillet 2003 pour le régime général Dernière modification entrant en vigueur le 1er janvier 2015 |
-| › Données chiffrées | Effectifs salariés 2014 : 10,8 millions (10,36 millions en 2012 ; 10,8 millions en 2013) Effectifs employeurs 2014 : 1,54 millions (1,56 millions en 2012 ; 1,55 millions en 2013) Coût 2014 : 20 883 M€ (20 582 M€ en 2012 ; 20 698,7 M€ en 2013) |
-| › | Source: ACOSS, CCMSA, et autres régimes concernés données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales |
-| › Textes | Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2014-1688 du 29 décembre 2014 relatif à la mise en œuvre de la réduction générale des cotisations et contributions patronales. CIRCULAIRE N° DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. |
-<!-- /tableau -->
+<!-- champs id=p043-t268 -->
+- **Entrée en vigueur :** 1er juillet 2003 pour le régime général Dernière modification entrant en vigueur le 1er janvier 2015
+- **Données chiffrées :**
+- **Effectifs salariés 2014 :** 10,8 millions (10,36 millions en 2012 ; 10,8 millions en 2013)
+- **Effectifs employeurs 2014 :** 1,54 millions (1,56 millions en 2012 ; 1,55 millions en 2013)
+- **Coût 2014 :** 20 883 M€ (20 582 M€ en 2012 ; 20 698,7 M€ en 2013)
+- **Source :** ACOSS, CCMSA, et autres régimes concernés données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales
+- **Textes :** Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2014-1688 du 29 décembre 2014 relatif à la mise en œuvre de la réduction générale des cotisations et contributions patronales. CIRCULAIRE N° DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales.
+<!-- /champs -->
 
 <!-- p. 44 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
@@ -1540,15 +1542,17 @@ Le dispositif a été jugé peu efficient dans sa version antérieure à la loi 
 
 Il n’a pas fait l’objet d’une évaluation dans sa nouvelle configuration dans le cadre du rapport IGAS-IGF sur la revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015.
 
-<!-- tableau id=p049-t289 pages=49 -->
-|  |  |
-| --- | --- |
-| Entrée en vigueur | Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007 |
-| › Données chiffrées | Effectifs exonérés en 2014 : 2 019 896 (2 082 600 en 2013) Établissements déclarants en 2014 : 538 453 (551 112 en 2013) Coût en 2014 : 494 M€ (560,6 M€ en 2013) |
-| › | Source : ACOSS et CCMSA Fiabilité du chiffrage: très bonne |
-| › Compensation | Mesure compensée par l’affectation d’une part de TVA nette en 2013 (0,33% en 2013 et 0,34% en 2014). |
-| › Textes | Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire N°DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012. |
-<!-- /tableau -->
+<!-- champs id=p049-t289 -->
+- **Entrée en vigueur :** Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées :**
+- **Effectifs exonérés en 2014 :** 2 019 896 (2 082 600 en 2013)
+- **Établissements déclarants en 2014 :** 538 453 (551 112 en 2013)
+- **Coût en 2014 :** 494 M€ (560,6 M€ en 2013)
+- **Source :** ACOSS et CCMSA
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure compensée par l’affectation d’une part de TVA nette en 2013 (0,33% en 2013 et 0,34% en 2014).
+- **Textes :** Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire N°DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
+<!-- /champs -->
 
 <!-- p. 50 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->

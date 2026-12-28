@@ -1291,17 +1291,18 @@ L’article 12 de la loi de financement de la sécurité sociale pour 2011 a ann
 
 Recensement des autres dispositifs concourant au même objectif
 
-<!-- tableau id=p036-t589 pages=36 -->
 Des exonérations ciblées renforcent les effets de la réduction dans les zones et secteurs en difficulté ou prioritaires (cf. partie 2.A. 4 à 6 de la présente annexe).
 
-|  |  |
-| --- | --- |
-| Entrée en vigueur | 1er juillet 2003 pour le régime général Dernière modification entrée en vigueur le 1er janvier 2011 |
-| › Données chiffrées | 10,5 millions de salariés 1,6 millions d’employeurs Coût : 21,9 MdE en 2010 |
-| › | Source : ACOSS et CCMSA, données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales |
-| › Évaluation | Cf. fiche n° NS1 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (juin 2011) |
-<!-- /tableau -->
+<!-- champs id=p036-t589 -->
+- **Entrée en vigueur :** 1er juillet 2003 pour le régime général Dernière modification entrée en vigueur le 1er janvier 2011
+- **Données chiffrées :** 10,5 millions de salariés
+- **Données chiffrées :** 1,6 millions d’employeurs
+- **Coût :** 21,9 MdE en 2010
+- **Source :** ACOSS et CCMSA, données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales
+- **Évaluation :** Cf. fiche n° NS1 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (juin 2011)
+<!-- /champs -->
 
 <!-- p. 37 -->
 <!-- pied-page: 33 -->
@@ -1388,17 +1389,20 @@ de la défiscalisation des heures supplémentaires au rachat, par l’employeur,
 
 Recensement des autres dispositifs concourant au même objectif
 
-<!-- tableau id=p039-t255 pages=39 -->
 La rémunération des heures supplémentaires ou complémentaires bénéficie d’une exonération d’impôt sur le revenu au bénéfice du salarié.
 
-|  |  |
-| --- | --- |
-| Entrée en vigueur | Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007 |
-| › Données chiffrées | Champ : tous régimes sauf fonction publique d’État Effectifs exonérés : 5 millions Établissements déclarants : 0,8 million Coût : 3,2 MdE |
-| › | Source : ACOSS et CCMSA, données comptables Fiabilité du chiffrage : très bonne |
-| › Compensation | Mesure compensée par affectation de ressources fiscales |
-| › Évaluation | Cf. fiche n° NS2 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (juin 2011) |
-<!-- /tableau -->
+<!-- champs id=p039-t255 -->
+- **Entrée en vigueur :** Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées :**
+- **Champ :** tous régimes sauf fonction publique d’État
+- **Effectifs exonérés :** 5 millions
+- **Établissements déclarants :** 0,8 million
+- **Coût :** 3,2 MdE
+- **Source :** ACOSS et CCMSA, données comptables
+- **Fiabilité du chiffrage :** très bonne
+- **Compensation :** Mesure compensée par affectation de ressources fiscales
+- **Évaluation :** Cf. fiche n° NS2 du rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (juin 2011)
+<!-- /champs -->
 
 <!-- p. 40 -->
 <!-- pied-page: 36 -->
