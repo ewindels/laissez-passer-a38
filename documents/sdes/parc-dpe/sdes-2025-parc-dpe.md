@@ -318,29 +318,29 @@ Afin de mieux refléter les spécificités du bouquet électrique français et c
 
 Le tableau ci-dessous présente l’estimation du nombre et du taux de passoires énergétiques au 1er janvier 2025, selon certaines caractéristiques (surface, type de logement, statut d’occupation, énergie de chauffage), avec et sans l’application de la modification du coefficient de conversion de l'électricité. Selon les estimations, avec l’application du nouveau coefficient, environ 700 000 résidences principales sortiraient du statut de passoires énergétiques1, ce qui conduirait à une baisse du taux de passoires énergétiques au sein des résidences principales de 2,2 points, soit un taux de 10,4 % au lieu de 12,7 % au 1er janvier 2025.
 
-Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2025 avant et après la révision du coefficient de conversion de l'électricité en énergie primaire selon les caractéristiques du logement
-
 <!-- tableau id=p006-t476 pages=6 -->
-|  |  | Avant révision du coefficient (cep = 2,3) › en milliers | Avant révision du coefficient (cep = 2,3) › Nombre de passoires en milliers | Avant révision du coefficient (cep = 2,3) › en % | Avant révision du coefficient (cep = 2,3) › Taux de passoires en % | Après révision du coefficient (cep = 1,9) › en milliers | Après révision du coefficient (cep = 1,9) › Nombre de passoires en milliers | Après révision du coefficient (cep = 1,9) › en % | Après révision du coefficient (cep = 1,9) › Taux de passoires en % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Résidences principales |  | 3 915 |  | 12,7 |  | 3 221 |  | 10,4 |
-| Tranches de surface |  |  |  |  |  |  |  |  |  |
-| › Moins de 30 m2 |  |  | 337 |  | 19,9 |  | 233 |  | 13,8 |
-| › De 30 à moins de 60 m2 |  |  | 1 015 |  | 15,3 |  | 811 |  | 12,2 |
-| › De 60 à moins de 100 m² |  |  | 1 695 |  | 12,2 |  | 1 430 |  | 10,3 |
-| › Plus de 100 m² |  |  | 868 |  | 9,9 |  | 746 |  | 8,5 |
-| Type de logement |  |  |  |  |  |  |  |  |  |
-| › Appartement |  |  | 1 349 |  | 9,7 |  | 1 029 |  | 7,4 |
-| › Maison |  |  | 2 566 |  | 15,1 |  | 2 193 |  | 12,9 |
-| Statut d'occupation |  |  |  |  |  |  |  |  |  |
-| › Locataire (parc privé) |  |  | 1 147 |  | 13,8 |  | 871 |  | 10,5 |
-| › Locataire (parc social) |  |  | 284 |  | 5,8 |  | 231 |  | 4,8 |
-| › Propriétaire occupant |  |  | 2 485 |  | 14,0 |  | 2 120 |  | 11,9 |
-| Énergie principale de chauffage |  |  |  |  |  |  |  |  |  |
-| › Électricité |  |  | 1 282 |  | 10,6 |  | 700 |  | 5,8 |
-| › Gaz |  |  | 993 |  | 9,1 |  | 950 |  | 8,7 |
-| › Fioul |  |  | 1 098 |  | 41,8 |  | 1 083 |  | 41,3 |
-| › Bois et autres |  |  | 543 |  | 10,4 |  | 488 |  | 9,4 |
+- **Titre** : Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2025 avant et après la révision du coefficient de conversion de l'électricité en énergie primaire selon les caractéristiques du logement
+
+|  | Avant révision du coefficient (cep = 2,3) › Nombre de passoires en milliers | Avant révision du coefficient (cep = 2,3) › Taux de passoires en % | Après révision du coefficient (cep = 1,9) › Nombre de passoires en milliers | Après révision du coefficient (cep = 1,9) › Taux de passoires en % |
+| --- | --- | --- | --- | --- |
+| Résidences principales | 3 915 | 12,7 | 3 221 | 10,4 |
+| Tranches de surface |  |  |  |  |
+| › Moins de 30 m2 | 337 | 19,9 | 233 | 13,8 |
+| › De 30 à moins de 60 m2 | 1 015 | 15,3 | 811 | 12,2 |
+| › De 60 à moins de 100 m² | 1 695 | 12,2 | 1 430 | 10,3 |
+| › Plus de 100 m² | 868 | 9,9 | 746 | 8,5 |
+| Type de logement |  |  |  |  |
+| › Appartement | 1 349 | 9,7 | 1 029 | 7,4 |
+| › Maison | 2 566 | 15,1 | 2 193 | 12,9 |
+| Statut d'occupation |  |  |  |  |
+| › Locataire (parc privé) | 1 147 | 13,8 | 871 | 10,5 |
+| › Locataire (parc social) | 284 | 5,8 | 231 | 4,8 |
+| › Propriétaire occupant | 2 485 | 14,0 | 2 120 | 11,9 |
+| Énergie principale de chauffage |  |  |  |  |
+| › Électricité | 1 282 | 10,6 | 700 | 5,8 |
+| › Gaz | 993 | 9,1 | 950 | 8,7 |
+| › Fioul | 1 098 | 41,8 | 1 083 | 41,3 |
+| › Bois et autres | 543 | 10,4 | 488 | 9,4 |
 
 - **Note** : statut d’occupation au 1er janvier 2022. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2024-mars 2025. Calculs SDES
 <!-- /tableau -->

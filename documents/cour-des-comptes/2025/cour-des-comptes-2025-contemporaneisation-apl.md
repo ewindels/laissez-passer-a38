@@ -1342,20 +1342,20 @@ Source : comptes du Fnal
 <!-- tableau id=p056-t399 pages=56 -->
 - **Titre** : Tableau n° 14 :  compte simplifié du Fnal, 2019 à 2022
 
-|  |  | Exécution, en M€ |  | 2019 |  | 2020 |  | 2021 |  | 2022 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses FNAL | APL |  | 7 567 |  | 7 291 |  | 6 892 |  | 6 843 |  |
-| › | ALS |  | 5 044 |  | 5 341 |  | 5 166 |  | 5 196 |  |
-| › | ALF |  | 4 051 |  | 3 986 |  | 3 617 |  | 3 374 |  |
-| › | Frais de gestion |  | 333 |  | 332 |  | 314 |  | 308 |  |
-| › | Total dépenses |  | 16 995 |  | 16 950 |  | 15 989 |  | 15 721 |  |
-| › Recettes FNAL | Cotisation employeur |  | 2 772 |  | 2 477 |  | 2 600 |  | 2 682 |  |
-| › | Taxe sur les plus-values immobilières |  | 43 |  | 43 |  | 43 |  | 0 |  |
-| › | Contribution TSB |  | 116 |  | 116 |  | 66 |  | 66 |  |
-| › | PEEC |  |  |  | 500 |  | 1000 |  | 0 |  |
-| › | Contribution P 109 |  | 14 059 |  | 13 880 |  | 12 427 |  | 13 070 |  |
-| › | Total recettes |  | 16 990 |  | 17 016 |  | 16 136 |  | 15 818 |  |
-|  | Évolution dette du FNAL |  |  | 5 |  | -66 |  | -147 |  | -97 |
+|  | Exécution, en M€ | 2019 | 2020 | 2021 | 2022 |
+| --- | --- | --- | --- | --- | --- |
+| Dépenses FNAL | APL | 7 567 | 7 291 | 6 892 | 6 843 |
+| Dépenses FNAL | ALS | 5 044 | 5 341 | 5 166 | 5 196 |
+| Dépenses FNAL | ALF | 4 051 | 3 986 | 3 617 | 3 374 |
+| Dépenses FNAL | Frais de gestion | 333 | 332 | 314 | 308 |
+| Dépenses FNAL | Total dépenses | 16 995 | 16 950 | 15 989 | 15 721 |
+| Recettes FNAL | Cotisation employeur | 2 772 | 2 477 | 2 600 | 2 682 |
+| Recettes FNAL | Taxe sur les plus-values immobilières | 43 | 43 | 43 | 0 |
+| Recettes FNAL | Contribution TSB | 116 | 116 | 66 | 66 |
+| Recettes FNAL | PEEC |  | 500 | 1000 | 0 |
+| Recettes FNAL | Contribution P 109 | 14 059 | 13 880 | 12 427 | 13 070 |
+| Recettes FNAL | Total recettes | 16 990 | 17 016 | 16 136 | 15 818 |
+|  | Évolution dette du FNAL | 5 | -66 | -147 | -97 |
 
 - **Source** : rapport annuel de performance du programme 109
 <!-- /tableau -->

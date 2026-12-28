@@ -3581,10 +3581,8 @@ On s’intéresse ici au taux de logements du périmètre de l’encadrement qui
 <!-- p. 167 -->
 <!-- entete-page: ANNEXES 167 -->
 
-###### Tableau n° 43 : taux moyen de logements dont les loyers se situent en dehors
-
 <!-- tableau id=p167-t149 pages=167 -->
-- **Titre** : des bornes réglementaires pour chaque année d’arrêté préfectoral
+- **Titre** : Tableau n° 43 : taux moyen de logements dont les loyers se situent en dehors des bornes réglementaires pour chaque année d’arrêté préfectoral
 
 | Territoire | % d’observations > loyer de référence majoré | % d’observations < loyer de référence minoré |
 | --- | --- | --- |
@@ -3608,18 +3606,16 @@ C’est un ordre de grandeur plutôt élevé au regard des effets juridiques du 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
 
-###### Tableau n° 44 : part des logements relevant d’une catégorie réglementaire
-
 <!-- tableau id=p168-t149 pages=168 -->
-- **Titre** : à forte concentration de loyers au-dessus du plafond majoré
+- **Titre** : Tableau n° 44 : part des logements relevant d’une catégorie réglementaire à forte concentration de loyers au-dessus du plafond majoré
 
 | Territoire | % de logements se situant dans une catégorie réglementaire dont plus de 40% des observations dépasse le loyer de référence majoré | % de logements se situant dans une catégorie réglementaire dont plus de 60% des observations dépasse le loyer de référence majoré |
 | --- | --- | --- |
 | Bordeaux, Grenoble, Paris | 0,0-0,7 % | 0,0 % |
-| › Lyon, Lille, Montpellier | 1,1-1,3 % | 0,0-0,2 % |
-| ›› Pays Basque | 2,9 % | 0,0 % |
-| ›› Est Ensemble | 8,8 % | 1,2 % |
-| › Plaine Commune | 19,3 % | 2,3 % |
+| Lyon, Lille, Montpellier | 1,1-1,3 % | 0,0-0,2 % |
+| Pays Basque | 2,9 % | 0,0 % |
+| Est Ensemble | 8,8 % | 1,2 % |
+| Plaine Commune | 19,3 % | 2,3 % |
 
 - **Source** : Cour des comptes à partir des bases pondérées des OLL Champ : périmètre des communes soumises à l’encadrement ; logements loués vides uniquement et le cas échéant hors maisons individuelles (pour les territoires qui les distinguent dans les arrêtés). Pour chaque territoire ne sont considérés que les millésimes de données pour lesquelles un arrêté préfectoral a été pris (avec une correspondance : données de l’année N-1 pour un arrêté pris l’année N). Indicateurs : part pondérée des observations situées dans une cellule zone x pièces x époque dont plus de 40 % (60 %) des observations se situe au-dessus du loyer majoré, en moyenne sur l’ensemble des années d’encadrement par territoire. Point de vigilance : pour Paris et les deux EPT les données pondérées sont calibrées pour cibler la référence arrêtée indexée sur l’IRL ; les taux présentés ne reflètent pas la distribution réelle du marché et constituent des ordres de grandeur. Comme évoqué plus haut par construction du zonage en banlieue parisienne (2.4), les effectifs sont par ailleurs très faibles pour chacun des EPT et la représentativité des résultats n’y est donc pas garantie.
 <!-- /tableau -->

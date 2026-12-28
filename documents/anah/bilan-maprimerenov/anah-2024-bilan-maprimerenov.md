@@ -323,12 +323,11 @@ Données complémentaires en annexes
 POUR LA RÉNOVATION PAR GESTE
 
 <!-- tableau id=p011-t261 pages=11 -->
-|  |  |  |
-| --- | --- | --- |
 |  | Montant moyen des travaux déclarés (TTC) | Montant moyen de subvention MaPrimeRénov’ |
-| › TMO | 12 437 € | 5 127 € |
-| ›› MO | 12 018 € | 3 360 € |
-| ›› INT | 12 086 € | 2 023 € |
+| --- | --- | --- |
+| TMO | 12 437 € | 5 127 € |
+| MO | 12 018 € | 3 360 € |
+| INT | 12 086 € | 2 023 € |
 <!-- /tableau -->
 
 #### INT 33%
@@ -377,7 +376,7 @@ DE MÉNAGES AUX REVENUS INTERMÉDIAIRES
 | Données 2024 À l’engagement sur MPR parcours accompagné | Montant moyen des travaux déclarés | Montant moyen de subvention MaPrimeRénov’ |
 | --- | --- | --- |
 | TMO/MO | 53 200 € HT | 39 680 € |
-| › INT/SUP | 60 084 € TTC | 23 017 € |
+| INT/SUP | 60 084 € TTC | 23 017 € |
 <!-- /tableau -->
 
 61%
@@ -386,13 +385,13 @@ DE MÉNAGES AUX REVENUS TRÈS MODESTES
 
 20%
 
-<!-- tableau id=p012-t436 pages=12 -->
-- **Titre** : DE MÉNAGES AUX REVENUS MODESTES
+DE MÉNAGES AUX REVENUS MODESTES
 
+<!-- tableau id=p012-t436 pages=12 -->
 | Comparaison 2023 Dossiers engagés | Montant moyen des travaux réalisés | Montant moyen de subvention MaPrimeRénov’ |
 | --- | --- | --- |
 | MPR Sérénité | 31 775 € HT | 15 590 € |
-| › MPR rénovation globale | 47 454 € TTC | 7 712 € |
+| MPR rénovation globale | 47 454 € TTC | 7 712 € |
 <!-- /tableau -->
 
 *Y compris les rénovations énergétiques financées par Ma Prime Logement Décent et Loc’Avantages
@@ -580,41 +579,37 @@ OU PORTE-FENÊTRES
 <!-- tableau id=p018-t138 pages=18 -->
 - **Titre** : PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
 
-| Plafond des dépenses éligibles MPR (à titre indicatif) | Nombre de gestes de travaux engagés | % en nombre de travaux engagés | Montants de travaux engagés | Montants de subventions engagées | Montants moyens des travaux | Montants moyens des subventions |
-| --- | --- | --- | --- | --- | --- | --- |
-| 800 € | 4 822 | 2% | 3 028 625 € | 2 160 567 € | 628 € | 448 € |
-| NC | 387 | 0% | 257 338 € | 40 639 € | 665 € | 105 € |
-| 75€/m² | 78 | 0% | 712 451 € | 498 740 € | 9 134 € | 6 394 € |
-| 16 000 € | 1 933 | 1% | 35 717 056 € | 10 616 118 € | 18 478 € | 5 492 € |
-| 18 000 € | 8 993 | 3% | 167 172 824 € | 63 912 325 € | 18 589 € | 7 107 € |
-| 4 000 € | 541 | 0% | 671 038 € | 165 560 € | 1 240 € | 306 € |
-| 16 000 € | 16 232 | 5% | 238 864 156 € | 137 355 172 € | 14 716 € | 8 462 € |
-| 7 000 € | 10 417 | 3% | 54 750 491 € | 36 718 324 € | 5 256 € | 3 525 € |
-| 2 600 € | 1 284 | 0% | 3 835 128 € | 1 511 326 € | 2 987 € | 1 177 € |
-| 3 500 € | 29 325 | 9% | 99 642 515 € | 25 663 562 € | 3 398 € | 875 € |
-| 4 000 € | 7 388 | 2% | 8 822 007 € | 5 308 420 € | 1 194 € | 719 € |
-| 4 000 € | 8 832 | 3% | 60 231 412 € | 10 866 553 € | 6 820 € | 1 230 € |
-| 75 €/m² | 8 693 | 3% | 82 016 286 € | 12 924 647 € | 9 435 € | 1 487 € |
-| 180 €/m² | 574 | 0% | 7 788 289 € | 2 625 659 € | 13 568 € | 4 574 € |
-| 150 €/m² | 24 147 | 8% | 464 301 591 € | 116 625 449 € | 19 228 € | 4 830 € |
-| 70 €/m² | 5 033 | 2% | 32 943 629 € | 7 542 466 € | 6 546 € | 1 499 € |
-| 4 000 € | 744 | 0% | 4 118 390 € | 1 425 046 € | 5 535 € | 1 915 € |
-| 4 000 € | 34 562 | 11% | 205 951 076 € | 51 326 715 € | 5 959 € | 1 485 € |
-| 5 000 € | 57 934 | 18% | 343 579 305 € | 100 514 519 € | 5 931 € | 1 735 € |
-| 12 000 € | 68 078 | 21% | 986 927 224 € | 265 135 815 € | 14 497 € | 3 895 € |
-| 18 000 € | 2 270 | 1% | 44 745 252 € | 19 665 313 € | 19 712 € | 8 663 € |
-| 200€/m² | 221 | 0% | 1 864 807 € | 636 627 € | 8 438 € | 2 881 € |
-| 200€/m² | 2 | 0% | 4 964 € | 975 € | 2 482 € | 488 € |
-| 200€/m² | 2 | 0% | 24 213 € | 4 150 € | 12 107 € | 2 075 € |
-| 1000 €/équipement | 17 198 | 5% | 151 958 231 € | 8 146 952 € | 8 836 € | 474 € |
-| 1 800 € | 150 | 0% | 349 071 € | 79 854 € | 2 327 € | 532 € |
-| 75€/m² | 34 | 0% | 648 431 € | 241 105 € | 19 072 € | 7 091 € |
-| 6 000 € | 9 483 | 3% | 41 825 962 € | 21 424 020 € | 4 411 € | 2 259 € |
+| Type de travaux | Plafond des dépenses éligibles MPR (à titre indicatif) | Nombre de gestes de travaux engagés | % en nombre de travaux engagés | Montants de travaux engagés | Montants de subventions engagées | Montants moyens des travaux | Montants moyens des subventions |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Audit énergétique | 800 € | 4 822 | 2% | 3 028 625 € | 2 160 567 € | 628 € | 448 € |
+| Audit énergétique pour rénovation globale | NC | 387 | 0% | 257 338 € | 40 639 € | 665 € | 105 € |
+| Bardage ventilé (uniquement en outre-mer) | 75€/m² | 78 | 0% | 712 451 € | 498 740 € | 9 134 € | 6 394 € |
+| Chaudière à bûches | 16 000 € | 1 933 | 1% | 35 717 056 € | 10 616 118 € | 18 478 € | 5 492 € |
+| Chaudière à granulés | 18 000 € | 8 993 | 3% | 167 172 824 € | 63 912 325 € | 18 589 € | 7 107 € |
+| Chaudière gaz THPE | 4 000 € | 541 | 0% | 671 038 € | 165 560 € | 1 240 € | 306 € |
+| Chauffage solaire combiné | 16 000 € | 16 232 | 5% | 238 864 156 € | 137 355 172 € | 14 716 € | 8 462 € |
+| Chauffe-eau solaire individuel | 7 000 € | 10 417 | 3% | 54 750 491 € | 36 718 324 € | 5 256 € | 3 525 € |
+| Chauffe-eau solaire individuel Outre-mer (uniquement en outre-mer) | 2 600 € | 1 284 | 0% | 3 835 128 € | 1 511 326 € | 2 987 € | 1 177 € |
+| Chauffe-eau thermodynamique | 3 500 € | 29 325 | 9% | 99 642 515 € | 25 663 562 € | 3 398 € | 875 € |
+| Dépose de cuve à fioul | 4 000 € | 7 388 | 2% | 8 822 007 € | 5 308 420 € | 1 194 € | 719 € |
+| Foyer fermé, insert | 4 000 € | 8 832 | 3% | 60 231 412 € | 10 866 553 € | 6 820 € | 1 230 € |
+| Isolation de la toiture en pente - plafond de combles | 75 €/m² | 8 693 | 3% | 82 016 286 € | 12 924 647 € | 9 435 € | 1 487 € |
+| Isolation de la toiture-terrasse | 180 €/m² | 574 | 0% | 7 788 289 € | 2 625 659 € | 13 568 € | 4 574 € |
+| Isolation des murs par l'extérieur | 150 €/m² | 24 147 | 8% | 464 301 591 € | 116 625 449 € | 19 228 € | 4 830 € |
+| Isolation des murs par l'intérieur | 70 €/m² | 5 033 | 2% | 32 943 629 € | 7 542 466 € | 6 546 € | 1 499 € |
+| Partie thermique d'un panneau hybride | 4 000 € | 744 | 0% | 4 118 390 € | 1 425 046 € | 5 535 € | 1 915 € |
+| Poêle à bûches | 4 000 € | 34 562 | 11% | 205 951 076 € | 51 326 715 € | 5 959 € | 1 485 € |
+| Poêle à granulés | 5 000 € | 57 934 | 18% | 343 579 305 € | 100 514 519 € | 5 931 € | 1 735 € |
+| Pompe à chaleur air / eau | 12 000 € | 68 078 | 21% | 986 927 224 € | 265 135 815 € | 14 497 € | 3 895 € |
+| Pompes à chaleur géothermique | 18 000 € | 2 270 | 1% | 44 745 252 € | 19 665 313 € | 19 712 € | 8 663 € |
+| Protection solaire de toiture (uniquement en outre-mer) | 200€/m² | 221 | 0% | 1 864 807 € | 636 627 € | 8 438 € | 2 881 € |
+| Protection solaire des fenêtres (uniquement en outre-mer) | 200€/m² | 2 | 0% | 4 964 € | 975 € | 2 482 € | 488 € |
+| Protection solaire des murs (uniquement en outre-mer) | 200€/m² | 2 | 0% | 24 213 € | 4 150 € | 12 107 € | 2 075 € |
+| Remplacement des fenêtres ou porte-fenêtres | 1000 €/équipement | 17 198 | 5% | 151 958 231 € | 8 146 952 € | 8 836 € | 474 € |
+| Réseau de chaleur et de froid | 1 800 € | 150 | 0% | 349 071 € | 79 854 € | 2 327 € | 532 € |
+| Sur-toiture ventilée (uniquement en outre-mer) | 75€/m² | 34 | 0% | 648 431 € | 241 105 € | 19 072 € | 7 091 € |
+| Ventilation double flux | 6 000 € | 9 483 | 3% | 41 825 962 € | 21 424 020 € | 4 411 € | 2 259 € |
 <!-- /tableau -->
-
-Type de travaux
-
-Audit énergétique Audit énergétique pour rénovation globale Bardage ventilé (uniquement en outre-mer) Chaudière à bûches Chaudière à granulés Chaudière gaz THPE Chauffage solaire combiné Chauffe-eau solaire individuel Chauffe-eau solaire individuel Outre-mer (uniquement en outre-mer) Chauffe-eau thermodynamique Dépose de cuve à fioul Foyer fermé, insert Isolation de la toiture en pente - plafond de combles Isolation de la toiture-terrasse Isolation des murs par l'extérieur Isolation des murs par l'intérieur Partie thermique d'un panneau hybride Poêle à bûches Poêle à granulés Pompe à chaleur air / eau Pompes à chaleur géothermique Protection solaire de toiture (uniquement en outre-mer) Protection solaire des fenêtres (uniquement en outre-mer) Protection solaire des murs (uniquement en outre-mer) Remplacement des fenêtres ou porte-fenêtres Réseau de chaleur et de froid Sur-toiture ventilée (uniquement en outre-mer) Ventilation double flux
 
 <!-- p. 19 -->
 

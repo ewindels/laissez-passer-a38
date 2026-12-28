@@ -8854,7 +8854,7 @@ Dans le champ de la tarification effective du carbone au sens de l’OCDE, plusi
 En France en 2025, 71 % des émissions de GES sont soumises à une tarification effective positive du carbone. En considérant comme instruments uniquement la composante carbone et les quotas carbone, 57 % des émissions sont couvertes. Ce ratio pour la composante carbone prise seule est de 40 %, et de 18 % pour les quotas d’émissions seuls. Parmi les quotas d’émissions, certains sont distribués gratuitement par la Commission européenne aux entreprises, tandis que d’autres sont mis aux enchères. Ainsi 4 % des émissions françaises de GES sont soumises à des quotas d’émissions payants, et 43 % des émissions sont couvertes par des quotas payants ou par la composante carbone. En termes de recettes nettes, la composante carbone de l’accise sur les énergies a représenté en 2025 un montant de 6,6 milliards d’euros (cf. Tableau).
 
 <!-- tableau id=p302-t490 pages=302 -->
-- **Titre** : Tableau : chronique des montants de recettes fiscales nettes liées à la composante b    d   ’                        d     4 à      (   m      d  d’     )
+- **Titre** : Tableau : chronique des montants de recettes fiscales nettes liées à la composante carbone de l’accise sur les énergies de 2014 à 2025 (en milliards d’euros)
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -8234,7 +8234,7 @@ Le montant moyen des travaux aidés s’élève à 12 100 € par ménage en 202
 <!-- tableau id=p271-t133 pages=271 -->
 - **Titre** : Tableau 6 : Bénéficiaires de MaPrimeRénov' par gestes en 2024, dépenses en travaux et subventions selon le quintile de revenu disponible par unité de consommation des ménages occupants le logement bénéficiaire de l’aide
 
-| Quintile de revenu disponible par unité de consommati on | Ménages bénéficiaires › Nombre | Ménages bénéficiaires › Répart ition | Dépenses totales en travaux › Monta nt (en M€) | Dépenses totales en travaux › Répartiti on | Subventions Anah › Monta nt (en M€) | Subventions Anah › Répartiti on | Dépenses en travaux et subventions moyennes par ménage bénéficiaire › Dépens e moyen ne en travaux (en €) | Dépenses en travaux et subventions moyennes par ménage bénéficiaire › Subventi on moyenne (en €) | Dépenses en travaux et subventions moyennes par ménage bénéficiaire › Part de la subventi on dans la dépense en travaux |
+| Quintile de revenu disponible par unité de consommation | Ménages bénéficiaires › Nombre | Ménages bénéficiaires › Répartition | Dépenses totales en travaux › Montant (en M€) | Dépenses totales en travaux › Répartition | Subventions Anah › Montant (en M€) | Subventions Anah › Répartition | Dépenses en travaux et subventions moyennes par ménage bénéficiaire › Dépense moyenne en travaux (en €) | Dépenses en travaux et subventions moyennes par ménage bénéficiaire › Subvention moyenne (en €) | Dépenses en travaux et subventions moyennes par ménage bénéficiaire › Part de la subvention dans la dépense en travaux |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1er quintile | 32 100 | 13,1, % | 394,4 | 13,3 % | 149,1 | 19,0 % | 12 300 | 4 600 | 37,5 % |
 | 2ème quintile | 57 900 | 23,5 % | 679,5 | 22,9 % | 223,1 | 28,4 % | 11 700 | 3 800 | 32,6 % |
@@ -8792,15 +8792,15 @@ Dans le champ de la tarification effective du carbone au sens de l’OCDE, plusi
 
 En France en 2024, 71 % des émissions de GES sont soumises à une tarification effective positive du carbone. En considérant comme instruments uniquement la composante carbone et les quotas carbone, 57 % des émissions sont couvertes. Ce ratio pour la composante carbone prise seule est de 39 %, et de 18 % pour les quotas d’émissions seuls. Parmi les quotas d’émissions, certains sont distribués gratuitement par la Commission européenne aux entreprises, tandis que d’autres sont mis aux enchères. Ainsi 4 % des émissions françaises de GES sont soumises à des quotas d’émissions payants, et 39 % des émissions sont couvertes par des quotas payants ou par un taux plein de composante carbone. En termes de recettes nettes, la composante carbone de l’accise sur les énergies a représenté en 2024 un montant de 6,9 milliards d’euros (cf. Tableau).
 
-###### Tableau : chronique des montants de recettes fiscales nettes liées à la composante
-
-carbone de l’accise sur les énergies de 2014 à 2023 (en milliards d’euros) Note : l’année 2024 est basée sur des données de consommation de produits fossiles provisoires. Lecture : en 2024, les recettes fiscales nettes liées à la composante carbone de l’accise sur les énergies se sont élevées à 6,9 milliards d’euros.
-
 <!-- tableau id=p299-t519 pages=299 -->
+- **Titre** : Tableau : chronique des montants de recettes fiscales nettes liées à la composante carbone de l’accise sur les énergies de 2014 à 2023 (en milliards d’euros)
+
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes | 1,3 | 2,6 | 4,1 | 5,8 | 8,1 | 8,2 | 6,9 | 7,9 | 7,7 | 7,3 | 6,9 |
 
+- **Note** : l’année 2024 est basée sur des données de consommation de produits fossiles provisoires.
+- **Lecture** : en 2024, les recettes fiscales nettes liées à la composante carbone de l’accise sur les énergies se sont élevées à 6,9 milliards d’euros.
 - **Source** : CGDD, modèle Elfe version 2, septembre 2024.
 <!-- /tableau -->
 

@@ -327,13 +327,12 @@ Cet effort en faveur de la rénovation énergétique se poursuivra en 2027 :
 
 ### 1.1.1. Dans le parc privé
 
-<!-- tableau id=p015-t434 pages=15 -->
-- **Titre** : Le nombre de bénéficiaires ou de logements concernés pour chacun des principaux dispositifs sur la période 2020-2026 est renseigné dans le tableau ci-dessous :
+Le nombre de bénéficiaires ou de logements concernés pour chacun des principaux dispositifs sur la période 2020-2026 est renseigné dans le tableau ci-dessous :
 
+<!-- tableau id=p015-t434 pages=15 -->
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (prév) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CITE | 386 | 125 | / | / | / | / | / |
-| (ménages) | 740 | 565 |  |  |  |  |  |
+| CITE (ménages) | 386 740 | 125 565 | / | / | / | / | / |
 | CEE* (ménages, en milliers) | 1 776 | 2 081 | 1 207 | 1 572 | 1 203 | 1 710 | 1 481 |
 | Total MaPrimeRénov’** (logements) | 193 111 | 701 190 | 669 890 | 569 243 | 340 801 | 307 731 | 287 772 |
 | Eco-PTZ individuels et copropriété (logements) | 43 994 | 63 146 | 83 707 | 110 187 | 120 678 | 136 395 | 134 000 |
@@ -342,9 +341,9 @@ Cet effort en faveur de la rénovation énergétique se poursuivra en 2027 :
 - **Note** : * Les données sur les CEE correspondant aux années 2025 et 2026 sont encore en cours de consolidation. ** total des dossiers MPR, MPRS, MPR Parcours Accompagné, MPR Copropriétés, Loc’Avantages avec travaux de rénovation énergétique et travaux de rénovation énergétique financés par Ma Prime Logement Décent
 <!-- /tableau -->
 
-<!-- tableau id=p015-t716 pages=15-16 -->
-- **Titre** : 1.1.2. Dans le parc social
+### 1.1.2. Dans le parc social
 
+<!-- tableau id=p015-t716 pages=15-16 -->
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (prév) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plan de relance (logements) | / | 37 037 | 11 508 | / | / | / | / |
@@ -1554,42 +1553,26 @@ Op. stand. Classique Montant estimé (M€)
 Clef de lecture : Les rénovations énergétiques financées avec le dispositif MaPrimeRénov’ Parcours accompagné en 2024 permettent d’économiser la production de 1,3 TWh/an d’énergie pour le parc de logement résidentiel. Ce résultat représente une moyenne de 25,6 MWh/an par logement financé.
 
 <!-- tableau id=p053-t264 pages=53 -->
-|  |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |  | 2026 (prev) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rénovation énergétique du parc privé |  |  |  |  |  |  |  |  |  |
-| › | CITE | 1,4 | 0,6 | / | / | / | / | / |  |
-| › | (TWh/an) |  |  |  |  |  |  |  |  |
-| › | CITE | 3,7 | 3,2 | / | / | / | / | / |  |
-| › | (MWh/an et par logement) |  |  |  |  |  |  |  |  |
-| › | MPR « par geste » | 0,8 | 3,7 | 3,6 | 2,9 | 1,5 | 1,1 0,9 6,0 6,0 |  |  |
-| › | (TWh/an) |  |  |  |  |  |  |  |  |
-| › | MPR « par geste » | 6,0 | 6,0 | 6,4 | 6,3 | 6,0 |  |  |  |
-| › | (MWh/an et par logement) |  |  |  |  |  |  |  |  |
-| › | MPR Sérénité | 0,6 | 0,7 | 0,6 | 0,5 | / | / | / |  |
-| › | (TWh/an) |  |  |  |  |  |  |  |  |
-| › | MPR Sérénité | 14,5 | 17,4 | 18,0 | 16,8 | / | / | / |  |
-| › | (MWh/an et par logement) |  |  |  |  |  |  |  |  |
-| › | MPR Parcours Accompagné | / | / | / | / | 1,3 | 1,5 1,6 25,2 24,8 |  |  |
-| › | (TWh/an) |  |  |  |  |  |  |  |  |
-| › | MPR Parcours Accompagné | / | / | / | / | 25,6 |  |  |  |
-| › | (MWh/an et par logement) |  |  |  |  |  |  |  |  |
-| › | Loc’Avantages avec travaux | 0,1 | 0,1 | 0,07 | 0,06 | 0,05 | 0,04 | 0,04 |  |
-| › | (TWh/an) |  |  |  |  |  |  |  |  |
-| › | Loc’Avantages avec travaux | 17,9 | 17,8 | 17,1 | 15,3 | 14,5 | 14,5 | 14,5 |  |
-| › | (MWh/an et par logement) |  |  |  |  |  |  |  |  |
+|  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (prev) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rénovation énergétique du parc privé |  |  |  |  |  |  |  |
+| › CITE (TWh/an) | 1,4 | 0,6 | / | / | / | / | / |
+| › CITE (MWh/an et par logement) | 3,7 | 3,2 | / | / | / | / | / |
+| › MPR « par geste » (TWh/an) | 0,8 | 3,7 | 3,6 | 2,9 | 1,5 | 1,1 | 0,9 |
+| › MPR « par geste » (MWh/an et par logement) | 6,0 | 6,0 | 6,4 | 6,3 | 6,0 | 6,0 | 6,0 |
+| › MPR Sérénité (TWh/an) | 0,6 | 0,7 | 0,6 | 0,5 | / | / | / |
+| › MPR Sérénité (MWh/an et par logement) | 14,5 | 17,4 | 18,0 | 16,8 | / | / | / |
+| › MPR Parcours Accompagné (TWh/an) | / | / | / | / | 1,3 | 1,5 | 1,6 |
+| › MPR Parcours Accompagné (MWh/an et par logement) | / | / | / | / | 25,6 | 25,2 | 24,8 |
+| › Loc’Avantages avec travaux (TWh/an) | 0,1 | 0,1 | 0,07 | 0,06 | 0,05 | 0,04 | 0,04 |
+| › Loc’Avantages avec travaux (MWh/an et par logement) | 17,9 | 17,8 | 17,1 | 15,3 | 14,5 | 14,5 | 14,5 |
+| › MPR Copropriétés (TWh/an) | 0,04 | 0,1 | 0,2 | 0,2 | 0,2 | 0,4 | 0,4 |
+| › MPR Copropriétés (MWh/an et par logement) | 5,9 | 5,8 | 6,1 | 6,0 | 6,4 | 6,4 | 6,4 |
+| › Eco-PTZ (TWh/an) | 0,3 | 0,4 | 0,6 | 0,7 | 0,9 | 1,0 | 1,0 |
+| › Eco-PTZ (MWh/an et par logement) | 7,3 | 7,3 | 7,3 | 7,3 | 7,3 | 7,3 | 7,3 |
+| › PTZ A+T (TWh/an) | 0,03 | 0,04 | 0,06 | 0,06 | 0,15 | 0,20 | 0,19 |
+| › PTZ A+T (MWh/an et par logement) | 10,16 | 10,73 | 11,47 | 11,63 | 12,07 | 12,17 | 12,08 |
 <!-- /tableau -->
-
-MPR Copropriétés (TWh/an) 0,04 0,1 0,2 0,2 0,2 0,4 0,4
-
-MPR Copropriétés (MWh/an et par logement) 5,9 5,8 6,1 6,0 6,4 6,4 6,4
-
-Eco-PTZ (TWh/an) 0,3 0,4 0,6 0,7 0,9 1,0 1,0
-
-Eco-PTZ (MWh/an et par logement) 7,3 7,3 7,3 7,3 7,3 7,3 7,3
-
-PTZ A+T (TWh/an) 0,03 0,04 0,06 0,06 0,15 0,20 0,19
-
-PTZ A+T (MWh/an et par logement) 10,16 10,73 11,47 11,63 12,07 12,17 12,08
 
 <!-- p. 54 -->
 

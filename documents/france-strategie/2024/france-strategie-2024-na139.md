@@ -262,21 +262,19 @@ Décomposer l’ensemble des coûts liés à l’acquisition et à l’usage d�
 <!-- tableau id=p004-t566 pages=4 -->
 - **Titre** : Tableau 1 − Bonus décidés pour des voitures particulières depuis 2018
 
-|  | 2018 | 2019 | 2020 › Personnes physiques | 2021 › Personnes physiques | 2022 | 2023* | T1 2024* |
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023* | T1 2024* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 16 868 | 20 166 | 69 175 | 157 927 | 192 264 | 226 447 | 29 192 |
-| Neuves | 16 868 | 20 166 | 69 077 | 140 760 | 168 333 | 201 582 | 23 676 |
-| dont bonus 7 000 € |  |  |  |  |  | 31 226 | 6 519 |
-| Occasions | ― | ― | 98 | 17 167 | 23 931 | 24 865 | 5 516 |
-|  |  |  | Personnes morales |  |  |  |  |
-| Total | 14 548 | 15 099 | 33 858 | 86 800 | 82 622 | 71 644 | 6 000 |
+| Personnes physiques |  |  |  |  |  |  |  |
+| › Total | 16 868 | 20 166 | 69 175 | 157 927 | 192 264 | 226 447 | 29 192 |
+| › Neuves | 16 868 | 20 166 | 69 077 | 140 760 | 168 333 | 201 582 | 23 676 |
+| › dont bonus 7 000 € |  |  |  |  |  | 31 226 | 6 519 |
+| › Occasions | ― | ― | 98 | 17 167 | 23 931 | 24 865 | 5 516 |
+| Personnes morales |  |  |  |  |  |  |  |
+| › Total | 14 548 | 15 099 | 33 858 | 86 800 | 82 622 | 71 644 | 6 000 |
 
-- **Note** : avant 2023, le bonus était également attribué aux voitures hybrides rechargeables.
-
-*Données provisoires liées à l’application de périodes transitoires, et aux délais de livraison des véhicules, dépôt des demandes et instruction par l’ASP. À noter que l’octroi de bonus pour les personnes morales et les véhicules d’occasion a pris fin à la suite du décret du 12 février 2024.
+- **Note** : avant 2023, le bonus était également attribué aux voitures hybrides rechargeables. *Données provisoires liées à l’application de périodes transitoires, et aux délais de livraison des véhicules, dépôt des demandes et instruction par l’ASP. À noter que l’octroi de bonus pour les personnes morales et les véhicules d’occasion a pris fin à la suite du décret du 12 février 2024.
+- **Source** : données ASP, éléments transmis par la DGEC
 <!-- /tableau -->
-
-##### Source : données ASP, éléments transmis par la DGEC
 
 \15. La définition et la méthode de calcul du score environnemental figurent dans l’arrêté du 7 octobre 2023. Le score est fixé par version de véhicule ; au moins 70 % de sa valeur dépend de l'empreinte carbone liée aux étapes du cycle de vie du véhicule. Le reste dépend de critères de réparabilité de la batterie et d’intégration de matériaux recyclés ou biosourcés dans les composantes du véhicule. Son calcul tient également compte des caractéristiques techniques des versions des véhi-cules selon qu’ils sont assemblés ou équipés de batteries produites sur plusieurs sites. Les versions de véhicules ayant atteint le score minimal sont recensées sur une plateforme nationale gérée par l’Ademe. 16. La Dacia Spring, par exemple, fait partie des modèles électriques inéligibles au bonus depuis début 2024. 17. Données SDES, RSVERO. 18. Données ASP transmises par la DGEC. Cette valeur s’élève à 300 000 dans les données SDES, RSVERO ; cet écart peut être lié à un décalage comptable, à l’ap-plication de périodes transitoires, ou à des délais de demande d’instruction par l’ASP. 19. Données SDES, RSVERO.
 

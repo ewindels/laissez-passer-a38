@@ -1394,74 +1394,63 @@ les propriétaires les plus modestes, dans une logique sociale visant à permett
 Enfin, il convient de noter la hausse des financements aux rénovations d’ampleur, représentant 71 613 logements en 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: TABLEAU 1 -->
-
 <!-- tableau id=p064-t032 pages=64 -->
-| Profil des propriétaires Propriétaires occupants | 2023 2022 | Nombre de logements aidés 1 369 1 721 | Montant des aides en M € 35,7 44,9 | Aide moyenne par logement en € 26 084 26 117 |
-| --- | --- | --- | --- | --- |
-| Propriétaires bailleurs | 2023 | 2 902 | 69,6 | 24 013 |
-| + | 2022 | 3 496 | 81,6 | 23 358 |
-| Syndicats de copropriétaires | 2023 | 9 024 | 79,2 | 8 781 |
-| + | 2022 | 8 706 | 66,8 | 7 684 |
-| Communes (travaux d’office) | 2023 | 99 | 1,6 | 16 156 |
-| + | 2022 | 632 | 2,5 | 3 958 |
-| TOTAL | 2023 | 13 394 | 186,2 | 13 901 |
-| + | 2022 | 14 555 | 196 | 13 466 |
-<!-- /tableau -->
+- **Titre** : TABLEAU 1 Lutte contre l’habitat indigne et très dégradé
 
-Lutte contre l’habitat indigne et très dégradé
+| Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M € | Aide moyenne par logement en € |
+| --- | --- | --- | --- | --- |
+| Propriétaires occupants | 2023 | 1 369 | 35,7 | 26 084 |
+| Propriétaires occupants | 2022 | 1 721 | 44,9 | 26 117 |
+| Propriétaires bailleurs | 2023 | 2 902 | 69,6 | 24 013 |
+| Propriétaires bailleurs | 2022 | 3 496 | 81,6 | 23 358 |
+| Syndicats de copropriétaires | 2023 | 9 024 | 79,2 | 8 781 |
+| Syndicats de copropriétaires | 2022 | 8 706 | 66,8 | 7 684 |
+| Communes (travaux d’office) | 2023 | 99 | 1,6 | 16 156 |
+| Communes (travaux d’office) | 2022 | 632 | 2,5 | 3 958 |
+| TOTAL | 2023 | 13 394 | 186,2 | 13 901 |
+| TOTAL | 2022 | 14 555 | 196 | 13 466 |
+<!-- /tableau -->
 
 <!-- tableau id=p064-t224 pages=64 -->
+- **Titre** : TABLEAU 2 MaPrimeRénov’
+
 | Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M € | Aide moyenne par logement en € |
 | --- | --- | --- | --- | --- |
-|  | 2023 | 1 410 | 2,6 | 1 821 |
-| Propriétaires bailleurs – catégorie supérieure |  |  |  |  |
-|  | 2022 | 1 253 | 1,6 | 1 253 |
-|  | 2023 | 6 274 | 14,4 | 2 294 |
-| Propriétaires bailleurs – catégorie intermédiaire |  |  |  |  |
-|  | 2022 | 4 820 | 10,3 | 2 127 |
-|  | 2023 | 3 886 | 11,9 | 3 079 |
-| Propriétaires bailleurs – catégorie modeste |  |  |  |  |
-|  | 2022 | 3 190 | 9,6 | 3 024 |
-|  | 2023 | 7 316 | 32,8 | 4 489 |
-| Propriétaires bailleurs – catégorie très modeste |  |  |  |  |
-|  | 2022 | 5 872 | 27 | 4 604 |
-|  | 2023 | 11 017 | 25,7 | 2 329 |
-| Propriétaires occupants – catégorie supérieure |  |  |  |  |
-|  | 2022 | 14 368 | 1 7,0 | 1 183 |
-|  | 2023 | 150 445 | 342,3 | 2 275 |
-| Propriétaires occupants – catégorie intermédiaire |  |  |  |  |
-|  | 2022 | 179 236 | 373,7 | 2 085 |
-|  | 2023 | 112 672 | 392,7 | 3 485 |
-| Propriétaires occupants – catégorie modeste |  |  |  |  |
-|  | 2022 | 128 956 | 429,7 | 3 332 |
+| Propriétaires bailleurs – catégorie supérieure | 2023 | 1 410 | 2,6 | 1 821 |
+| Propriétaires bailleurs – catégorie supérieure | 2022 | 1 253 | 1,6 | 1 253 |
+| Propriétaires bailleurs – catégorie intermédiaire | 2023 | 6 274 | 14,4 | 2 294 |
+| Propriétaires bailleurs – catégorie intermédiaire | 2022 | 4 820 | 10,3 | 2 127 |
+| Propriétaires bailleurs – catégorie modeste | 2023 | 3 886 | 11,9 | 3 079 |
+| Propriétaires bailleurs – catégorie modeste | 2022 | 3 190 | 9,6 | 3 024 |
+| Propriétaires bailleurs – catégorie très modeste | 2023 | 7 316 | 32,8 | 4 489 |
+| Propriétaires bailleurs – catégorie très modeste | 2022 | 5 872 | 27 | 4 604 |
+| Propriétaires occupants – catégorie supérieure | 2023 | 11 017 | 25,7 | 2 329 |
+| Propriétaires occupants – catégorie supérieure | 2022 | 14 368 | 17,0 | 1 183 |
+| Propriétaires occupants – catégorie intermédiaire | 2023 | 150 445 | 342,3 | 2 275 |
+| Propriétaires occupants – catégorie intermédiaire | 2022 | 179 236 | 373,7 | 2 085 |
+| Propriétaires occupants – catégorie modeste | 2023 | 112 672 | 392,7 | 3 485 |
+| Propriétaires occupants – catégorie modeste | 2022 | 128 956 | 429,7 | 3 332 |
 | Propriétaires occupants – catégorie très modeste | 2023 | 212 106 | 1 129,6 | 5 325,5 |
-|  | 2022 | 267 974 | 1 457,6 | 5 439 |
-|  | 2023 | 505 126 | 1 952,1 | 3 864,5 |
-| TOTAL |  |  |  |  |
-|  | 2022 | 605 669 | 2 326,6 | 3 841 |
+| Propriétaires occupants – catégorie très modeste | 2022 | 267 974 | 1 457,6 | 5 439 |
+| TOTAL | 2023 | 505 126 | 1 952,1 | 3 864,5 |
+| TOTAL | 2022 | 605 669 | 2 326,6 | 3 841 |
 <!-- /tableau -->
 
-TABLEAU 2 MaPrimeRénov’
-
-TABLEAU 3 Les rénovations globales
-
 <!-- tableau id=p064-t539 pages=64 -->
+- **Titre** : TABLEAU 3 Les rénovations globales
+
 | Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M € | Aide moyenne par logement en € |
 | --- | --- | --- | --- | --- |
-|  | 2023 | 30 166 | 470,3 | 15 589 |
-| Propriétaires occupants |  |  |  |  |
-|  | 2022 | 34 122 | 503 | 14 741 |
-|  | 2023 | 3 784 | 82,4 | 21 787 |
-| Propriétaires bailleurs |  |  |  |  |
-|  | 2022 | 4 161 | 89 | 21 605 |
-| Syndicats de copropriétaires (MaPrimeRénov’ | 2023 | 30 167 | 236,5 | 7 841 |
-| Copropriété toutes copropriétés confondues) | 2022 | 25 938 | 190 | 7 328 |
+| Propriétaires occupants | 2023 | 30 166 | 470,3 | 15 589 |
+| Propriétaires occupants | 2022 | 34 122 | 503 | 14 741 |
+| Propriétaires bailleurs | 2023 | 3 784 | 82,4 | 21 787 |
+| Propriétaires bailleurs | 2022 | 4 161 | 89 | 21 605 |
+| Syndicats de copropriétaires (MaPrimeRénov’ Copropriété toutes copropriétés confondues) | 2023 | 30 167 | 236,5 | 7 841 |
+| Syndicats de copropriétaires (MaPrimeRénov’ Copropriété toutes copropriétés confondues) | 2022 | 25 938 | 190 | 7 328 |
 | Propriétaires occupants et bailleurs - ressources niveaux intermédiaire et supérieur (forfait MaPrimeRénov’ Rénovation globale) | 2023 | 7 496 | 57,8 | 7 712 |
-|  | 2022 | 1 718 | 11,2 | 6 501 |
-|  | 2023 | 71 613 | 847 | 11 827 |
-| TOTAL |  |  |  |  |
-|  | 2022 | 65 939 | 793,2 | 12 309 |
+| Propriétaires occupants et bailleurs - ressources niveaux intermédiaire et supérieur (forfait MaPrimeRénov’ Rénovation globale) | 2022 | 1 718 | 11,2 | 6 501 |
+| TOTAL | 2023 | 71 613 | 847 | 11 827 |
+| TOTAL | 2022 | 65 939 | 793,2 | 12 309 |
 <!-- /tableau -->
 
 <!-- p. 65 -->

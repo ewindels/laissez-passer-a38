@@ -212,20 +212,20 @@ Le tableau 1 présente l’estimation du nombre et du taux de passoires énergé
 <!-- tableau id=p004-t348 pages=4 -->
 - **Titre** : Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2024 avant et après la réforme des DPE pour les petites surfaces selon les caractéristiques du logement
 
-|  |  | Avant réforme › Nombre de passoires en milliers | Avant réforme › Taux de passoires en % | Après réforme › Nombre de passoires en milliers | Après réforme › Taux de passoires en % |
-| --- | --- | --- | --- | --- | --- |
-|  | Résidences principales | 4 242 | 13,9 | 4 118 | 13,5 |
-| Tranches de surface |  |  |  |  |  |
-| › Moins de 30 m2 |  | 465 | 28,0 | 361 | 21,6 |
-| › De 30 à moins de 60 m2 |  | 1 114 | 17,1 | 1 096 | 16,9 |
-| › 60 m2 ou plus |  | 2 663 | 11,9 | 2 661 | 11,9 |
-| Type de logement |  |  |  |  |  |
-| › Appartement |  | 1 601 | 11,7 | 1 481 | 10,8 |
-| › Maison |  | 2 642 | 15,6 | 2 637 | 15,6 |
-| Statut d'occupation |  |  |  |  |  |
-| › Locataire (parc privé) |  | 1 303 | 15,9 | 1 215 | 14,8 |
-| › Locataire (parc social) |  | 351 | 7,4 | 336 | 7,1 |
-| › Propriétaire occupant |  | 2 588 | 14,6 | 2 567 | 14,5 |
+|  | Avant réforme › Nombre de passoires en milliers | Avant réforme › Taux de passoires en % | Après réforme › Nombre de passoires en milliers | Après réforme › Taux de passoires en % |
+| --- | --- | --- | --- | --- |
+| Résidences principales | 4 242 | 13,9 | 4 118 | 13,5 |
+| Tranches de surface |  |  |  |  |
+| › Moins de 30 m2 | 465 | 28,0 | 361 | 21,6 |
+| › De 30 à moins de 60 m2 | 1 114 | 17,1 | 1 096 | 16,9 |
+| › 60 m2 ou plus | 2 663 | 11,9 | 2 661 | 11,9 |
+| Type de logement |  |  |  |  |
+| › Appartement | 1 601 | 11,7 | 1 481 | 10,8 |
+| › Maison | 2 642 | 15,6 | 2 637 | 15,6 |
+| Statut d'occupation |  |  |  |  |
+| › Locataire (parc privé) | 1 303 | 15,9 | 1 215 | 14,8 |
+| › Locataire (parc social) | 351 | 7,4 | 336 | 7,1 |
+| › Propriétaire occupant | 2 588 | 14,6 | 2 567 | 14,5 |
 
 - **Note** : statut d’occupation au 1er janvier 2022. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2023-mars 2024. Calculs SDES
 <!-- /tableau -->
