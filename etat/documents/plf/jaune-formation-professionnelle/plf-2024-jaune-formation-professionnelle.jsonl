@@ -6,10 +6,12 @@
 {"controle": "chevron-seul", "tableau": "p203-t103"}
 {"controle": "chevron-seul", "tableau": "p222-t455"}
 {"controle": "contradiction", "tableaux": ["caisse-des-depots-2023-cpf#p011-t682", "plf-2024-jaune-formation-professionnelle#p135-t255", "plf-2025-jaune-formation-professionnelle#p133-t577"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p036-t270"}
 {"controle": "en-tete-repete", "tableau": "p038-t502"}
 {"controle": "en-tete-repete", "tableau": "p109-t089"}
 {"controle": "en-tete-repete", "tableau": "p204-t200"}
+{"controle": "folio-en-entete", "page": 7}
 {"controle": "nombres-isoles", "page": 136}
 {"controle": "nombres-isoles", "page": 80}
 {"controle": "pied-de-tableau-hors-bloc", "tableau": "p134-t115"}

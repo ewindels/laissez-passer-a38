@@ -145,6 +145,7 @@
 {"controle": "en-tete-repete", "tableau": "p320-t130"}
 {"controle": "en-tete-repete", "tableau": "p321-t648"}
 {"controle": "en-tete-repete", "tableau": "p322-t130"}
+{"controle": "folio-en-entete", "page": 8}
 {"controle": "montant-en-double", "tableau": "p309-t623"}
 {"controle": "montant-illisible", "tableau": "p283-t525"}
 {"controle": "plusieurs-montants", "tableau": "p040-t428"}

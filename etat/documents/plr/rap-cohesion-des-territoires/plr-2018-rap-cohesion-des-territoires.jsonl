@@ -1,5 +1,6 @@
 {"controle": "chevron-seul", "tableau": "p065-t161"}
 {"controle": "contradiction", "tableaux": ["plf-2018-pap-cohesion-des-territoires#p078-t182", "plf-2019-pap-cohesion-des-territoires#p076-t613", "plr-2018-rap-cohesion-des-territoires#p080-t410"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p130-t330"}
 {"controle": "en-tete-repete", "tableau": "p130-t544"}
 {"controle": "en-tete-repete", "tableau": "p135-t155"}
@@ -18,6 +19,7 @@
 {"controle": "en-tete-repete", "tableau": "p226-t656"}
 {"controle": "en-tete-repete", "tableau": "p277-t438"}
 {"controle": "en-tete-repete", "tableau": "p277-t652"}
+{"controle": "folio-en-entete", "page": 8}
 {"controle": "montant-en-double", "tableau": "p165-t480"}
 {"controle": "plusieurs-montants", "tableau": "p165-t480"}
 {"controle": "saut-niveau-titre", "page": 147}

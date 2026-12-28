@@ -2,6 +2,7 @@
 {"controle": "cellules-indiscernables", "tableau": "p041-t215"}
 {"controle": "chevron-seul", "tableau": "p128-t114"}
 {"controle": "contradiction", "tableaux": ["plf-2020-vm-t1#p031-t201", "plf-2020-vm-t1#p040-t352"]}
+{"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p070-t203"}
 {"controle": "en-tete-repete", "tableau": "p130-t245"}
 {"controle": "en-tete-repete", "tableau": "p136-t118"}
@@ -11,6 +12,7 @@
 {"controle": "en-tete-repete", "tableau": "p144-t118"}
 {"controle": "en-tete-repete", "tableau": "p146-t118"}
 {"controle": "en-tete-repete", "tableau": "p153-t118"}
+{"controle": "folio-en-entete", "page": 6}
 {"controle": "hors-vocabulaire", "tableau": "p016-t201", "tag": "composante:autres"}
 {"controle": "hors-vocabulaire", "tableau": "p016-t201", "tag": "composante:remboursements-de-prime-pour-l-emploi"}
 {"controle": "hors-vocabulaire", "tableau": "p021-t120", "tag": "composante:baisse-d-impot"}
