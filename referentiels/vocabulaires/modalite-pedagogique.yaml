@@ -1,0 +1,10 @@
+cle: modalite-pedagogique
+sens: la façon dont la formation est suivie
+absent: toutes les modalités
+valeurs:
+  presentiel:
+    nom: "Présentiel"
+  mixte:
+    nom: "Mixte"
+  a-distance:
+    nom: "À distance"

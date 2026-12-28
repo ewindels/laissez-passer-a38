@@ -60,3 +60,30 @@ valeurs:
   non-inscrits-a-france-travail:
     nom: Non-inscrits à France Travail
     # « salariés et autres » ou « actifs occupés » dans les bilans de Mon compte formation : tous les autres titulaires
+  inscrits-a-france-travail-sans-emploi:
+    nom: "Inscrits à France Travail sans emploi"
+  inscrits-a-france-travail-avec-emploi:
+    nom: "Inscrits à France Travail avec emploi"
+  une-formation-dans-l-annee:
+    nom: "Une formation dans l'année"
+  deux-formations-dans-l-annee:
+    nom: "Deux formations dans l'année"
+  trois-formations-dans-l-annee:
+    nom: "Trois formations dans l'année"
+  quatre-formations-ou-plus-dans-l-annee:
+    nom: "Quatre formations ou plus dans l'année"
+  deux-formations-ou-plus-dans-l-annee:
+    nom: "Deux formations ou plus dans l'année"
+  sans-formation-anterieure:
+    nom: "Aucune formation les années précédentes"
+    # depuis 2020 pour le CPF
+  deja-formes-en-2020:
+    nom: "Déjà formés en 2020"
+  deja-formes-en-2021:
+    nom: "Déjà formés en 2021"
+  deja-formes-en-2022:
+    nom: "Déjà formés en 2022"
+  deja-formes-en-2023:
+    nom: "Déjà formés en 2023"
+  deja-formes-en-2024:
+    nom: "Déjà formés en 2024"

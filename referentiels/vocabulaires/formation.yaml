@@ -105,3 +105,16 @@ valeurs:
     nom: Animation sportive, culturelle et de loisirs
   autres-domaines:
     nom: Autres domaines
+  hors-permis-moto:
+    nom: "Toutes les formations hors permis A1 et A2"
+  creation-d-entreprise-certifiantes:
+    nom: "Création d'entreprise, formations certifiantes"
+  certificat-voltaire:
+    nom: "Certificat Voltaire"
+  agent-de-securite-et-de-prevention:
+    nom: "Agent de sécurité et de prévention"
+  ssiap:
+    nom: "SSIAP"
+    # tous niveaux
+  concepteur-designer-ui:
+    nom: "Titre professionnel « concepteur designer UI »"

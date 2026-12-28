@@ -40,13 +40,9 @@ Entrées et entrants en formation CPF recensés dans la base de données Agora e
 
 Figures
 
-<!-- tableau id=p001-t019 feuille=Lisez-moi plage=A19:G19 -->
-Graphique 1 : Entrées en formation CPF par année, entre 2020 et 2025
+Graphique 1 : Entrées en formation CPF par année, entre 2020 et 2025
 
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Graphique 2 : Répartition des formations CPF par modalité pédagogique entre 2020 et 2025 | 'Graphique 2'!A1 | 'Graphique 2'!A1 | 'Graphique 2'!A1 | 'Graphique 2'!A1 | 'Graphique 2'!A1 | 'Graphique 2'!A1 |
-<!-- /tableau -->
+Graphique 2 : Répartition des formations CPF par modalité pédagogique entre 2020 et 2025
 
 Tableau 1 : Les 10 premiers domaines en termes d’entrées en formation CPF entre 2023 et 2025 (en %)
 
@@ -81,9 +77,8 @@ Champ : France ; entrées en formation CPF.
 <!-- tableau id=p002-t020 feuille="Graphique 1" plage=A20:N21 -->
 Source : SI-CPF, extraction mars 2026, traitement Dares.
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Evolution 2020-2021 (en %) | Evolution 2021-2022 (en %) | Evolution 2022-2023 (en %) | Evolution 2023-2024 (en %) | Evolution 2024-2025 (en %) | Evolution 2023-2025 (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entrées en formation CPF | 942 735 | 1 980 810 | 1 846 520 | 1 331 093 | 1 385 036 | 1 226 034 | 110 | -7 | -28 | 4 | -11 | -8 |
 <!-- /tableau -->
 
@@ -257,7 +252,7 @@ Source : SI-CPF, extraction mars 2026 ; traitement Dares.
 
 # Tableau E1 et E2 en ligne
 
-<!-- tableau id=p009-t002 feuille="Tableau E1 et E2 en ligne" plage=A2:J21 -->
+<!-- tableau id=p009-t002 feuille="Tableau E1 et E2 en ligne" plage=A2:J8 -->
 Tableau E1 en ligne : Personnes formées, en fonction du nombre de formations suivies, par année
 
 | Personnes ayant suivi… | 2023 | 2024 | 2025 | 2023 | 2024 | 2025 | 2023-2024 | 2024-2025 | 2023-2025 |
@@ -268,18 +263,26 @@ Tableau E1 en ligne : Personnes formées, en fonction du nombre de formations su
 | 4 formations ou plus | 5 897 | 3 921 | 2 408 | 1 | 0 | 0 | -34 | -39 | -59 |
 | Total 2 formations ou plus | 140 471 | 129 598 | 99 126 | 12 | 11 | 9 | -8 | -24 | -29 |
 | Total des personnes formées | 1 156 468 | 1 230 221 | 1 109 995 | 100 | 100 | 100 | 6 | -10 | -4 |
-| Lecture : parmi les 1 110 000 individus ayant mobilisé leur CPF en 2025, 11 400 (1 %) ont commencé 3 formations CPF au cours de l'année. |  |  |  |  |  |  |  |  |  |
-| Champ : entrants en formation CPF ; France. |  |  |  |  |  |  |  |  |  |
-| Source : SI-CPF, extraction mars 2026, traitement Dares. |  |  |  |  |  |  |  |  |  |
-| Tableau E2 en ligne : Nombre d'utilisateurs du CPF en 2025 ayant déjà mobilisé le CPF en 2020, 2021, 2022, 2023 ou 2024 |  |  |  |  |  |  |  |  |  |
-|  | Effectif | Part |  |  |  |  |  |  |  |
-| Total utilisateurs du CPF en 2025 | 1 109 995 | 100 |  |  |  |  |  |  |  |
-| Aucune formation CPF en 2020, 2021, 2022, 2023 et 2024 | 748 401 | 67 |  |  |  |  |  |  |  |
-| Au moins une formation en 2024 | 124 500 | 11 |  |  |  |  |  |  |  |
-| Au moins une formation en 2023 | 85 605 | 8 |  |  |  |  |  |  |  |
-| Au moins une formation en 2022 | 98 879 | 9 |  |  |  |  |  |  |  |
-| Au moins une formation en 2021 | 105 392 | 9 |  |  |  |  |  |  |  |
-| Au moins une formation en 2020 | 58 976 | 5 |  |  |  |  |  |  |  |
+<!-- /tableau -->
+
+Lecture : parmi les 1 110 000 individus ayant mobilisé leur CPF en 2025, 11 400 (1 %) ont commencé 3 formations CPF au cours de l'année.
+
+Champ : entrants en formation CPF ; France.
+
+Source : SI-CPF, extraction mars 2026, traitement Dares.
+
+<!-- tableau id=p009-t014 feuille="Tableau E1 et E2 en ligne" plage=A14:C21 -->
+Tableau E2 en ligne : Nombre d'utilisateurs du CPF en 2025 ayant déjà mobilisé le CPF en 2020, 2021, 2022, 2023 ou 2024
+
+|  | Effectif | Part |
+| --- | --- | --- |
+| Total utilisateurs du CPF en 2025 | 1 109 995 | 100 |
+| Aucune formation CPF en 2020, 2021, 2022, 2023 et 2024 | 748 401 | 67 |
+| Au moins une formation en 2024 | 124 500 | 11 |
+| Au moins une formation en 2023 | 85 605 | 8 |
+| Au moins une formation en 2022 | 98 879 | 9 |
+| Au moins une formation en 2021 | 105 392 | 9 |
+| Au moins une formation en 2020 | 58 976 | 5 |
 <!-- /tableau -->
 
 Note : une même personne peut avoir utilisé son CPF sur plusieurs années différentes, ce qui explique que la somme des années n'est pas égale au total des utilisateurs en 2025.
@@ -292,39 +295,14 @@ Source : SI-CPF, extraction mars 2026, traitement Dares.
 
 # Tableau 2
 
+<!-- tableau id=p010-t005 feuille="Tableau 2" plage=A2:J30 -->
 Tableau 2 : Caractéristiques socio-démographiques des entrants en formation CPF en 2023, 2024 et 2025 (en %)
 
-Entrants en formation CPF
-
-Répartition des entrants
-
-Evolution du nombre d'entrants en formation
-
-2023
-
-2024
-
-2025
-
-2023
-
-2024
-
-2025
-
-2023-2024
-
-2024-2025
-
-2023-2025
-
-<!-- tableau id=p010-t005 feuille="Tableau 2" plage=A5:J30 -->
-Sexe
-
-|  |  |  |  |  |  |  |  |  |  |
+|  | Entrants en formation CPF › 2023 | Entrants en formation CPF › 2024 | Entrants en formation CPF › 2025 | Répartition des entrants › 2023 | Répartition des entrants › 2024 | Répartition des entrants › 2025 | Evolution du nombre d'entrants en formation › 2023-2024 | Evolution du nombre d'entrants en formation › 2024-2025 | Evolution du nombre d'entrants en formation › 2023-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Femmes | 566 573 | 570 412 | 539 463 | 49 | 46 | 49 | 1 | -5 | -5 |
-| Hommes | 589 895 | 659 809 | 570 532 | 51 | 54 | 51 | 12 | -14 | -3 |
+| Sexe |  |  |  |  |  |  |  |  |  |
+| › Femmes | 566 573 | 570 412 | 539 463 | 49 | 46 | 49 | 1 | -5 | -5 |
+| › Hommes | 589 895 | 659 809 | 570 532 | 51 | 54 | 51 | 12 | -14 | -3 |
 | Âge |  |  |  |  |  |  |  |  |  |
 | › Moins de 30 ans | 303 360 | 361 065 | 317 911 | 26 | 29 | 29 | 19 | -12 | 5 |
 | › 30 ans et plus | 853 108 | 869 156 | 792 084 | 74 | 71 | 71 | 2 | -9 | -7 |

@@ -19,3 +19,11 @@ valeurs:
     nom: France Travail
   conseils-regionaux:
     nom: Conseils régionaux
+  titulaire-du-compte:
+    nom: "Titulaire du compte de formation"
+  titulaire-du-compte-hors-participation-forfaitaire:
+    nom: "Titulaire du compte, hors participation forfaitaire obligatoire"
+  employeur:
+    nom: "Employeur"
+  autre-financeur:
+    nom: "Autre financeur"

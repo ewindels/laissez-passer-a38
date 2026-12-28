@@ -15,7 +15,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: Tableau F en ligne
+    tableau: p013-t005
+    cellule: ["30 ans et plus", "Evolution du nombre d'entrants en formation › 2022-2023"]
+    imprime: "-30"
+    correct: "-28"
+    motif: "effectifs du graphique C : 1 193 292 entrants de 30 ans et plus en 2022, 853 486 en 2023, soit -28,48 %"
+  - feuille: Tableau F en ligne
+    tableau: p013-t005
+    cellule: ["30 ans et plus", "Evolution du nombre d'entrants en formation › 2023-2024"]
+    imprime: "-2"
+    correct: "2"
+    motif: "signe faux : 853 486 entrants de 30 ans et plus en 2023, 870 138 en 2024 (graphique C), soit +2 % ; l'édition 2025 donne 2"
 ---
 
 # Lisez-moi
@@ -85,9 +97,8 @@ Champ : France ; entrées en formation CPF.
 <!-- tableau id=p002-t025 feuille="Graphique 1" plage=A25:J26 -->
 Source : SI-CPF, extraction mars 2025, traitement Dares.
 
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | Evolution 2020-2021 | Evolution 2021-2022 | Evolution 2022-2023 | Evolution 2023-2024 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entrées en formation CPF | 942 931 | 1 981 006 | 1 846 885 | 1 331 777 | 1 387 482 | 110 | -7 | -28 | 4 |
 <!-- /tableau -->
 
@@ -338,7 +349,7 @@ Source : SI-CPF, extraction mars 2025 ; traitement Dares.
 
 # Tableaux D1 et D2 en ligne
 
-<!-- tableau id=p010-t002 feuille="Tableaux D1 et D2 en ligne" plage=A2:I20 -->
+<!-- tableau id=p010-t002 feuille="Tableaux D1 et D2 en ligne" plage=A2:I8 -->
 Tableau D1 en ligne : Personnes entrées en formation CPF, par année
 
 | Personnes ayant suivi… | 2021 | 2022 | 2023 | 2024 | 2021 (en %) | 2022 (en %) | 2023 (en %) | 2024 (en %) |
@@ -349,17 +360,25 @@ Tableau D1 en ligne : Personnes entrées en formation CPF, par année
 | 4 formations ou plus | 8 221 | 7 295 | 5 901 | 3 925 | 0 | 0 | 1 | 0 |
 | Total 2 formations ou plus | 226 799 | 187 535 | 140 565 | 130 101 | 13 | 12 | 12 | 11 |
 | Total des personnes formées | 1 703 583 | 1 617 821 | 1 157 039 | 1 232 148 | 100 | 100 | 100 | 100 |
-| Lecture : 1 232 100 individus mobilisent leur CPF en 2024. 110 200 (9 %) commencent deux formations CPF en 2024. |  |  |  |  |  |  |  |  |
-| Champ : France ; entrants en formation CPF. |  |  |  |  |  |  |  |  |
-| Source : SI-CPF, extraction mars 2025, traitement Dares. |  |  |  |  |  |  |  |  |
-| Tableau D2 en ligne : Nombre d'utilisateurs du CPF en 2024 ayant déjà mobilisé le CPF en 2020, 2021, 2022 ou 2023 |  |  |  |  |  |  |  |  |
-|  | Effectif | Part |  |  |  |  |  |  |
-| Total utilisateurs du CPF en 2024 | 1 232 148 | 100 |  |  |  |  |  |  |
-| Aucune formation CPF en 2020, 2021, 2022 et 2023 | 881 838 | 72 |  |  |  |  |  |  |
-| Au moins une formation en 2023 | 129 931 | 11 |  |  |  |  |  |  |
-| Au moins une formation en 2022 | 117 184 | 10 |  |  |  |  |  |  |
-| Au moins une formation en 2021 | 124 497 | 10 |  |  |  |  |  |  |
-| Au moins une formation en 2020 | 66 077 | 5 |  |  |  |  |  |  |
+<!-- /tableau -->
+
+Lecture : 1 232 100 individus mobilisent leur CPF en 2024. 110 200 (9 %) commencent deux formations CPF en 2024.
+
+Champ : France ; entrants en formation CPF.
+
+Source : SI-CPF, extraction mars 2025, traitement Dares.
+
+<!-- tableau id=p010-t014 feuille="Tableaux D1 et D2 en ligne" plage=A14:C20 -->
+Tableau D2 en ligne : Nombre d'utilisateurs du CPF en 2024 ayant déjà mobilisé le CPF en 2020, 2021, 2022 ou 2023
+
+|  | Effectif | Part |
+| --- | --- | --- |
+| Total utilisateurs du CPF en 2024 | 1 232 148 | 100 |
+| Aucune formation CPF en 2020, 2021, 2022 et 2023 | 881 838 | 72 |
+| Au moins une formation en 2023 | 129 931 | 11 |
+| Au moins une formation en 2022 | 117 184 | 10 |
+| Au moins une formation en 2021 | 124 497 | 10 |
+| Au moins une formation en 2020 | 66 077 | 5 |
 <!-- /tableau -->
 
 Note : une même personne peut avoir utilisé son CPF sur plusieurs années différentes.
@@ -450,33 +469,14 @@ Source : SI-CPF, extraction mars 2025 ; traitement Dares.
 
 # Tableau F en ligne
 
+<!-- tableau id=p013-t005 feuille="Tableau F en ligne" plage=A2:H27 -->
 Tableau 2 : Caractéristiques socio-démographiques des entrants en formation CPF en 2022, 2023 et 2024 (avec et sans permis moto) (en %)
 
-Répartition des entrants
-
-Evolution du nombre d'entrants en formation
-
-2022
-
-2023
-
-2024
-
-2024 hors permis moto
-
-2022-2023
-
-2023-2024
-
-2023-2024 hors permis moto
-
-<!-- tableau id=p013-t005 feuille="Tableau F en ligne" plage=A5:H27 -->
-Sexe
-
-|  |  |  |  |  |  |  |  |
+|  | Répartition des entrants › 2022 | Répartition des entrants › 2023 | Répartition des entrants › 2024 | Répartition des entrants › 2024 hors permis moto | Evolution du nombre d'entrants en formation › 2022-2023 | Evolution du nombre d'entrants en formation › 2023-2024 | Evolution du nombre d'entrants en formation › 2023-2024 hors permis moto |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Femmes | 49 | 49 | 46 | 49 | -28 | 1 | -3 |
-| Hommes | 51 | 51 | 54 | 51 | -29 | 12 | -4 |
+| Sexe |  |  |  |  |  |  |  |
+| › Femmes | 49 | 49 | 46 | 49 | -28 | 1 | -3 |
+| › Hommes | 51 | 51 | 54 | 51 | -29 | 12 | -4 |
 | Âge |  |  |  |  |  |  |  |
 | › Moins de 30 ans | 26 | 26 | 29 | 28 | -28 | 19 | 3 |
 | › 30 ans et plus | 74 | 74 | 71 | 72 | -30 | -2 | -8 |
@@ -514,22 +514,26 @@ Lecture : En 2024, 29 % des entrants en formation CPF ont moins de 30 ans. Les 
 
 Champ : France ; entrants en formation CPF ; population active hors Mayotte.
 
-<!-- tableau id=p014-t027 feuille="Graphique C en ligne" plage=A27:I40 -->
+<!-- tableau id=p014-t027 feuille="Graphique C en ligne" plage=A27:I33 -->
 Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitement Dares.
 
 |  |  |  | Moins de 30 ans | 30-39 ans | 40-49 ans | 50-59 ans | 60 ans ou plus | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectif | 2022 | Utilisateurs CPF | 424 529 | 482 256 | 361 235 | 245 327 | 104 474 | 1 617 821 |
-| + |  | Population active | 6 441 407 | 7 119 566 | 7 504 905 | 7 412 031 | 2 154 560 | 30 632 469 |
-| + | 2023 | Utilisateurs CPF | 303 553 | 355 589 | 264 122 | 174 500 | 59 275 | 1 157 039 |
-| + |  | Population active | 6 520 574 | 7 107 080 | 7 453 413 | 7 438 005 | 2 332 423 | 30 851 495 |
+|  |  | Population active | 6 441 407 | 7 119 566 | 7 504 905 | 7 412 031 | 2 154 560 | 30 632 469 |
+|  | 2023 | Utilisateurs CPF | 303 553 | 355 589 | 264 122 | 174 500 | 59 275 | 1 157 039 |
+|  |  | Population active | 6 520 574 | 7 107 080 | 7 453 413 | 7 438 005 | 2 332 423 | 30 851 495 |
 |  | 2024 | Utilisateurs CPF | 362 010 | 381 262 | 271 494 | 164 184 | 53 198 | 1 232 148 |
 |  |  | Population active | 6 592 286 | 7 182 884 | 7 471 456 | 7 489 253 | 2 537 731 | 31 273 610 |
+<!-- /tableau -->
+
+<!-- tableau id=p014-t034 feuille="Graphique C en ligne" plage=A34:I40 -->
 |  |  |  | 1.Moins de 30 ans | 2.30-39 ans | 3.40-49 ans | 4.50-59 ans | 5.60 ans ou plus | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Répartition (en %) | 2022 | Utilisateurs CPF | 26 | 30 | 22 | 15 | 6 | 100 |
-| + |  | Population active | 19 | 24 | 26 | 25 | 7 | 100 |
-| + | 2023 | Utilisateurs CPF | 26 | 31 | 23 | 15 | 5 | 100 |
-| + |  | Population active | 20 | 24 | 25 | 24 | 7 | 100 |
+|  |  | Population active | 19 | 24 | 26 | 25 | 7 | 100 |
+|  | 2023 | Utilisateurs CPF | 26 | 31 | 23 | 15 | 5 | 100 |
+|  |  | Population active | 20 | 24 | 25 | 24 | 7 | 100 |
 |  | 2024 | Utilisateurs CPF | 29 | 31 | 22 | 13 | 4 | 100 |
 |  |  | Population active | 21 | 23 | 25 | 24 | 7 | 100 |
 <!-- /tableau -->
@@ -551,29 +555,37 @@ Lecture : En 2024, 15 % des entrants en formation CPF ont un niveau d'études s
 
 Champ : France ; entrants en formation CPF ; population active hors Mayotte.
 
-<!-- tableau id=p015-t026 feuille="Graphique D en ligne" plage=A26:M44 -->
+<!-- tableau id=p015-t026 feuille="Graphique D en ligne" plage=A26:M32 -->
 Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitement Dares.
 
 |  |  |  | Inférieur au baccalauréat | dont sans niveau spécifique + préqualification | dont niveau 3 (CAP, BEP...) | Supérieur ou égal au baccalauréat | dont niveau 4 (BP, BT, baccalauréat professionnel ou technologique) | dont niveau 5 (BTS, DUT, DEUG) | dont niveau 6 (licence ou maîtrise universitaire) | dont niveau 7 et 8 (diplôme supérieur ou égal à bac +5) | Non renseigné | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectif | 2022 | Utilisateurs CPF | 686 707 | 314 249 | 372 458 | 928 148 | 347 799 | 207 115 | 171 991 | 201 243 | 2 966 | 1 617 821 |
-| + |  | Population active | 10 304 384 | 4 046 253 | 6 258 131 | 20 199 444 | 6 592 104 | 4 662 530 | 4 002 623 | 4 942 187 | 128 641 | 30 632 469 |
-| + | 2023 | Utilisateurs CPF | 427 481 | 185 863 | 241 618 | 711 036 | 262 137 | 156 669 | 132 107 | 160 123 | 18 522 | 1 157 039 |
-| + |  | Population active | 10 132 236 | 4 034 170 | 6 098 066 | 20 634 356 | 6 672 260 | 4 599 400 | 4 117 519 | 5 245 177 | 84 904 | 30 851 495 |
+|  |  | Population active | 10 304 384 | 4 046 253 | 6 258 131 | 20 199 444 | 6 592 104 | 4 662 530 | 4 002 623 | 4 942 187 | 128 641 | 30 632 469 |
+|  | 2023 | Utilisateurs CPF | 427 481 | 185 863 | 241 618 | 711 036 | 262 137 | 156 669 | 132 107 | 160 123 | 18 522 | 1 157 039 |
+|  |  | Population active | 10 132 236 | 4 034 170 | 6 098 066 | 20 634 356 | 6 672 260 | 4 599 400 | 4 117 519 | 5 245 177 | 84 904 | 30 851 495 |
 |  | 2024 | Utilisateurs CPF | 430 479 | 170 693 | 259 786 | 784 701 | 282 702 | 171 379 | 147 688 | 182 932 | 16 968 | 1 232 148 |
 |  |  | Population active | 9 853 831 | 3 999 540 | 5 854 291 | 21 274 269 | 6 856 779 | 4 712 952 | 4 183 229 | 5 521 309 | 145 510 | 31 273 610 |
+<!-- /tableau -->
+
+<!-- tableau id=p015-t033 feuille="Graphique D en ligne" plage=A33:M39 -->
 |  |  |  | Inférieur au baccalauréat | Sans niveau spécifique + préqualification | Niveau 3 (CAP, BEP, CFPA du premier degré) | Supérieur ou égal au baccalauréat | Niveau 4 (BP, BT, baccalauréat professionnel ou technologique) | Niveau 5 (BTS, DUT, DEUG) | Niveau 6 (licence ou maîtrise universitaire) | Niveau 7 et 8 (diplôme supérieur ou égal à bac +5) | Non renseigné | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Répartition (en %) | 2022 | Utilisateurs CPF | 42 | 19 | 23 | 57 | 21 | 13 | 11 | 12 | 0 | 100 |
-| + |  | Population active | 34 | 13 | 20 | 66 | 22 | 15 | 13 | 16 | 0 | 100 |
-| + | 2023 | Utilisateurs CPF | 37 | 16 | 21 | 61 | 23 | 14 | 11 | 14 | 2 | 100 |
-| + |  | Population active | 33 | 13 | 20 | 67 | 22 | 15 | 13 | 17 | 0 | 100 |
+|  |  | Population active | 34 | 13 | 20 | 66 | 22 | 15 | 13 | 16 | 0 | 100 |
+|  | 2023 | Utilisateurs CPF | 37 | 16 | 21 | 61 | 23 | 14 | 11 | 14 | 2 | 100 |
+|  |  | Population active | 33 | 13 | 20 | 67 | 22 | 15 | 13 | 17 | 0 | 100 |
 |  | 2024 | Utilisateurs CPF | 35 | 14 | 21 | 64 | 23 | 14 | 12 | 15 | 1 | 100 |
 |  |  | Population active | 32 | 13 | 19 | 68 | 22 | 15 | 13 | 18 | 0 | 100 |
+<!-- /tableau -->
+
+<!-- tableau id=p015-t040 feuille="Graphique D en ligne" plage=A40:M44 -->
 |  |  |  | Inférieur au baccalauréat | Sans niveau spécifique + préqualification | Niveau 3 (CAP, BEP, CFPA du premier degré) | Supérieur ou égal au baccalauréat | Niveau 4 (BP, BT, baccalauréat professionnel ou technologique) | Niveau 5 (BTS, DUT, DEUG) | Niveau 6 (licence ou maîtrise universitaire) | Niveau 7 et 8 (diplôme supérieur ou égal à bac +5) | Non renseigné | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution par rapport année précédente (en %) | 2022-2023 | Utilisateurs CPF | -38 | -41 | -35 | -23 | -25 | -24 | -23 | -20 | 524 | -28 |
-| + |  | Population active | -2 | 0 | -3 | 2 | 1 | -1 | 3 | 6 | -34 | 1 |
-| + | 2023-2024 | Utilisateurs CPF | 1 | -8 | 8 | 10 | 8 | 9 | 12 | 14 | -8 | 6 |
-| + |  | Population active | -3 | -1 | -4 | 3 | 3 | 2 | 2 | 5 | 71 | 1 |
+|  |  | Population active | -2 | 0 | -3 | 2 | 1 | -1 | 3 | 6 | -34 | 1 |
+|  | 2023-2024 | Utilisateurs CPF | 1 | -8 | 8 | 10 | 8 | 9 | 12 | 14 | -8 | 6 |
+|  |  | Population active | -3 | -1 | -4 | 3 | 3 | 2 | 2 | 5 | 71 | 1 |
 <!-- /tableau -->
 
 # Tableau EN A
@@ -581,9 +593,8 @@ Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitemen
 <!-- tableau id=p016-t002 feuille="Tableau EN A" plage=A2:J5 -->
 Tableau EN A : part de dossiers soumis à la PFO en 2024, selon la situation au moment de l'entrée en formation
 
-|  | 2024 › Avant 02/05 | 2024 › Avant 02/05 | 2024 › Avant 02/05 | 2024 › A partir du 02/05 | 2024 › A partir du 02/05 | 2024 › A partir du 02/05 | 2024 › Ensemble de l'année | 2024 › Ensemble de l'année | 2024 › Ensemble de l'année |
+|  | 2024 › Avant 02/05 › Inscrits à FT | 2024 › Avant 02/05 › Non Inscrits à FT | 2024 › Avant 02/05 › Ensemble | 2024 › A partir du 02/05 › Inscrits à FT | 2024 › A partir du 02/05 › Non Inscrits à FT | 2024 › A partir du 02/05 › Ensemble | 2024 › Ensemble de l'année › Inscrits à FT | 2024 › Ensemble de l'année › Non Inscrits à FT | 2024 › Ensemble de l'année › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Inscrits à FT | Non Inscrits à FT | Ensemble | Inscrits à FT | Non Inscrits à FT | Ensemble | Inscrits à FT | Non Inscrits à FT | Ensemble |
 | participation forfaitaire obligatoire | 0 | 0 | 0 | 4* | 97 | 59 | 2 | 41 | 27 |
 <!-- /tableau -->
 
