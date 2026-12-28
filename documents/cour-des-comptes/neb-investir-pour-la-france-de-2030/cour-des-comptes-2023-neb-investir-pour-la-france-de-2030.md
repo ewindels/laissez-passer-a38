@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 56
+    tableau: p056-t410
+    cellule: ["ANR", "Enveloppe pluriannuelle (AE)"]
+    imprime: "8 670"
+    correct: "8,670"
+    motif: "virgule omise : le total 47,61 et le taux de 63 % supposent 8,670"
 ---
 
 <!-- p. 1 -->

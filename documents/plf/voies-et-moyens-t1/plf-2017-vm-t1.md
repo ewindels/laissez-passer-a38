@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 193
+    tableau: p193-t114
+    cellule: ["Total", "Directions nationales"]
+    imprime: "316 678"
+    correct: "316 378"
+    motif: "total incohérent : la somme des tranches fait 316 378, et le total de la ligne (1 964 330) le suppose"
 ---
 
 <!-- p. 1 -->

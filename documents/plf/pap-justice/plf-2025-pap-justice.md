@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 64
+    tableau: p064-t462
+    cellule: ["Dépenses de personnel", "Autorisations d’engagement"]
+    imprime: "1 234 944 217"
+    correct: "1 269 838 115"
+    motif: "total incohérent : les trois catégories font 1 269 838 115, et le total 1 331 981 048 le suppose"
+  - page: 64
+    tableau: p064-t462
+    cellule: ["Dépenses de personnel", "Crédits de paiement"]
+    imprime: "1 234 944 217"
+    correct: "1 269 838 115"
+    motif: "total incohérent : les trois catégories font 1 269 838 115, et le total 1 331 981 048 le suppose"
 ---
 
 <!-- p. 1 -->

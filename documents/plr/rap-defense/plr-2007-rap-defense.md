@@ -18,7 +18,49 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 62
+    tableau: p062-t351
+    cellule: ["Achat, location et entretien des matériels", "Ecart consommation/ LFI"]
+    imprime: "- 734 610"
+    correct: "+ 734 610"
+    motif: "signe : 776 172 - 41 562 = + 734 610, et le total + 968 901 le suppose"
+  - page: 227
+    tableau: p227-t474
+    cellule: ["Total", "Ecart consommation/ LFI"]
+    imprime: "- 2 903 732"
+    correct: "- 2 900 732"
+    motif: "total incohérent : 18 741 199 - 21 641 931 = - 2 900 732"
+  - page: 289
+    tableau: p288-t714
+    cellule: ["Total", "Ecart consommation/ LFI"]
+    imprime: "- 1 038 788"
+    correct: "- 1 038 782"
+    motif: "total incohérent : 2 406 768 - 3 445 550 = - 1 038 782, comme la somme des lignes"
+  - page: 313
+    tableau: p313-t667
+    cellule: ["Total", "Consommation"]
+    imprime: "211 304 888"
+    correct: "211 304 988"
+    motif: "total incohérent : 131 085 284 + 80 219 704 = 211 304 988"
+  - page: 313
+    tableau: p313-t667
+    cellule: ["Total", "Ecart consommation/ LFI"]
+    imprime: "+ 26 168 471"
+    correct: "+ 26 168 571"
+    motif: "écart calculé sur le total faux : 211 304 988 - 185 136 417 = 26 168 571"
+  - page: 345
+    tableau: p345-t602
+    cellule: ["Entretien, maintenance et travaux immobiliers", "Ecart consommation/ LFI"]
+    imprime: "- 458 810"
+    correct: "- 458 926"
+    motif: "écart incohérent : 1 197 162 - 1 656 088 = - 458 926, et le total - 399 516 le suppose"
+  - page: 529
+    tableau: p529-t267
+    cellule: ["Autres", "Prévision LFI (a)"]
+    imprime: "1 747 520"
+    correct: "1 750 000"
+    motif: "prévision incohérente : l'écart de la ligne (- 1 318 943) et le total supposent 1 750 000"
 ---
 
 <!-- p. 1 -->

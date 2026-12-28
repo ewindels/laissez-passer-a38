@@ -31,6 +31,12 @@ errata:
     imprime: "508,8"
     correct: "1 248,9"
     motif: "total recopié du tableau du P204 au-dessus : LFI 1 248,9 sans autre mouvement, et crédits disponibles 1 248,9 sans réserve"
+  - page: 42
+    tableau: p042-t408
+    cellule: ["Total", "2019"]
+    imprime: "334,4"
+    correct: "337,1"
+    motif: "total incohérent : 323,1 + 7,5 + 6,5 = 337,1, imprimé dans la note sur l'exécution 2019"
 ---
 
 <!-- p. 1 -->

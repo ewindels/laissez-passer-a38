@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 191
+    tableau: p191-t234
+    cellule: ["Total", "Total"]
+    imprime: "1 986 230"
+    correct: "1 966 230"
+    motif: "total incohérent : 795 232 + 734 946 + 436 052 = 1 966 230, comme la somme des tranches"
 ---
 
 <!-- p. 1 -->

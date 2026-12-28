@@ -21,6 +21,12 @@ errata:
     imprime: "1 16 050 k€"
     correct: "1 116 050 k€"
     motif: "coquille : un chiffre manque (631 023 + 485 027 = 1 116 050)"
+  - page: 82
+    tableau: p082-t101
+    cellule: ["Total", "2022"]
+    imprime: "837 132"
+    correct: "836 132"
+    motif: "total incohérent : 322 767 + 513 365 = 836 132, et le coût total (3 762) le suppose"
 ---
 
 <!-- p. 1 -->

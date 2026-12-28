@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 46
+    tableau: p046-t637
+    cellule: ["OB", "Prévision de crédits 2014 › Total"]
+    imprime: "62 275 689"
+    correct: "62 416 888"
+    motif: "terme incohérent : l'AE de la ligne est 62 416 888, et le total 150 659 832 le suppose"
+  - page: 393
+    tableau: p393-t545
+    cellule: ["Total", "AE affectées 2014"]
+    imprime: "7 175,81"
+    correct: "7 155,81"
+    motif: "total incohérent : 812,85 + 6 342,96 = 7 155,81, et le total AE 13 358,71 le suppose"
 ---
 
 <!-- p. 1 -->

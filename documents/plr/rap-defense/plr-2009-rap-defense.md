@@ -43,6 +43,108 @@ errata:
   imprime: 61 438 134
   correct: 61 483 134
   motif: chiffres intervertis
+- page: 58
+  tableau: p057-t664
+  cellule: ["Télématique, informatique, bureautique", "CP › Ecart Consommation / Prévision LFI"]
+  imprime: "+ 3 490"
+  correct: "+ 3 940"
+  motif: "écart incohérent : 6 512 - 2 572 = 3 940, et le total - 124 278 le suppose"
+- page: 59
+  tableau: p059-t580
+  cellule: ["Total", "AE › Écart (b)-(a)"]
+  imprime: "- 987 196"
+  correct: "- 1 987 196"
+  motif: "chiffre omis : 22 906 304 - 24 893 500 = - 1 987 196"
+- page: 59
+  tableau: p059-t580
+  cellule: ["Total", "CP › Prévision LFI (a)"]
+  imprime: "4 893 500"
+  correct: "24 893 500"
+  motif: "chiffre omis : 19 000 000 + 5 893 500 = 24 893 500"
+- page: 74
+  tableau: p074-t113
+  cellule: ["Transport de matériel", "CP › Ecart Consommation / Prévision LFI"]
+  imprime: "- 4 330"
+  correct: "+ 4 330"
+  motif: "signe : 4 330 - 0 = + 4 330, et le total - 443 564 le suppose"
+- page: 163
+  tableau: p163-t475
+  cellule: ["Carburants", "CP › Ecart Consommation / Prévision LFI"]
+  imprime: "6 685"
+  correct: "- 6 685"
+  motif: "signe absent : 31 275 - 37 960 = - 6 685, et le sous-total + 276 346 le suppose"
+- page: 163
+  tableau: p163-t475
+  cellule: ["- dont base de données documentation", "CP › Ecart Consommation / Prévision LFI"]
+  imprime: "- 26 825"
+  correct: "- 28 825"
+  motif: "écart incohérent : 86 175 - 115 000 = - 28 825"
+- page: 164
+  tableau: p164-t702
+  cellule: ["Fabrication (FAB) – catégorie 52", "Ecart Consommation / Prévision LFI"]
+  imprime: "274 698"
+  correct: "254 698"
+  motif: "écart incohérent : 2 569 698 - 2 315 000 = 254 698, et le total - 904 356 le suppose"
+- page: 164
+  tableau: p164-t702
+  cellule: ["Fabrication (FAB) – catégorie 51", "Ecart Consommation / Prévision LFI"]
+  imprime: "- 11 758 226"
+  correct: "- 11 110 485"
+  motif: "écart incohérent : 14 481 439 - 25 591 924 = - 11 110 485, et le total - 10 906 489 le suppose"
+- page: 172
+  tableau: p172-t362
+  cellule: ["Compensatrice SNCF", "CP › Ecart Consommation / Prévision LFI"]
+  imprime: "- 1 550 324"
+  correct: "- 1 546 324"
+  motif: "écart incohérent : 65 845 841 - 67 392 165 = - 1 546 324, et le sous-total - 17 498 697 le suppose"
+- page: 177
+  tableau: p177-t150
+  cellule: ["Total", "Ecart Consommation / Prévision LFI"]
+  imprime: "+ 40 506 548"
+  correct: "+ 40 456 548"
+  motif: "total incohérent : 192 537 095 - 152 080 547 = 40 456 548, comme la somme des lignes"
+- page: 283
+  tableau: p283-t536
+  cellule: ["Achat et location de matériel informatique, de consommables et de fournitures générales", "CP › Ecart Consommation / Prévision LFI"]
+  imprime: "- 16 425"
+  correct: "+ 16 425"
+  motif: "signe : 237 663 - 221 238 = + 16 425, et le total - 53 429 le suppose"
+- page: 321
+  tableau: p321-t550
+  cellule: ["et services applicatifs communs", "Ecart Consommation / Prévision LFI"]
+  imprime: "- 302 267,81"
+  correct: "302 267,81"
+  motif: "signe : 58 592 083,81 - 58 289 816 = 302 267,81, et le total 14 030 181,5 le suppose"
+- page: 328
+  tableau: p328-t263
+  cellule: ["Subventions", "CP › Ecart Consommation / Prévision LFI"]
+  imprime: "2 453 631"
+  correct: "2 543 631"
+  motif: "chiffres intervertis : 60 420 106 - 57 876 475 = 2 543 631, et le total 1 247 338 le suppose"
+- page: 455
+  tableau: p455-t176
+  cellule: ["PR4G VS4-IP", "Ecart (b) – (a)"]
+  imprime: "37 020 395"
+  correct: "37 020 399"
+  motif: "écart incohérent : 44 857 074 - 7 836 675 = 37 020 399, et le total 37 562 414 le suppose"
+- page: 561
+  tableau: p561-t139
+  cellule: ["Loyers", "Ecart Consommation / Prévision LFI"]
+  imprime: "- 509 636"
+  correct: "+ 509 636"
+  motif: "signe : 19 356 436 - 18 846 800 = + 509 636, et le total + 23 381 359 le suppose"
+- page: 564
+  tableau: p564-t304
+  cellule: ["Autres : 1/ Acquisitions, évolutions et mises aux normes des moyens techniques ; soutien divers aux programmes (Titre 5)", "Écart (b) - (a)"]
+  imprime: "14 283 584"
+  correct: "14 286 584"
+  motif: "écart incohérent : 116 566 904 - 102 280 320 = 14 286 584, et le total 7 861 263 le suppose"
+- page: 568
+  tableau: p568-t443
+  cellule: ["Déplacements et transports", "CP › Consommatio n"]
+  imprime: "55 249"
+  correct: "55 549"
+  motif: "consommation incohérente : l'écart de la ligne (+ 217) et le total (58 776) supposent 55 549"
 ---
 
 <!-- p. 1 -->

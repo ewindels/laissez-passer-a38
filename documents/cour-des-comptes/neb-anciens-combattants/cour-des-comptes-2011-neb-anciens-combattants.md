@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 11
+    tableau: p011-t201
+    cellule: ["Total", "Prévision 2010 (LFI)"]
+    imprime: "3 422,92"
+    correct: "3 424,92"
+    motif: "total incohérent : 147,32 + 3 181,09 + 96,512 = 3 424,92"
 ---
 
 <!-- p. 1 -->

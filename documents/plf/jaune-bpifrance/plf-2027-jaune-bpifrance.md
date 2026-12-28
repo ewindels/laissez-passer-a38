@@ -17,7 +17,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 9
+    tableau: p009-t652
+    cellule: ["Total", "2024"]
+    imprime: "3079"
+    correct: "3134"
+    motif: "le total omet la ligne Conseil (55), comptée de 2020 à 2023"
+  - page: 9
+    tableau: p009-t652
+    cellule: ["Total", "2025"]
+    imprime: "2827"
+    correct: "2845"
+    motif: "le total omet la ligne Conseil (18), comptée de 2020 à 2023"
 ---
 
 <!-- p. 1 -->

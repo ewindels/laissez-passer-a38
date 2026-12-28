@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 59
+    tableau: p059-t532
+    cellule: ["TOTAL", "2021"]
+    imprime: "411,02"
+    correct: "396,02"
+    motif: "total incohérent : 290,37 + 17,23 + 88,42 = 396,02, imprimé dans la note sur l'exécution 2024"
 ---
 
 <!-- p. 1 -->

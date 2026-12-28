@@ -18,7 +18,31 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 67
+    tableau: p067-t227
+    cellule: ["TOTAL", "LFI 2014"]
+    imprime: "133 249 872"
+    correct: "33 249 872"
+    motif: "chiffre en trop : la somme des lignes fait 33 249 872"
+  - page: 67
+    tableau: p067-t227
+    cellule: ["TOTAL", "Exec. 2014"]
+    imprime: "142 289 020"
+    correct: "42 289 020"
+    motif: "chiffre en trop : la somme des lignes fait 42 289 020, imprimé dans la note sur l'exécution 2015"
+  - page: 67
+    tableau: p067-t227
+    cellule: ["TOTAL", "LFI 2014"]
+    imprime: "140 396 226"
+    correct: "40 396 226"
+    motif: "chiffre en trop : la somme des lignes fait 40 396 226"
+  - page: 67
+    tableau: p067-t227
+    cellule: ["TOTAL", "Exec. 2014"]
+    imprime: "149 439 076"
+    correct: "49 439 076"
+    motif: "chiffre en trop : la somme des lignes fait 49 439 076, imprimé dans la note sur l'exécution 2015"
 ---
 
 <!-- p. 1 -->

@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 60
+    tableau: p060-t151
+    cellule: ["Total", "Autres crédits AAFAR"]
+    imprime: "154 450 369"
+    correct: "154 850 369"
+    motif: "total incohérent : la somme des lignes fait 154 850 369 (la ligne CNPF, 400 000, est omise)"
 ---
 
 <!-- p. 1 -->

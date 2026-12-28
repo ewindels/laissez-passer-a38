@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 236
+    tableau: p236-t712
+    cellule: ["Total", "Titre 3"]
+    imprime: "724 449 718"
+    correct: "728 949 718"
+    motif: "le total omet la ligne Dissuasion (4 500 000), que compte le total général 1 345 024 277"
+  - page: 237
+    tableau: p237-t132
+    cellule: ["Total", "Titre 3"]
+    imprime: "717 556 051"
+    correct: "722 056 051"
+    motif: "le total omet la ligne Dissuasion (4 500 000), que compte le total général 1 278 163 624"
 ---
 
 <!-- p. 1 -->

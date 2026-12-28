@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 462
+    tableau: p462-t480
+    cellule: ["Total", "AEANE fin 2023"]
+    imprime: "474,98"
+    correct: "481,06"
+    motif: "total incohérent : 553,27 - 72,21 = 481,06, comme la somme des lignes"
 ---
 
 <!-- p. 1 -->

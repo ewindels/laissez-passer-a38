@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 68
+    tableau: p068-t446
+    cellule: ["FDC 2020", "CP"]
+    imprime: "8 487 500"
+    correct: "8 497 500"
+    motif: "coquille : le total (13 642 904) et les reports (6 968 259) supposent 8 497 500"
 ---
 
 <!-- p. 1 -->

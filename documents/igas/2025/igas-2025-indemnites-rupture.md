@@ -14,7 +14,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 21
+    tableau: p021-t525
+    cellule: ["Total", "Estimations des administrations › Niche sociale"]
+    imprime: "1 100"
+    correct: "1 010"
+    motif: "chiffres intervertis : 900 + 100 + 10 = 1 010"
+  - page: 21
+    tableau: p021-t525
+    cellule: ["Total", "Estimations des administrations › Total"]
+    imprime: "1 379"
+    correct: "1 289"
+    motif: "total calculé sur un terme faux : 1 010 + 279 = 1 289, comme la somme des lignes"
 ---
 
 <!-- p. 1 -->

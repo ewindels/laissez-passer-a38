@@ -14,7 +14,25 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 93
+    tableau: p093-t114
+    cellule: ["IFCP-CFTC", "Total"]
+    imprime: "1 176 012"
+    correct: "1 465 770"
+    motif: "le total omet l'année 2019 (289 757)"
+  - page: 93
+    tableau: p093-t114
+    cellule: ["Sous-total", "2019"]
+    imprime: "5 609 861"
+    correct: "5 899 618"
+    motif: "le sous-total omet la ligne IFCP-CFTC (289 757)"
+  - page: 93
+    tableau: p093-t114
+    cellule: ["Sous-total", "Total"]
+    imprime: "27 879 056"
+    correct: "28 168 813"
+    motif: "total calculé sur un terme faux : le sous-total 2019 omet la ligne IFCP-CFTC (289 757)"
 ---
 
 <!-- p. 1 -->

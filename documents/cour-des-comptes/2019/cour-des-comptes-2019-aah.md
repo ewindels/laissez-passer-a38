@@ -14,7 +14,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 151
+    tableau: p151-t210
+    cellule: ["Total", "Différents niveaux de revenus d’activité"]
+    imprime: "972"
+    correct: "872"
+    motif: "total incohérent : 0 + 860 + 0 + 12 = 872"
 ---
 
 <!-- p. 1 -->

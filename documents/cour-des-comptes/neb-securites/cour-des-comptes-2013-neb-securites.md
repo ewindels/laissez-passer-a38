@@ -25,6 +25,12 @@ errata:
     imprime: "19 217"
     correct: "19 205 121"
     motif: "montant tronqué : 32 016 174 − 12 811 053 = 19 205 121, et 22 318 509 − 3 113 388 = 19 205 121"
+  - page: 32
+    tableau: p032-t416
+    cellule: ["Titre 2", "Total"]
+    imprime: "39 092 687"
+    correct: "39 102 687"
+    motif: "total incohérent : 35 262 825 + 3 839 862 = 39 102 687, et le total 110 096 779 le suppose"
 ---
 
 <!-- p. 1 -->

@@ -18,7 +18,43 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 161
+    tableau: p161-t640
+    cellule: ["OB", "AE › Ecart Utilisation / prévision LFI (2)+(3)-(1)"]
+    imprime: "28 220"
+    correct: "-28 220"
+    motif: "signe absent : 7 521 780 - 7 550 000 = -28 220, et le total 79 046 818 le suppose"
+  - page: 197
+    tableau: p197-t412
+    cellule: ["OB", "CP › Ecart Consom-mation / prévision LFI"]
+    imprime: "5 115 612"
+    correct: "-5 115 612"
+    motif: "signe absent : 444 740 412 - 449 856 024 = -5 115 612, et le total 36 665 822 le suppose"
+  - page: 197
+    tableau: p197-t412
+    cellule: ["OB", "AE › Ecart Utilisation / prévision LFI (2)+(3)-(1)"]
+    imprime: "66 467 095"
+    correct: "66 476 095"
+    motif: "chiffres intervertis : 258 476 095 - 192 000 000 = 66 476 095, et le total 119 548 590 le suppose"
+  - page: 279
+    tableau: p279-t527
+    cellule: ["OB", "Prévision LFI"]
+    imprime: "1 550 00"
+    correct: "1 550 000"
+    motif: "chiffre omis : 10 000 000 + 1 550 000 + 30 000 = 11 580 000"
+  - page: 279
+    tableau: p279-t527
+    cellule: ["OB", "Ecart Consommation / Prévision LFI"]
+    imprime: "142 007"
+    correct: "-142 007"
+    motif: "signe absent : 1 407 993 - 1 550 000 = -142 007, et le total 802 993 le suppose"
+  - page: 315
+    tableau: p315-t191
+    cellule: ["Total", "Ecart Consomma-tion / Prévision LFI"]
+    imprime: "-1 092 605"
+    correct: "-1 090 605"
+    motif: "total incohérent : 22 768 193 - 23 858 798 = -1 090 605, comme la somme des lignes"
 ---
 
 <!-- p. 1 -->
