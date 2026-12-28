@@ -1139,8 +1139,9 @@ MINISTERES
 |  | Total général |  | 2 726 |  | 488 |  | 2 238 | 25 719 592 |
 <!-- /tableau -->
 
+# 2024
+
 <!-- tableau id=p018-t001 feuille=2024 plage=B1:K64 -->
-- **Titre** : 2024
 - **Unité** : en euros
 
 | Cabinets ministériels au 1er juillet 2024 › MINISTERES | + | Cabinets ministériels au 1er juillet 2024 | Cabinets ministériels au 1er juillet 2024 › Total en effectifs physiques | Cabinets ministériels au 1er juillet 2024 | Cabinets ministériels au 1er juillet 2024 › 2024 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er juillet 2024 | Cabinets ministériels au 1er juillet 2024 › 2024 Fonctions support en effectifs physiques | 2024 Dotation annuelle ISP en euros |
@@ -1202,8 +1203,9 @@ MINISTERES
 | Total général | 2 692 | 482 | 2 210 | 25 890 862 |
 <!-- /tableau -->
 
+# 2025
+
 <!-- tableau id=p019-t001 feuille=2025 plage=B1:K55 -->
-- **Titre** : 2025
 - **Unité** : en euros
 
 | Cabinets ministériels au 1er juillet 2025 › MINISTERES | + | Cabinets ministériels au 1er juillet 2025 | Cabinets ministériels au 1er juillet 2025 › Total en effectifs physiques | Cabinets ministériels au 1er juillet 2025 | Cabinets ministériels au 1er juillet 2025 › 2025 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er juillet 2025 | Cabinets ministériels au 1er juillet 2025 › 2025 Fonctions support en effectifs physiques | 2025 Dotation annuelle ISP en euros |

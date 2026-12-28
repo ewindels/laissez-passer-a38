@@ -23,10 +23,8 @@ errata: []
 
 # Sommaire
 
-Compte du logement 2025
-
 <!-- tableau id=p001-t005 feuille=Sommaire plage=A5:B14 -->
-- **Titre** : Sommaire
+- **Titre** : Compte du logement 2025
 
 |  |  |
 | --- | --- |

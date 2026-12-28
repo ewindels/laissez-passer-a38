@@ -23,9 +23,9 @@ errata: []
 
 # versements 2020
 
-Crédits attribués au monde associatif en 2020
-
 <!-- tableau id=p001-t003 feuille="versements 2020" plage=A3:Q95824 -->
+- **Titre** : Crédits attribués au monde associatif en 2020
+
 | Programme | SIREN | NIC | Dénomination | Montant | Objet 2020 | Convention 2020 | Date de création de l'établissement | Etat administratif | Siège | Répertoire national des associations | Catégorie juridique | COG : code | COG : libellé | Activité | Nomenclature de l'activité | Economie sociale et solidaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 | 301294831 | 00088 | APSIS EMERGENCE | 1 190,00 | intervention au profit de  bénéficiaire(s) de l'aide juridictionnelle |  | 2010-06-22 | Non déterminé | Non |  | 9220 | 57672 | Thionville | 88.99A | NAFRev2 | O |
@@ -52,9 +52,9 @@ Crédits attribués au monde associatif en 2020
 
 # COG
 
-Code officiel géographique consolidé
-
 <!-- tableau id=p002-t002 feuille=COG plage=A2:B35307 -->
+- **Titre** : Code officiel géographique consolidé
+
 | cogCode | cogLibelle |
 | --- | --- |
 | 01001 | L'Abergement-Clémenciat |

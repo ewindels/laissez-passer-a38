@@ -25,9 +25,9 @@ errata: []
 
 Des jeux de données, comprenant des croisements secteurs x zones géograhiques, sont disponibles sur open.urssaf.fr.
 
-<!-- tableau id=p002-t004 feuille=cadrage plage=A4:D8 -->
-- **Titre** : cadrage
+# cadrage
 
+<!-- tableau id=p002-t004 feuille=cadrage plage=A4:D8 -->
 | champ | Montant de la prime PPV | en % | Nombre d'établissements versant la prime PPV |
 | --- | --- | --- | --- |
 | Secteur privé (champ des ETE) | 4 397 130 325 | 99,3 % | 461 215 |
@@ -249,9 +249,9 @@ Des jeux de données, comprenant des croisements secteurs x zones géograhiques,
 |  |  |  |  | Total général | 4 323 720 354 | 5 479 233 | 789 |
 <!-- /tableau -->
 
-<!-- tableau id=p008-t004 feuille="distribution de la prime" plage=B4:D4 -->
-- **Titre** : distribution de la prime
+# distribution de la prime
 
+<!-- tableau id=p008-t004 feuille="distribution de la prime" plage=B4:D4 -->
 |  |  |
 | --- | --- |
 | montant moyen en € | 789 |

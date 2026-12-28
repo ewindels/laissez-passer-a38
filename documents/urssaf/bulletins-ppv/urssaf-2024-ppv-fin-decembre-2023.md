@@ -299,9 +299,9 @@ choix année (liste déroulante)
 | Total | 5 271 999 008 | 519 292 | 24,0 % | 5 888 839 | 5 213 574 384 | 885 | 2 167 207 |
 <!-- /tableau -->
 
-<!-- tableau id=p008-t001 feuille="source région" plage=A1:M27 -->
-- **Titre** : source région
+# source région
 
+<!-- tableau id=p008-t001 feuille="source région" plage=A1:M27 -->
 | Année | Code région | Région | Code ancienne région | Ancienne région | Montant prime PPV | Nombre établissement prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | 01 | Guadeloupe | 01 | Guadeloupe | 14982213,359682985 | 2521 | 17295 | 14587829,749545045 | 843,4709308785802 | 97,367654560312 | 13222 | 19,06670700347905 |
@@ -716,9 +716,9 @@ choix an (liste déroulante)
 | 2023 | SZ autres activités de services | 12783436925 |  |  |  |  |  |
 <!-- /tableau -->
 
-<!-- tableau id=p014-t004 feuille="distribution de la prime" plage=B4:D4 -->
-- **Titre** : distribution de la prime
+# distribution de la prime
 
+<!-- tableau id=p014-t004 feuille="distribution de la prime" plage=B4:D4 -->
 |  |  |
 | --- | --- |
 | montant moyen en € | 885 |

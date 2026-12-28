@@ -27,9 +27,9 @@ A compter du PLF 2024, les coûts indiqués dans le tome II des Voies et Moyens 
 
 Le présent tableur présente, lui, les diminutions de recettes de TVA "Toutes administrations publiques", c’est-à-dire avant prise en compte des transferts aux collectivités territoriales et à la Sécurité sociale.
 
-<!-- tableau id=p002-t001 feuille="DF et MP coût TVA APU" plage=A1:I42 -->
-- **Titre** : DF et MP coût TVA APU
+# DF et MP coût TVA APU
 
+<!-- tableau id=p002-t001 feuille="DF et MP coût TVA APU" plage=A1:I42 -->
 | DF | N° › DFI | Intitulé › Libellé de la mesure | Coût toutes APU (en M€) › PLF 2026 › 2024 | Coût toutes APU (en M€) › PLF 2026 › 2025 | Coût toutes APU (en M€) › PLF 2026 › 2026 | Coût toutes APU (en M€) › PLF 2027 › 2025 | Coût toutes APU (en M€) › PLF 2027 › 2026 | Coût toutes APU (en M€) › PLF 2027 › 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DF | 710101 | Taux de 0% applicable au transport maritime et aérien de personnes et de marchandises au sein des territoires de Guadeloupe, Martinique et La Réunion | ε | ε | ε | ε | 1 | 1 |

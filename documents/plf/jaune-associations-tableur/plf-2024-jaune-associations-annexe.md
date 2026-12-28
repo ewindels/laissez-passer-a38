@@ -23,9 +23,9 @@ errata: []
 
 # Crédits attribués
 
-Crédits attribués au monde associatif en 2022
-
 <!-- tableau id=p001-t003 feuille="Crédits attribués" plage=A3:Q109507 -->
+- **Titre** : Crédits attribués au monde associatif en 2022
+
 | Programme | SIREN | NIC | Dénomination | Montant | Objet 2022 | Convention 2022 | Date de création de l'établissement | Etat administratif | Siège | Répertoire national des associations | Catégorie juridique | COG : code | COG : libellé | Activité | Nomenclature de l'activité | Economie sociale et solidaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 | 301294831 | 00088 | APSIS EMERGENCE | 1 750,00 | Rétributions pour une intervention au titre de l'aide juridictionnelle |  | 2010-06-22 | Actif | Non |  | 9220 | 57672 | Thionville | 88.99A | NAFRev2 | N |

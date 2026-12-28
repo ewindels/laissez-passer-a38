@@ -21,9 +21,9 @@ reutilisation:
 errata: []
 ---
 
-# Subventions
-
 <!-- tableau id=p001-t001 feuille=Subventions plage=A1:O132661 -->
+- **Titre** : Subventions
+
 | Programme | SIREN | NIC | Dénomination | Montant | Objet 2025 | Convention | Date de création de l'établissement | Etat administratif | COG : code | COG : libellé | Nomenclature juridique | Code adresse | Géolocalisation X | Géolocalisation Y |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 | 810905976 | 00025 | 99 | 3 000,00 | Renforcement de la coopération européenne |  | 2022-08-01 | Actif | 69388 | LYON | 9220 | 693882910_B | 844871,8289287318 | 6517975,787720619 |
