@@ -3029,8 +3029,8 @@ Tableau n° 29 : taux mensuels moyens d’accès à l'emploi, selon le type d'ac
 |  | Suivi | Guidé | Renforcé | Global | Tous |
 | --- | --- | --- | --- | --- | --- |
 | BRSA | 4,5 % | 3,6 % | 3,9 % | 4,2 % | 3,9 % |
-| › Autres DE | 10,9 % | 8,5 % | 8,1 % | 5,8 % | 9,1 % |
-| › Écart | - 59 % | - 57 % | - 52 % | - 28 % | - 58 % |
+| Autres DE | 10,9 % | 8,5 % | 8,1 % | 5,8 % | 9,1 % |
+| Écart | - 59 % | - 57 % | - 52 % | - 28 % | - 58 % |
 <!-- /tableau -->
 
 Précisions méthodologiques : numérateur : nombre de reprises d’emploi (quelle que soit leur durabilité) entre octobre de l'année N-1 et septembre de l'année N ; dénominateur : nombre de personnes inscrites en catégorie A et B à la fin du mois qui précède le mois d'accès à l'emploi. Source : Pôle emploi

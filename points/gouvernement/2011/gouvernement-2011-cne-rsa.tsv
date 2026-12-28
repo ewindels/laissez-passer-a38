@@ -1,0 +1,59 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p052-t104	*	*			exercice:2010 statut:realisation territoire:france-metropolitaine
+p052-t104	*	1			prestation:rsa situation:socle-seul
+p052-t104	*	2			prestation:rsa situation:socle-et-activite
+p052-t104	*	3			prestation:rsa-activite situation:sans-rsa-socle
+p052-t104	*	4			prestation:rsa-socle-ou-activite
+p052-t104	0	*			grandeur:taux-de-non-recours methode:estimation-par-enquete unite:pourcentage
+p052-t104	1	*			grandeur:beneficiaires unite:allocataire
+p052-t104	2	*			grandeur:nombre-de-foyers methode:estimation-par-enquete population:foyers-non-recourants unite:foyer
+p052-t104	3	*			grandeur:nombre-de-foyers methode:estimation-par-enquete population:foyers-eligibles unite:foyer
+p052-t104	0	1	36		
+p052-t104	0	2	33		
+p052-t104	0	3	68		
+p052-t104	1	1	1168000	1000	
+p052-t104	1	2	206000	1000	
+p052-t104	1	3	460000	1000	
+p052-t104	1	4	1834000	1000	
+p052-t104	2	1	657000	1000	
+p052-t104	2	2	102000	1000	
+p052-t104	2	3	977000	1000	
+p052-t104	2	4	1736000	1000	
+p052-t104	3	1	1825000	1000	
+p052-t104	3	2	307000	1000	
+p052-t104	3	3	1437000	1000	
+p052-t104	3	4	3569000	1000	
+p053-t118	*	*			exercice:2010 statut:realisation territoire:france-metropolitaine
+p053-t118	*	1			prestation:rsa situation:socle-seul
+p053-t118	*	2			prestation:rsa situation:socle-et-activite
+p053-t118	*	3			prestation:rsa-activite situation:sans-rsa-socle
+p053-t118	*	4			grandeur:montant-des-droits-par-mois prestation:rsa-socle-ou-activite unite:euro
+p053-t118	0	*			grandeur:taux-de-non-recours-en-montant methode:estimation-par-enquete unite:pourcentage
+p053-t118	1	*			population:foyers-recourants
+p053-t118	2	*			methode:estimation-par-enquete population:foyers-non-recourants
+p053-t118	0	1	34		
+p053-t118	0	2	32		
+p053-t118	0	3	64		
+p053-t118	1	1	501000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
+p053-t118	1	2	82000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
+p053-t118	1	3	76000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
+p053-t118	1	4	659000000	1000000	
+p053-t118	2	1	258000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
+p053-t118	2	2	39000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
+p053-t118	2	3	136000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
+p053-t118	2	4	432000000	1000000	
+p054-t104	*	*			exercice:2010 grandeur:montant-mensuel-moyen statut:realisation territoire:france-metropolitaine unite:euro
+p054-t104	*	1			prestation:rsa situation:socle-seul
+p054-t104	*	2			prestation:rsa situation:socle-et-activite
+p054-t104	*	3			prestation:rsa-activite situation:sans-rsa-socle
+p054-t104	*	4			prestation:rsa-socle-ou-activite
+p054-t104	0	*			population:foyers-recourants
+p054-t104	1	*			methode:estimation-par-enquete population:foyers-non-recourants
+p054-t104	0	1	429		
+p054-t104	0	2	399		
+p054-t104	0	3	166		
+p054-t104	0	4	361		
+p054-t104	1	1	393		
+p054-t104	1	2	381		
+p054-t104	1	3	139		
+p054-t104	1	4	249		

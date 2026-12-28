@@ -1593,15 +1593,15 @@ Tableau n° 12 : montant moyen de prime d’activité en fonction de la situatio
 
 |  | Situation familiale | Part des bénéficiaires | Montant moyen de prime d’activité en euros |
 | --- | --- | --- | --- |
-|  | Seul sans enfant | 56 % | 138,35 |
-|  | Seul avec un enfant | 12 % | 253,61 |
-| › Seul | Seul avec deux enfants | 7 % | 255,06 |
-|  | Seul avec trois enfants | 2 % | 228,36 |
-|  | Seul avec quatre enfants ou plus | 1 % | 239,11 |
-|  | En couple sans enfant | 6 % | 185,18 |
-|  | En couple avec un enfant | 6 % | 229,49 |
-| › En couple | En couple avec deux enfants | 6 % | 246,68 |
-|  | En couple avec trois enfants | 3 % | 244,39 |
+| Seul | Seul sans enfant | 56 % | 138,35 |
+| Seul | Seul avec un enfant | 12 % | 253,61 |
+| Seul | Seul avec deux enfants | 7 % | 255,06 |
+| Seul | Seul avec trois enfants | 2 % | 228,36 |
+| Seul | Seul avec quatre enfants ou plus | 1 % | 239,11 |
+| En couple | En couple sans enfant | 6 % | 185,18 |
+| En couple | En couple avec un enfant | 6 % | 229,49 |
+| En couple | En couple avec deux enfants | 6 % | 246,68 |
+| En couple | En couple avec trois enfants | 3 % | 244,39 |
 <!-- /tableau -->
 
 Source : CNAF, Allstat FR6 au titre du mois décembre 2023
@@ -2660,15 +2660,15 @@ ANNEXES
 <!-- tableau id=p115-t149 pages=115 -->
 Tableau n° 23 : dépense budgétaire consacrée aux dispositifs de compléments de revenus pour les travailleurs modestes selon les pays
 
-|  | Nom du dispositif | Coût budgétaire annuel en valeur absolue (en euros) | Coût exprimé en part de PIB | Nombre de bénéficiaires | Coût annuel moyen par bénéficiaire en euros106 |
+|  | Nom du dispositif | Coût budgétaire annuel en valeur absolue (en euros) | Coût exprimé en part de PIB | Nombre de bénéficiaires | Coût annuel moyen par bénéficiaire en euros (106) |
 | --- | --- | --- | --- | --- | --- |
-| Suède | Jobbskatteavdrag | 13,82 Md€ en 2024107 | 2,6 % | 4,6 M108 | 3 000 |
-| Canada | Canada Workers Benefit | 2,10 Md€109 en 2022 | 0,15 % | 2,5 M110 | 840 |
-| Irlande | Working family payment | 392111 M€ (en 2023) | 0,08 % | 46 105112 | 8 500 |
-| Nouvelle-Zélande | In-work tax credit | 238 M€ (en 2022)113 | 0,10 % | 163 000114 | 1 460 |
-| France | Prime d’activité | 10,59 Md€ en 2024 (en exécution) | 0,36 % | 4,81M115 | 2 200 |
+| Suède | Jobbskatteavdrag | 13,82 Md€ en 2024 (107) | 2,6 % | 4,6 M (108) | 3 000 |
+| Canada | Canada Workers Benefit | 2,10 Md€ (109) en 2022 | 0,15 % | 2,5 M (110) | 840 |
+| Irlande | Working family payment | 392 M€ (111) (en 2023) | 0,08 % | 46 105 (112) | 8 500 |
+| Nouvelle-Zélande | In-work tax credit | 238 M€ (en 2022) (113) | 0,10 % | 163 000 (114) | 1 460 |
+| France | Prime d’activité | 10,59 Md€ en 2024 (en exécution) | 0,36 % | 4,81M (115) | 2 200 |
 | Royaume-Uni | Universal credit |  |  | - |  |
-| États-Unis | EITC | 55,78 Md€ (en 2023)116 | 0,22 % | 23 millions de foyers117 | 2 743 |
+| États-Unis | EITC | 55,78 Md€ (en 2023) (116) | 0,22 % | 23 millions de foyers (117) | 2 743 |
 <!-- /tableau -->
 
 Sources : sites internet institutionnels des pays concernés

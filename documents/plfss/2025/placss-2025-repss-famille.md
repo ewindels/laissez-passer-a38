@@ -2817,8 +2817,9 @@ Selon l’Observatoire des non-recours aux droits et services (Odenore), le non-
 <!-- tableau id=p090-t533 pages=90 -->
 Tableau 1 ● Taux de non-recours au RSA au quatrième trimestre 2021
 
-| Foyers éligibles, dont : | Nombre de foyers (en milliers) › Fourchette basse d’estimation 1 683 | Nombre de foyers (en milliers) › Fourchette haute d’estimation 1 505 | Masse financière (en millions d'euros) › Fourchette basse 2 145 | Masse financière (en millions d'euros) › Fourchette haute 1 981 |
+|  | Nombre de foyers (en milliers) › Fourchette basse d’estimation | Nombre de foyers (en milliers) › Fourchette haute d’estimation | Masse financière (en millions d'euros) › Fourchette basse | Masse financière (en millions d'euros) › Fourchette haute |
 | --- | --- | --- | --- | --- |
+| Foyers éligibles, dont : | 1 683 | 1 505 | 2 145 | 1 981 |
 | Foyers recourants | 1 122 | 944 | 1 519 | 1 355 |
 | Foyers non recourants | 561 | 561 | 626 | 626 |
 | Taux de non recours | 33% | 37% | 29% | 32% |

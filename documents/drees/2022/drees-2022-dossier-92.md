@@ -1255,17 +1255,15 @@ En ce qui concerne l’enveloppe budgétaire, 32 % des sommes qui seraient allou
 <!-- tableau id=p036-t274 pages=36 -->
 Tableau 8  Taux de non-recours moyen au RSA en 2018
 
-|  | Nombre de foyers | Masse financière | Montant moyen mensuel de droit |  | Montant moyen |
-| --- | --- | --- | --- | --- | --- |
-| mensuel de droits par UC |  |  |  |  |  |
-|  | (en milliers) | (en millions d’euros) | (en euros) | (en euros) |  |
-| › Foyers éligibles (E) | 1 760 | 2 310 | 440 |  | 330 |
-| › dont non recourants (E.NR) | 760 | 880 | 390 |  | 300 |
-| › Foyers recourants (R) | 1 160 | 1 560 | 450 |  | 340 |
-| › dont non éligibles (R.NE) | 160 | 130 | 270 |  | 210 |
-| › Foyers non recourants (NR = E - R) | 600 | 750 | 420 |  | 330 |
-| › Taux de non-recours (= NR / E) | 34 % | 32 % |  |  |  |
-| Beta error (= R.NE / R) | 14 % | 8 % |  |  |  |
+|  | Nombre de foyers › (en milliers) | Masse financière › (en millions d’euros) | Montant moyen mensuel de droit › (en euros) | Montant moyen mensuel de droits par UC › (en euros) |
+| --- | --- | --- | --- | --- |
+| Foyers éligibles (E) | 1 760 | 2 310 | 440 | 330 |
+| › dont non recourants (E.NR) | 760 | 880 | 390 | 300 |
+| Foyers recourants (R) | 1 160 | 1 560 | 450 | 340 |
+| › dont non éligibles (R.NE) | 160 | 130 | 270 | 210 |
+| Foyers non recourants (NR = E - R) | 600 | 750 | 420 | 330 |
+| Taux de non-recours (= NR / E) | 34 % | 32 % |  |  |
+| Beta error (= R.NE / R) | 14 % | 8 % |  |  |
 <!-- /tableau -->
 
 UC : unité de consommation (au sens du RSA). Note > Les montants de droits pour les recourants au RSA sont ceux versés par les organismes sociaux. Les montants de droits pour les non-recourants éligibles sont simulés. Lecture > Chaque trimestre en moyenne, sur le champ indiqué ci-dessus, 1,76 million de foyers sociaux sont éligibles au RSA et 1,16 million en sont bénéficiaires ; en corollaire, 598 000 foyers sont non recourants à la prestation. Cet effectif de 598 000 correspond aussi au nombre de non-recourants éligibles (758 000) diminué de celui des recourants non éligibles (159 000). Champ > France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.

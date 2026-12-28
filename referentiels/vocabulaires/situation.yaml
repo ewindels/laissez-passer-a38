@@ -1,6 +1,6 @@
 cle: situation
-sens: la part des allocataires d'une prestation que compte la valeur
-absent: tous les allocataires
+sens: la situation des bénéficiaires que compte la valeur (type de droit, famille, carrière, accompagnement)
+absent: tous les bénéficiaires
 valeurs:
   majore:
     nom: Avec majoration pour isolement
@@ -20,3 +20,37 @@ valeurs:
     nom: RSA activité sans RSA socle (« RSA activité seul »)
   non-majore:
     nom: Sans majoration pour isolement
+  seul-sans-enfant:
+    nom: "Personne seule sans enfant"
+  seul-avec-un-enfant:
+    nom: "Personne seule avec un enfant"
+  seul-avec-deux-enfants:
+    nom: "Personne seule avec deux enfants"
+  seul-avec-trois-enfants:
+    nom: "Personne seule avec trois enfants"
+  seul-avec-quatre-enfants-ou-plus:
+    nom: "Personne seule avec quatre enfants ou plus"
+  en-couple-sans-enfant:
+    nom: "En couple sans enfant"
+  en-couple-avec-un-enfant:
+    nom: "En couple avec un enfant"
+  en-couple-avec-deux-enfants:
+    nom: "En couple avec deux enfants"
+  en-couple-avec-trois-enfants:
+    nom: "En couple avec trois enfants"
+  carriere-complete:
+    nom: "Retraités à carrière complète"
+  monopensionne-a-carriere-complete:
+    nom: "Retraités d'un seul régime, à carrière complète"
+  taux-d-incapacite-de-50-a-79-pour-cent:
+    nom: "Taux d'incapacité de 50 % à 79 % (AAH 2)"
+  taux-d-incapacite-de-80-pour-cent-ou-plus:
+    nom: "Taux d'incapacité de 80 % ou plus (AAH 1)"
+  accompagnement-suivi:
+    nom: "Accompagnement « suivi » de Pôle emploi"
+  accompagnement-guide:
+    nom: "Accompagnement « guidé » de Pôle emploi"
+  accompagnement-renforce:
+    nom: "Accompagnement « renforcé » de Pôle emploi"
+  accompagnement-global:
+    nom: "Accompagnement « global » de Pôle emploi"

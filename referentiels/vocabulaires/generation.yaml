@@ -1,0 +1,5 @@
+cle: generation
+sens: l'année de naissance des personnes que compte la valeur
+absent: toutes les générations
+ouvert: true
+forme: \d{4}

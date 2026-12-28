@@ -50,3 +50,10 @@ valeurs:
     nom: Ensemble des minima de pension
   majoration-exceptionnelle-de-pension:
     nom: Majoration exceptionnelle des petites pensions (réforme de 2023)
+  rsa-socle-ou-activite:
+    nom: "RSA socle ou RSA activité (2009-2015)"
+  minima-sociaux-d-insertion:
+    nom: "Minima sociaux d'insertion : RSA, ASS et AAH ensemble"
+  complement-de-revenu-des-travailleurs-modestes:
+    nom: "Complément de revenu pour les travailleurs modestes, à l'étranger"
+    # le dispositif de chaque pays : EITC aux États-Unis, Jobbskatteavdrag en Suède…

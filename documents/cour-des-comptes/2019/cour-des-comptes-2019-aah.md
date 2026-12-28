@@ -1333,7 +1333,7 @@ Tableau n° 9 : taux d’entrée et de sortie dans les principaux minima sociaux
 | En % | RSA socle | AAH-1 | AAH-2 | Ensemble AAH | ASS | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'entrée | 24 % | 6 % | 17 % | 11 % | 31 % | 20 % |
-| › Taux de sortie | 27 % | 5 % | 8 % | 6 % | 30 % | 21 % |
+| Taux de sortie | 27 % | 5 % | 8 % | 6 % | 30 % | 21 % |
 <!-- /tableau -->
 
 Taux d’entrée : entrées en année N (et présence au 31/12/N) rapportées au stock au 31/12/N. Taux de sortie : sorties en année N (absence au 31/12/N) rapportées au stock au 31/12/N-1. Source : DREES, 2018 : Minima sociaux et prestations sociales.

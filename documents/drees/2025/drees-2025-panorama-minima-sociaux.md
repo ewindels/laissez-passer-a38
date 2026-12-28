@@ -6073,21 +6073,21 @@ Enfin, sur 100 allocataires de l’AAH fin 2022, 95 le sont toujours fin 2023 et
 <!-- tableau id=p185-t245 pages=185 -->
 En %
 
-|  |  | Situation au 31 décembre 2022 RSA Ensemble › RSA non majoré | Situation au 31 décembre 2022 RSA Ensemble › RSA majoré | Situation au 31 décembre 2022 RSA Ensemble › Ensemble | Situation au 31 décembre 2022 RSA Ensemble › ASS | Situation au 31 décembre 2022 RSA Ensemble › AAH | Situation au 31 décembre 2022 RSA Ensemble › des minima2 |
+|  |  | Situation au 31 décembre 2022 › RSA › RSA non majoré | Situation au 31 décembre 2022 › RSA › RSA majoré | Situation au 31 décembre 2022 › RSA › Ensemble | Situation au 31 décembre 2022 › ASS | Situation au 31 décembre 2022 › AAH | Situation au 31 décembre 2022 › Ensemble des minima2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Présents dans les principaux minima sociaux d’insertion1 | 73,4 | 77,4 | 73,9 | 70,2 | 95,4 | 80,6 |
-|  | RSA, dont | 71,3 | 76,3 | 71,9 | 4,0 | 0,3 | 44,4 |
-|  | RSA non majoré, dont | 69,3 | 27,7 | 64,5 | 3,7 | 0,3 | 39,9 |
-| › Situation au 31 décembre 2023 | RSA seul | 51,9 | 21,6 | 48,4 | 2,3 | 0,2 | 29,9 |
-|  | RSA + prime d’activité | 17,4 | 6,0 | 16,1 | 1,4 | 0,1 | 9,9 |
-|  | RSA majoré | 2,0 | 48,6 | 7,4 | 0,2 | 0,0 | 4,6 |
-|  | ASS | 0,3 | 0,4 | 0,4 | 63,0 | 0,0 | 4,6 |
-|  | AAH | 1,8 | 0,6 | 1,7 | 3,2 | 95,1 | 32,9 |
-|  | Non présents dans les principaux minima sociaux d’insertion, dont | 26,6 | 22,6 | 26,1 | 29,8 | 4,5 | 19,4 |
-|  | bénéficiaires de la prime d’activité non indemnisés au titre du chômage | 12,4 | 11,4 | 12,3 | 7,6 | 0,4 | 8,1 |
-|  | indemnisés au titre du chômage et bénéficiaires de la prime d’activité | 1,4 | 1,2 | 1,4 | 1,0 | 0,0 | 0,9 |
-|  | indemnisés au titre du chômage sans bénéficier de la prime d’activité | 2,3 | 2,0 | 2,2 | 2,4 | 0,2 | 1,6 |
-|  | décédés | 0,3 | 0,1 | 0,3 | 0,5 | 1,3 | 0,6 |
+| Situation au 31 décembre 2023 | Présents dans les principaux minima sociaux d’insertion1 | 73,4 | 77,4 | 73,9 | 70,2 | 95,4 | 80,6 |
+| Situation au 31 décembre 2023 | RSA, dont | 71,3 | 76,3 | 71,9 | 4,0 | 0,3 | 44,4 |
+| Situation au 31 décembre 2023 | RSA non majoré, dont | 69,3 | 27,7 | 64,5 | 3,7 | 0,3 | 39,9 |
+| Situation au 31 décembre 2023 | RSA seul | 51,9 | 21,6 | 48,4 | 2,3 | 0,2 | 29,9 |
+| Situation au 31 décembre 2023 | RSA + prime d’activité | 17,4 | 6,0 | 16,1 | 1,4 | 0,1 | 9,9 |
+| Situation au 31 décembre 2023 | RSA majoré | 2,0 | 48,6 | 7,4 | 0,2 | 0,0 | 4,6 |
+| Situation au 31 décembre 2023 | ASS | 0,3 | 0,4 | 0,4 | 63,0 | 0,0 | 4,6 |
+| Situation au 31 décembre 2023 | AAH | 1,8 | 0,6 | 1,7 | 3,2 | 95,1 | 32,9 |
+| Situation au 31 décembre 2023 | Non présents dans les principaux minima sociaux d’insertion, dont | 26,6 | 22,6 | 26,1 | 29,8 | 4,5 | 19,4 |
+| Situation au 31 décembre 2023 | bénéficiaires de la prime d’activité non indemnisés au titre du chômage | 12,4 | 11,4 | 12,3 | 7,6 | 0,4 | 8,1 |
+| Situation au 31 décembre 2023 | indemnisés au titre du chômage et bénéficiaires de la prime d’activité | 1,4 | 1,2 | 1,4 | 1,0 | 0,0 | 0,9 |
+| Situation au 31 décembre 2023 | indemnisés au titre du chômage sans bénéficier de la prime d’activité | 2,3 | 2,0 | 2,2 | 2,4 | 0,2 | 1,6 |
+| Situation au 31 décembre 2023 | décédés | 0,3 | 0,1 | 0,3 | 0,5 | 1,3 | 0,6 |
 <!-- /tableau -->
 
 \1. Les cumuls de minima sociaux sont peu fréquents mais possibles (voir fiche 06). Lorsqu’une personne perçoit deux minima sociaux fin 2022, elle apparaît dans chacune des colonnes correspondant à ces minima. Lorsqu’une personne perçoit deux minima fin 2023, pour les colonnes RSA, ASS et AAH, elle n’apparaît que dans une ligne et est assignée en priorité vers le minimum qu’elle touchait fin 2022. En revanche, pour la colonne « Ensemble des minima », elle apparaît dans deux lignes, parmi celles du RSA, de l’ASS et de l’AAH, ce qui explique que le pourcentage de présents dans les principaux minima sociaux ne corresponde pas à la somme des lignes RSA, ASS et AAH. 2. L’ensemble des minima comprend ici le RSA, l’ASS et l’AAH. Notes > Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur éventuel conjoint. L’indemnisation au titre du chômage s’entend hors ASS. Lecture > Parmi les bénéficiaires du RSA non majoré fin 2022, 69,3 % le perçoivent encore un an après et 26,6 % sont sortis des minima sociaux d’insertion. Champ > France, bénéficiaires âgés de 16 à 58 ans au 31 décembre 2022. Source > DREES, ENIACRAMS.
@@ -6113,11 +6113,11 @@ Jusqu’à la vague 2016, l’ENIACRAMS porte sur les personnes âgées de 16 à
 <!-- tableau id=p186-t505 pages=186 -->
 En %
 
-| RSA non majoré | RSA RSA majoré Ensemble |  | ASS | Taux d’incapacité de 50 % à 79 % | AAH Taux d’incapacité de 80 % ou plus | Ensemble | Ensemble des minima1 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 27 | 23 | 26 | 31 | 8 | 6 | 7 | 20 |
-| 27 | 23 | 26 | 30 | 5 | 4 | 5 | 19 |
-| 27 | ns | 27 | 35 | 32 | 12 | 18 | 24 |
+|  | RSA › RSA non majoré | RSA › RSA majoré | RSA › Ensemble | ASS | AAH › Taux d’incapacité de 50 % à 79 % | AAH › Taux d’incapacité de 80 % ou plus | AAH › Ensemble | Ensemble des minima1 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 ans ou plus | 27 | 23 | 26 | 31 | 8 | 6 | 7 | 20 |
+| 16 à 58 ans | 27 | 23 | 26 | 30 | 5 | 4 | 5 | 19 |
+| 59 ans ou plus | 27 | ns | 27 | 35 | 32 | 12 | 18 | 24 |
 <!-- /tableau -->
 
 16 ans ou plus 16 à 58 ans 59 ans ou plus ns : non significatif. 1. L’ensemble des minima comprend ici le RSA, l’ASS et l’AAH. Note > Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur éventuel conjoint. Lecture > 27 % des bénéficiaires du RSA non majoré fin 2022, âgés de 16 ans ou plus à cette date, sont sortis des minima sociaux fin 2023. Champ > France, bénéficiaires âgés de 16 ans ou plus au 31 décembre 2022. Source > DREES, ENIACRAMS.
@@ -6225,19 +6225,19 @@ bénéficiaires gardent une certaine proximité avec l’emploi qui pourrait exp
 En %
 
 <!-- tableau id=p188-t261 pages=188 -->
-|  | Situation au 31 décembre 2020 RSA Ensemble › RSA non majoré | Situation au 31 décembre 2020 RSA Ensemble › RSA majoré | Situation au 31 décembre 2020 RSA Ensemble › Ensemble | Situation au 31 décembre 2020 RSA Ensemble › ASS | Situation au 31 décembre 2020 RSA Ensemble › AAH | Situation au 31 décembre 2020 RSA Ensemble › des minima1 |
+|  | Situation au 31 décembre 2020 › RSA › RSA non majoré | Situation au 31 décembre 2020 › RSA › RSA majoré | Situation au 31 décembre 2020 › RSA › Ensemble | Situation au 31 décembre 2020 › ASS | Situation au 31 décembre 2020 › AAH | Situation au 31 décembre 2020 › Ensemble des minima1 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de sortants des minima sociaux1 fin 2021 | 27 | 23 | 26 | 29 | 5 | 20 |
-| avec un emploi (salarié ou non salarié)2 | 14 | 12 | 14 | 15 | 1 | 10 |
-| avec un emploi salarié | 12 | 11 | 12 | 14 | 1 | 9 |
-| avec un emploi non salarié | 3 | 1 | 2 | 2 | 0 | 2 |
+| › avec un emploi (salarié ou non salarié)2 | 14 | 12 | 14 | 15 | 1 | 10 |
+| › avec un emploi salarié | 12 | 11 | 12 | 14 | 1 | 9 |
+| › avec un emploi non salarié | 3 | 1 | 2 | 2 | 0 | 2 |
 | Proportion parmi les sortants des minima sociaux1 fin 2021 |  |  |  |  |  |  |
-| › En emploi, dont en emploi salarié uniquement | 53 | 53 | 53 | 53 | 28 | 51 |
-| + | 43 | 48 | 44 | 46 | 25 | 42 |
-| › en emploi non salarié uniquement | 8 | 4 | 7 | 6 | 2 | 7 |
-| › cumulant un emploi salarié et un emploi non salarié | 2 | 1 | 2 | 1 | 0 | 2 |
-| › en emploi salarié en CDI (hors salariés de particuliers employeurs) | 10 | 13 | 11 | 10 | 6 | 10 |
-| › en emploi salarié à temps plein | 15 | 16 | 15 | 14 | 9 | 15 |
+| › En emploi, dont | 53 | 53 | 53 | 53 | 28 | 51 |
+| ›› en emploi salarié uniquement | 43 | 48 | 44 | 46 | 25 | 42 |
+| ›› en emploi non salarié uniquement | 8 | 4 | 7 | 6 | 2 | 7 |
+| ›› cumulant un emploi salarié et un emploi non salarié | 2 | 1 | 2 | 1 | 0 | 2 |
+| ›› en emploi salarié en CDI (hors salariés de particuliers employeurs) | 10 | 13 | 11 | 10 | 6 | 10 |
+| ›› en emploi salarié à temps plein | 15 | 16 | 15 | 14 | 9 | 15 |
 | › Inscrits à France Travail sans emploi | 21 | 21 | 21 | 30 | 9 | 21 |
 | › Décédés | 1 | 0 | 1 | 2 | 25 | 3 |
 | › Autres situations (changements de situation familiale, etc.) | 24 | 26 | 24 | 16 | 38 | 24 |
@@ -6320,7 +6320,7 @@ plus faibles, pour les allocataires du RSA majoré et de l’AAH : le taux de so
 <!-- tableau id=p191-t274 pages=191 -->
 En %
 
-|  | Situation au 31 décembre 2022 RSA Ensemble › RSA non majoré | Situation au 31 décembre 2022 RSA Ensemble › RSA majoré | Situation au 31 décembre 2022 RSA Ensemble › Ensemble | Situation au 31 décembre 2022 RSA Ensemble › ASS | Situation au 31 décembre 2022 RSA Ensemble › AAH | Situation au 31 décembre 2022 RSA Ensemble › des minima1 |
+|  | Situation au 31 décembre 2022 › RSA › RSA non majoré | Situation au 31 décembre 2022 › RSA › RSA majoré | Situation au 31 décembre 2022 › RSA › Ensemble | Situation au 31 décembre 2022 › ASS | Situation au 31 décembre 2022 › AAH | Situation au 31 décembre 2022 › Ensemble des minima1 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ancienneté dans les minima sociaux au 31 décembre 2022 |  |  |  |  |  |  |
 | › Moins de 1 an | 47 | 36 | 45 | 50 | 11 | 41 |

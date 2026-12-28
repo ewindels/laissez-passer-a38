@@ -1,5 +1,5 @@
 cle: regime
-sens: le régime de retraite qui verse la prestation
+sens: le régime de retraite qui verse la prestation, ou le régime principal des retraités
 absent: tous les régimes
 valeurs:
   regime-general:
@@ -10,3 +10,17 @@ valeurs:
     nom: Fonction publique de l'État (service des retraites de l'État)
   cnracl:
     nom: Fonctions publiques territoriale et hospitalière (CNRACL)
+  fpe-civils:
+    nom: "Fonction publique de l'État, civils"
+  fpe-militaires:
+    nom: "Fonction publique de l'État, militaires"
+  msa-salaries:
+    nom: "Mutualité sociale agricole, salariés"
+  msa-non-salaries:
+    nom: "Mutualité sociale agricole, non-salariés"
+  regimes-speciaux:
+    nom: "Régimes spéciaux (SNCF, RATP, CNIEG, Enim…)"
+  anciens-salaries:
+    nom: "Ensemble des régimes de salariés"
+  anciens-non-salaries:
+    nom: "Ensemble des régimes de non-salariés"

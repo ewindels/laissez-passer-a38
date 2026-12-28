@@ -37,3 +37,11 @@ valeurs:
     nom: Quintile 4 d'accessibilité aux médecins
   quintile-5-d-accessibilite-aux-medecins:
     nom: Quintile 5 d'accessibilité aux médecins
+  suede:
+    nom: "Suède"
+  canada:
+    nom: "Canada"
+  irlande:
+    nom: "Irlande"
+  nouvelle-zelande:
+    nom: "Nouvelle-Zélande"

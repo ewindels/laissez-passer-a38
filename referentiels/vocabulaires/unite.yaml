@@ -67,3 +67,5 @@ valeurs:
     nom: Tonne
   litre-d-alcool-pur-par-habitant:
     nom: Litre d'alcool pur par habitant de 15 ans et plus
+  foyer:
+    nom: "Foyer (au sens d'une prestation sociale)"
