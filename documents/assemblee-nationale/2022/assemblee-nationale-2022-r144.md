@@ -14,7 +14,23 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 18
+    imprime: "entre 66 et 572 euros"
+    correct: "entre 461 et 616 euros"
+    motif: "la phrase reprend l'erreur du tableau de la page 19 (66 € pour 616 €) ; 461 € est alors le minimum, 616 € le maximum"
+  - page: 19
+    tableau: p019-t096
+    cellule: ["2020", "Nombre d’établissements ayant versé une PEPA"]
+    imprime: "586 806"
+    correct: "585 806"
+    motif: "le total imprimé, 1 633 491, est la somme des années avec 585 806, le chiffre de l'étude d'impact citée"
+  - page: 19
+    tableau: p019-t096
+    cellule: ["2020", "Montant moyen de PEPA par bénéficiaire (en euros)"]
+    imprime: "66"
+    correct: "616"
+    motif: "un chiffre oublié : 3,21 Md€ pour 5 214 619 bénéficiaires font 616 €"
 ---
 
 <!-- p. 1 -->

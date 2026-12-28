@@ -1,0 +1,31 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p019-t096	*	*			dispositif:prime-exceptionnelle-de-pouvoir-d-achat statut:realisation
+p019-t096	*	1			grandeur:montant-verse unite:euro
+p019-t096	*	2			grandeur:beneficiaires unite:etablissement
+p019-t096	*	3			grandeur:beneficiaires unite:salarie
+p019-t096	*	4			grandeur:montant-moyen unite:euro
+p019-t096	0	*			exercice:2019
+p019-t096	1	*			exercice:2020
+p019-t096	2	*			exercice:2021
+p019-t096	3	*			exercice:2022
+p019-t096	4	*			periode:2018-2022
+p019-t096	0	1	2260000000	1000000000	
+p019-t096	0	2	470158		
+p019-t096	0	3	4907813		
+p019-t096	0	4	461		
+p019-t096	1	1	3210000000	1000000000	
+p019-t096	1	2	585806		
+p019-t096	1	3	5214619		
+p019-t096	1	4	616		
+p019-t096	2	1	1940000000	1000000000	
+p019-t096	2	2	431785		
+p019-t096	2	3	3384058		
+p019-t096	2	4	572		
+p019-t096	3	1	890000000	1000000000	
+p019-t096	3	2	145742		
+p019-t096	3	3	1800694		
+p019-t096	3	4	494		
+p019-t096	4	1	8300000000.000001	1000000000	
+p019-t096	4	2	1633491		
+p019-t096	4	3	15307184		
+p019-t096	4	4	542		

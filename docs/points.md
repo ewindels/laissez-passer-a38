@@ -98,7 +98,7 @@ Pour chaque fichier de `points/` :
    cellules, tags triés et uniques, clés disjointes entre portées, aucune portée orpheline.
 3. **Accord avec le Markdown :** la cellule `(tableau, rangee, colonne)` (ou le champ `(champs_id, rangee, 0)`
    d'une région `champs`) existe dans le document Markdown (après application des `errata`), porte un nombre
-   (en entier dans une cellule, unité « € », « M€ » ou « Md€ » à part ; en tête de la valeur dans un champ — éventuellement précédé d'un comparateur `>`,
+   (en entier dans une cellule, unité « € », « M€ » ou « Md€ » à part, ou en toutes lettres : « euros », « millions d'euros » ; en tête de la valeur dans un champ — éventuellement précédé d'un comparateur `>`,
    `>=`, `<`, `<=` et suivi d'un renvoi, d'une échelle ou d'une catégorie),
    `arrondi(nombre_imprimé × facteur, 6) == arrondi(valeur, 6)`, et le tag `comparateur` correspond exactement au
    comparateur imprimé.
