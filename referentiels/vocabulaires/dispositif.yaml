@@ -735,3 +735,18 @@ valeurs:
     nom: "Formation des personnes en recherche d'emploi"
   conseil-en-evolution-professionnelle:
     nom: "Conseil en évolution professionnelle"
+  grand-plan-d-investissement:
+    nom: "Grand plan d'investissement"
+    # 2018-2022 ; le total des initiatives d'une mission, ou la part d'une action
+    motifs:
+    - ^(contribution au )?grand plan d investissement$
+  reduire-l-empreinte-energetique-des-batiments-publics:
+    nom: "Réduire l'empreinte énergétique des bâtiments publics"
+    # l'initiative 2 du grand plan d'investissement
+    motifs:
+    - ^initiative 2 reduire l empreinte energetique des batiments publics$
+  amelioration-de-la-performance-energetique-du-parc-immobilier-de-l-etat:
+    nom: "Amélioration de la performance énergétique du parc immobilier de l'État"
+    # une action de l'initiative 2 du grand plan d'investissement
+    motifs:
+    - ^amelioration de la performance energetique du parc immobilier de l etat\b

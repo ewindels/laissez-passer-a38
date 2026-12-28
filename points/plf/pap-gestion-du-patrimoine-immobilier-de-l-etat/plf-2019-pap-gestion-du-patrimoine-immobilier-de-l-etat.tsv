@@ -1,4 +1,32 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p010-t228	*	*			budget:comptes-speciaux mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
+p010-t228	*	2			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin
+p010-t228	*	3			etape:plf exercice:2019
+p010-t228	0	*			dispositif:reduire-l-empreinte-energetique-des-batiments-publics grandeur:ae
+p010-t228	1	*			dispositif:reduire-l-empreinte-energetique-des-batiments-publics grandeur:cp
+p010-t228	2	*			dispositif:amelioration-de-la-performance-energetique-du-parc-immobilier-de-l-etat grandeur:ae
+p010-t228	3	*			dispositif:amelioration-de-la-performance-energetique-du-parc-immobilier-de-l-etat grandeur:cp
+p010-t228	4	*			dispositif:grand-plan-d-investissement grandeur:ae
+p010-t228	5	*			dispositif:grand-plan-d-investissement grandeur:cp
+p010-t228	0	2	31000000	1000000	
+p010-t228	0	3	121000000	1000000	
+p010-t228	1	2	64000000	1000000	
+p010-t228	1	3	162000000	1000000	
+p010-t228	2	2	31000000	1000000	
+p010-t228	2	3	121000000	1000000	
+p010-t228	3	2	64000000	1000000	
+p010-t228	3	3	162000000	1000000	
+p010-t228	4	2	31000000	1000000	
+p010-t228	4	3	121000000	1000000	
+p010-t228	5	2	64000000	1000000	
+p010-t228	5	3	162000000	1000000	
+p011-t137	*	*			indicateur:rendement-d-occupation-des-surfaces mission:gestion-du-patrimoine-immobilier-de-l-etat point-de-vue:contribuable publication:plf unite:metre-carre-de-surface-utile-nette-par-poste-de-travail
+p011-t137	0	2	14.54		edition:2019 exercice:2016 statut:realisation
+p011-t137	0	3	14.86		edition:2019 exercice:2017 statut:realisation
+p011-t137	0	4	13.8		edition:2018 exercice:2018 statut:prevision
+p011-t137	0	5	14.5		edition:2019 exercice:2018 statut:prevision
+p011-t137	0	6	14.3		edition:2019 exercice:2019 statut:prevision
+p011-t137	0	7	13.4		edition:2019 exercice:2020 statut:objectif
 p012-t243	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
 p012-t243	0	3	0		grandeur:ae programme:p721
 p012-t243	1	3	0		grandeur:cp programme:p721
@@ -7,9 +35,18 @@ p012-t243	3	3	483000000		grandeur:cp programme:p723
 p012-t243	4	3	391286587		grandeur:ae
 p012-t243	5	2	410000000		grandeur:recette
 p012-t243	5	3	483000000		grandeur:cp
+p012-t243	5	4	-73000000		grandeur:solde-budgetaire
 p012-t496	*	*			budget:comptes-speciaux grandeur:recette mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
-p012-t496	2	1	581700000		etape:lfi exercice:2018
-p012-t496	2	2	410000000		etape:plf exercice:2019
+p012-t496	*	1			etape:lfi exercice:2018
+p012-t496	*	2			etape:plf exercice:2019
+p012-t496	0	*			ligne-recette:01
+p012-t496	1	*			ligne-recette:02
+p012-t496	0	1	491700000		
+p012-t496	0	2	320000000		
+p012-t496	1	1	90000000		
+p012-t496	1	2	90000000		
+p012-t496	2	1	581700000		
+p012-t496	2	2	410000000		
 p013-t243	*	*			budget:comptes-speciaux mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
 p013-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p013-t243	*	2			etape:plf exercice:2019 grandeur:ae
@@ -128,9 +165,19 @@ p020-t224	1	2	0
 p020-t224	1	3	0		
 p020-t224	1	5	0		
 p020-t224	1	6	0		
-p021-t304	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
-p021-t304	4	0	0		grandeur:ae
-p021-t304	6	1	0		fonds-de-concours:inclus grandeur:cp
+p021-t187	*	*			budget:comptes-speciaux grandeur:restes-a-payer mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:hors-t2 unite:euro
+p021-t187	0	0	0		edition:2017 exercice:2017 publication:plr statut:realisation
+p021-t187	0	4	0		edition:2019 exercice:2018 publication:plf statut:prevision
+p021-t304	*	*			budget:comptes-speciaux mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:hors-t2 unite:euro
+p021-t304	1	0	0		edition:2019 exercice:2018 grandeur:restes-a-payer publication:plf statut:prevision
+p021-t304	4	0	0		etape:plf exercice:2019 grandeur:ae
+p021-t304	6	1	0		etape:plf exercice:2019 fonds-de-concours:inclus grandeur:cp
+p026-t483	*	*			edition:2019 indicateur:proportion-de-surfaces-de-bureaux-remis-au-domaine-inoccupees-depuis-36-mois-ou-plus mission:gestion-du-patrimoine-immobilier-de-l-etat point-de-vue:contribuable programme:p723 publication:plf
+p026-t483	0	2	21.74		exercice:2016 statut:realisation
+p026-t483	0	3	22.55		exercice:2017 statut:realisation
+p026-t483	0	5	22		exercice:2018 statut:prevision
+p026-t483	0	6	21		exercice:2019 statut:prevision
+p026-t483	0	7	20		exercice:2020 statut:objectif
 p027-t255	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p027-t255	*	1			titre:t3
 p027-t255	*	2			titre:t5
@@ -293,9 +340,14 @@ p030-t224	4	2	391286587
 p030-t224	4	3	391286587		
 p030-t224	4	5	483000000		
 p030-t224	4	6	483000000		
-p031-t304	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p031-t304	4	0	391286587		grandeur:ae
-p031-t304	6	1	483000000		fonds-de-concours:inclus grandeur:cp
+p031-t191	*	*			budget:comptes-speciaux grandeur:restes-a-payer mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
+p031-t191	0	0	355838969		edition:2017 exercice:2017 publication:plr statut:realisation
+p031-t191	0	1	433002389		edition:2019 exercice:2017 publication:plf statut:realisation
+p031-t191	0	4	350000000		edition:2019 exercice:2018 publication:plf statut:prevision
+p031-t304	*	*			budget:comptes-speciaux mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
+p031-t304	1	0	350000000		edition:2019 exercice:2018 grandeur:restes-a-payer publication:plf statut:prevision
+p031-t304	4	0	391286587		etape:plf exercice:2019 grandeur:ae
+p031-t304	6	1	483000000		etape:plf exercice:2019 fonds-de-concours:inclus grandeur:cp
 p033-t222	*	*			action:p723-11 budget:comptes-speciaux etape:plf exercice:2019 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p033-t222	*	2			titre:hors-t2
 p033-t222	0	*			grandeur:ae
@@ -318,6 +370,21 @@ p033-t422	4	1	40000000
 p033-t422	4	2	40000000		
 p033-t422	6	1	229286587		
 p033-t422	6	2	322000000		
+p034-t151	*	*			action:p723-11 budget:comptes-speciaux dispositif:grand-plan-d-investissement mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p034-t151	*	2			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin titre:hors-t2
+p034-t151	*	3			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin
+p034-t151	*	5			etape:plf exercice:2019 titre:hors-t2
+p034-t151	*	6			etape:plf exercice:2019
+p034-t151	0	*			grandeur:ae
+p034-t151	1	*			grandeur:cp
+p034-t151	0	2	14711675		
+p034-t151	0	3	14711675		
+p034-t151	0	5	103179000		
+p034-t151	0	6	103179000		
+p034-t151	1	2	40440390		
+p034-t151	1	3	40440390		
+p034-t151	1	5	144900000		
+p034-t151	1	6	144900000		
 p034-t265	*	*			action:p723-12 budget:comptes-speciaux etape:plf exercice:2019 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p034-t265	*	2			titre:hors-t2
 p034-t265	0	*			grandeur:ae
@@ -337,6 +404,21 @@ p034-t694	2	1	1500000
 p034-t694	2	2	1500000		
 p034-t694	4	1	23000000		
 p034-t694	4	2	22000000		
+p035-t256	*	*			action:p723-12 budget:comptes-speciaux dispositif:grand-plan-d-investissement mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p035-t256	*	2			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin titre:hors-t2
+p035-t256	*	3			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin
+p035-t256	*	5			etape:plf exercice:2019 titre:hors-t2
+p035-t256	*	6			etape:plf exercice:2019
+p035-t256	0	*			grandeur:ae
+p035-t256	1	*			grandeur:cp
+p035-t256	0	2	361150		
+p035-t256	0	3	361150		
+p035-t256	0	5	460000		
+p035-t256	0	6	460000		
+p035-t256	1	2	372088		
+p035-t256	1	3	372088		
+p035-t256	1	5	440000		
+p035-t256	1	6	440000		
 p035-t442	*	*			action:p723-13 budget:comptes-speciaux etape:plf exercice:2019 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p035-t442	*	2			titre:hors-t2
 p035-t442	0	*			grandeur:ae
@@ -375,3 +457,18 @@ p037-t156	2	1	72000000
 p037-t156	2	2	57000000		
 p037-t156	4	1	95000000		
 p037-t156	4	2	95000000		
+p037-t386	*	*			action:p723-14 budget:comptes-speciaux dispositif:grand-plan-d-investissement mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p037-t386	*	2			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin titre:hors-t2
+p037-t386	*	3			etape:execution exercice:2018 maquette:2019 mois:janvier-a-juin
+p037-t386	*	5			etape:plf exercice:2019 titre:hors-t2
+p037-t386	*	6			etape:plf exercice:2019
+p037-t386	0	*			grandeur:ae
+p037-t386	1	*			grandeur:cp
+p037-t386	0	2	15757041		
+p037-t386	0	3	15757041		
+p037-t386	0	5	17100000		
+p037-t386	0	6	17100000		
+p037-t386	1	2	23421396		
+p037-t386	1	3	23421396		
+p037-t386	1	5	17100000		
+p037-t386	1	6	17100000		

@@ -28,5 +28,8 @@ valeurs:
     nom: "Décembre"
   janvier-a-mai:
     nom: "De janvier à mai"
+  janvier-a-juin:
+    nom: "De janvier à juin"
+    # une exécution « au 30 juin »
   juin-a-decembre:
     nom: "De juin à décembre"

@@ -1,11 +1,12 @@
 cle: ligne-recette
-sens: code d'une ligne de recette de l'état A du budget général (1101), ou d'un de ses regroupements (21)
+sens: code d'une ligne de recette de l'état A, du budget général (1101, ou un regroupement, 21) ou d'un compte spécial (01)
 absent: valeur hors nomenclature de l'état A (ou total dans `categorie-recette`)
 ouvert: true
 forme: \d{2}|\d{4}
 # Une règle réciproque vaut dans les deux sens : un point qui porte tous les tags que le code
 # implique reçoit aussi le code. La synthèse (« Impôt sur le revenu brut ») et l'état A (1101) ont
 # alors les mêmes tags, et le code reste cherchable des deux côtés.
+# Chaque compte spécial numérote ses lignes depuis 01 : le code n'y a de sens qu'avec la mission.
 # Les codes 200-11-05 du tome I ne sont pas des lignes : ce sont des actions et sous-actions du
 # programme 200 (programme, action, sous-action).
 regles:
