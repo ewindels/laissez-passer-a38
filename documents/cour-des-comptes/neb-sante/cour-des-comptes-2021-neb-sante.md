@@ -31,6 +31,12 @@ errata:
     imprime: "98 147 123"
     correct: "98 218 235"
     motif: "total incohérent : reports + transferts = 98 218 235, et le total des crédits ouverts (1 673 179 132) suit ce montant"
+  - page: 33
+    tableau: p033-t198
+    cellule: ["Total", "2019"]
+    imprime: "334,4"
+    correct: "337,1"
+    motif: "total incohérent : 323,1 + 7,5 + 6,5 = 337,1, imprimé dans la note sur l'exécution 2019"
 ---
 
 <!-- p. 1 -->

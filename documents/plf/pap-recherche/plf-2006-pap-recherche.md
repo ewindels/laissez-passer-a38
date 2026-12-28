@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 206
+    tableau: p206-t190
+    cellule: ["Sous-total P187", "LFI 2005 › Autorisations d’engagement"]
+    imprime: "54 018 391"
+    correct: "54 018 291"
+    motif: "total incohérent : la somme des six actions fait 54 018 291"
+  - page: 206
+    tableau: p206-t190
+    cellule: ["Total", "LFI 2005 › Autorisations d’engagement"]
+    imprime: "59 380 134"
+    correct: "59 380 034"
+    motif: "total calculé sur un terme faux : 54 018 291 + 41 743 + 920 000 + 4 400 000 = 59 380 034"
 ---
 
 <!-- p. 1 -->

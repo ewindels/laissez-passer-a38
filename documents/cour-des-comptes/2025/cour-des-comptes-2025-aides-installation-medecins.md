@@ -20,6 +20,18 @@ errata:
     imprime: "Coûts en 2013"
     correct: "Coûts en 2023"
     motif: "année fausse : le titre du tableau et les montants (CDE, exonérations) sont ceux de 2023"
+  - page: 103
+    tableau: p103-t490
+    cellule: ["Total", "Nombre toutes entreprises"]
+    imprime: "77 025"
+    correct: "77 925"
+    motif: "total incohérent : la somme des lignes fait 77 925, et le taux de 18,5 % le suppose"
+  - page: 103
+    tableau: p103-t490
+    cellule: ["Sous total hors PDSA", "Nombre toutes entreprises"]
+    imprime: "68 025"
+    correct: "68 925"
+    motif: "total incohérent : 77 925 - 9 000 = 68 925, et le taux de 7,9 % le suppose"
 ---
 
 <!-- p. 1 -->

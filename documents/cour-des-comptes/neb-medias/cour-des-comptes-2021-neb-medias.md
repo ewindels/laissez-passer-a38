@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 32
+    tableau: p032-t176
+    cellule: ["Total BG", "2021"]
+    imprime: "272,4"
+    correct: "306,1"
+    motif: "total incohérent : 214,1 + 10,1 + 23,6 + 58,3 = 306,1, imprimé dans la note sur l'exécution 2022"
 ---
 
 <!-- p. 1 -->

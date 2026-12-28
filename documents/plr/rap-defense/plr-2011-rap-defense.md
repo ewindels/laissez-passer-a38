@@ -18,7 +18,43 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 59
+    tableau: p059-t646
+    cellule: ["Total", "Ecart Utilisation / prévision LFI (2)+(3)-(1)"]
+    imprime: "289 208"
+    correct: "289 238"
+    motif: "total incohérent : -251 + 5 169 208 - 4 879 719 = 289 238, comme la somme des lignes"
+  - page: 297
+    tableau: p297-t173
+    cellule: ["Pgm. d'infra. \"Accueil VBMR\"", "AE › Ecart Utilisation / prévision LFI (2)+(3)-(1)"]
+    imprime: "0"
+    correct: "- 500 000"
+    motif: "écart incohérent : 0 + 0 - 500 000 = - 500 000, et le total - 1 037 125 290 le suppose"
+  - page: 299
+    tableau: p298-t377
+    cellule: ["Total", "AEANE fin 2010"]
+    imprime: "67 686 028"
+    correct: "67 686 048"
+    motif: "total incohérent : la somme des lignes fait 67 686 048, imprimé p. 317"
+  - page: 299
+    tableau: p298-t377
+    cellule: ["Total", "TOTAL"]
+    imprime: "594 849 506"
+    correct: "594 849 526"
+    motif: "total calculé sur un terme faux : 67 686 048 + 527 163 478 = 594 849 526, imprimé p. 317"
+  - page: 343
+    tableau: p343-t428
+    cellule: ["ADM", "CP › Prévision LFI (4)"]
+    imprime: "60 616 900"
+    correct: "60 016 900"
+    motif: "prévision incohérente : le total 386 837 422, imprimé aussi p. 256 et 338, suppose 60 016 900"
+  - page: 343
+    tableau: p343-t428
+    cellule: ["ADM", "CP › Ecart Consommation / prévision LFI (5)-(4)"]
+    imprime: "-46 828 298"
+    correct: "-46 228 298"
+    motif: "écart calculé sur la prévision fausse : 13 788 602 - 60 016 900 = -46 228 298, et le total -31 753 860 le suppose"
 ---
 
 <!-- p. 1 -->

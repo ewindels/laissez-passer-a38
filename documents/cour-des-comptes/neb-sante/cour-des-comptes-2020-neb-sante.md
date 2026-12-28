@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 37
+    tableau: p037-t194
+    cellule: ["Total", "Exécution 2019"]
+    imprime: "334,4"
+    correct: "337,1"
+    motif: "total incohérent : 323,1 + 7,5 + 6,5 = 337,1, imprimé dans la note sur l'exécution 2019"
 ---
 
 <!-- p. 1 -->

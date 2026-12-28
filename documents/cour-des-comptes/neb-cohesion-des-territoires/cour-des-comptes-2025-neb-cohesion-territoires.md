@@ -15,7 +15,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 83
+    tableau: p083-t512
+    cellule: ["Total crédits ouverts", "2025 › Fdc 480 › CP"]
+    imprime: "10,96"
+    correct: "95,00"
+    motif: "recopie de la consommation : 95,00 + 0 + 0 = 95,00, et le taux de 12 % le suppose"
 ---
 
 <!-- p. 1 -->

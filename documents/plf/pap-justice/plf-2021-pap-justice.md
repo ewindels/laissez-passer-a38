@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 173
+    tableau: p173-t391
+    cellule: ["Total hors titre 2 action 1", "CP"]
+    imprime: "339 095 350"
+    correct: "359 095 350"
+    motif: "total incohérent : 56 355 637 + 24 727 171 + 278 012 542 = 359 095 350, imprimé p. 158 et 172"
 ---
 
 <!-- p. 1 -->

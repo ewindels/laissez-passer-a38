@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 61
+    tableau: p061-t446
+    cellule: ["Soutien EnR électrique en métropole", "Délibération sept 2023"]
+    imprime: "-2 972,7"
+    correct: "-2 672,7"
+    motif: "coquille : l'évolution (+5 851,5) et la somme des filières (p. 131) supposent -2 672,7"
+  - page: 131
+    tableau: p131-t192
+    cellule: ["TOTAL", ""]
+    imprime: "-2 972,7"
+    correct: "-2 672,7"
+    motif: "coquille : la somme des filières et l'évolution (+5 851,5, p. 61) supposent -2 672,7"
 ---
 
 <!-- p. 1 -->

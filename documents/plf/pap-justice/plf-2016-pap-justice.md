@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 68
+    tableau: p068-t602
+    cellule: ["Total", "Titre 3 › CP"]
+    imprime: "451 612 483"
+    correct: "451 612 283"
+    motif: "total incohérent : la somme des lignes fait 451 612 283, et le total général 573 379 833 le suppose"
 ---
 
 <!-- p. 1 -->

@@ -18,7 +18,25 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 28
+    tableau: p028-t347
+    cellule: ["Total", "2015"]
+    imprime: "269 231"
+    correct: "269 558"
+    motif: "total incohérent : 256 343 + 13 215 = 269 558, imprimé dans la note sur l'exécution 2016"
+  - page: 71
+    tableau: p071-t241
+    cellule: ["TOTAL", "LFI 2015"]
+    imprime: "41 118 305"
+    correct: "43 517 966"
+    motif: "le total omet la ligne P186 (2 399 661), comptée les autres années"
+  - page: 71
+    tableau: p071-t374
+    cellule: ["TOTAL", "LFI 2015"]
+    imprime: "49 456 200"
+    correct: "51 855 861"
+    motif: "le total omet la ligne P186 (2 399 661), comptée les autres années"
 ---
 
 <!-- p. 1 -->

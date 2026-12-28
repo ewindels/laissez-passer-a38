@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 111
+    tableau: p111-t600
+    cellule: ["Total", "Exe. 2016"]
+    imprime: "7 226,8"
+    correct: "7 297,54"
+    motif: "total incohérent : 967,64 + 389,2 + 71,5 + 5 869,2 = 7 297,54, imprimé dans la note sur l'exécution 2018"
 ---
 
 <!-- p. 1 -->

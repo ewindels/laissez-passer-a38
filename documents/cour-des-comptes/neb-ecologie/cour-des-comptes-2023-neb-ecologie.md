@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 29
+    tableau: p029-t601
+    cellule: ["Total", "Schéma d’emploi après amendement"]
+    imprime: "-68"
+    correct: "68"
+    motif: "signe : 68 + 2 - 2 = 68, et l'écart -3 (65 - 68) le suppose"
 ---
 
 <!-- p. 1 -->

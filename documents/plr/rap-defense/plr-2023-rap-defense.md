@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 584
+    tableau: p584-t442
+    cellule: ["ACT", "AEANE fin 2023"]
+    imprime: "461,61"
+    correct: "491,61"
+    motif: "coquille : 500,21 - 8,61 = 491,60, et le total 532,35 suppose 491,61"
 ---
 
 <!-- p. 1 -->

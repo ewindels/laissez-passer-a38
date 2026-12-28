@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 27
+    tableau: p027-t477
+    cellule: ["Programme 185", "Exécution 2013"]
+    imprime: "525,54"
+    correct: "529,54"
+    motif: "coquille : le total 876,87 suppose 529,54, imprimé dans la note sur l'exécution 2014 (p. 20)"
+  - page: 27
+    tableau: p027-t477
+    cellule: ["Programme 185", "Ecarts en exécution (M€)"]
+    imprime: "-1,8"
+    correct: "2,2"
+    motif: "écart calculé sur la valeur fausse : 529,54 - 527,34 = 2,2, et le total -5,98 le suppose"
 ---
 
 <!-- p. 1 -->

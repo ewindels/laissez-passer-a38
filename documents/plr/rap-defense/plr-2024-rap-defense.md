@@ -35,6 +35,30 @@ errata:
   imprime: 10 045 161
   correct: 10 045 341
   motif: total incohérent
+- page: 185
+  tableau: p185-t470
+  cellule: ["OB", "AEANE fin 2024"]
+  imprime: "6 659 898"
+  correct: "6 569 898"
+  motif: "coquille : 8 013 849 - 1 443 950 = 6 569 899, et le total 6 577 194 suppose 6 569 898"
+- page: 214
+  tableau: p214-t246
+  cellule: ["OB", "AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2)"]
+  imprime: "-9 107 708"
+  correct: "9 107 708"
+  motif: "signe : 39 107 708 - 30 000 000 = 9 107 708, et le total -209 814 449 le suppose"
+- page: 214
+  tableau: p214-t424
+  cellule: ["OB", "CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2)"]
+  imprime: "-9 107 708"
+  correct: "9 107 708"
+  motif: "signe : 39 107 708 - 30 000 000 = 9 107 708, et le total -206 769 748 le suppose"
+- page: 207
+  tableau: p207-t558
+  cellule: ["OB", "AE › Prévision FDC/AD P du PAP (2)"]
+  imprime: "95 583"
+  correct: "95 853"
+  motif: "chiffres intervertis : l'écart de la ligne, le total 894 629 et la colonne des CP supposent 95 853"
 ---
 
 <!-- p. 1 -->

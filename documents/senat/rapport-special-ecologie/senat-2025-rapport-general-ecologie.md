@@ -15,7 +15,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 30
+    tableau: p030-t157
+    cellule: ["Total", "PLF pour 2025 avec l’amendement du Gouvernement › CP"]
+    imprime: "14 504,7"
+    correct: "14 507,4"
+    motif: "chiffres intervertis : la somme des programmes fait 14 507,4"
 ---
 
 <!-- p. 1 -->

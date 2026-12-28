@@ -35,6 +35,102 @@ errata:
   imprime: '0'
   correct: -16 000
   motif: écart incohérent
+- page: 155
+  tableau: p155-t600
+  cellule: ["Total", "Ecart consommation/ LFI"]
+  imprime: "7 012 801"
+  correct: "- 7 012 801"
+  motif: "signe absent : 5 697 612 - 12 710 413 = - 7 012 801"
+- page: 156
+  tableau: p156-t432
+  cellule: ["Total", "Ecart consommation/ LFI"]
+  imprime: "- 126 133"
+  correct: "126 133"
+  motif: "signe : 406 133 - 280 000 = 126 133"
+- page: 210
+  tableau: p210-t389
+  cellule: ["Total", "Ecart consommation/ LFI"]
+  imprime: "+ 4 223 485"
+  correct: "+ 4 233 485"
+  motif: "total incohérent : la consommation et la somme des lignes donnent 4 233 485"
+- page: 270
+  tableau: p270-t690
+  cellule: ["LPM", "Écart (b) – (a)"]
+  imprime: "12 370 429"
+  correct: "- 12 370 429"
+  motif: "signe absent : 13 144 571 - 25 515 000 = - 12 370 429"
+- page: 270
+  tableau: p270-t690
+  cellule: ["LPM", "Écart (b) – (a)"]
+  imprime: "6 616 531"
+  correct: "- 6 616 531"
+  motif: "signe absent : 26 808 470 - 33 425 001 = - 6 616 531"
+- page: 270
+  tableau: p270-t690
+  cellule: ["HLPM", "Écart (b) – (a)"]
+  imprime: "1 841 140"
+  correct: "- 1 841 140"
+  motif: "signe absent : 149 468 214 - 151 309 354 = - 1 841 140"
+- page: 270
+  tableau: p270-t690
+  cellule: ["Total", "Écart (b) – (a)"]
+  imprime: "8 457 671"
+  correct: "- 8 457 671"
+  motif: "signe absent : 176 276 684 - 184 734 355 = - 8 457 671"
+- page: 274
+  tableau: p274-t260
+  cellule: ["Coûts liés aux infrastructures", "Ecart Consommation/ LFI"]
+  imprime: "7 869"
+  correct: "- 7 869"
+  motif: "signe absent : 1 112 967 - 1 120 836 = - 7 869, et le total 267 187 le suppose"
+- page: 302
+  tableau: p302-t468
+  cellule: ["Total", "Écart (b) – (a)"]
+  imprime: "- 6 979 220"
+  correct: "6 979 220"
+  motif: "signe : 183 935 439 - 176 956 219 = 6 979 220"
+- page: 371
+  tableau: p371-t472
+  cellule: ["Autres", "Écart (b) – (a)"]
+  imprime: "+20 660 000"
+  correct: "+20 666 000"
+  motif: "écart incohérent : 92 320 000 - 71 654 000 = 20 666 000, et le total + 5 405 326 le suppose"
+- page: 419
+  tableau: p419-t622
+  cellule: ["Autres", "Prévision LFI (a)"]
+  imprime: "28 782 570"
+  correct: "26 782 570"
+  motif: "prévision incohérente : l'écart de la ligne (59 143 377) et le total (65 895 570) supposent 26 782 570"
+- page: 475
+  tableau: p475-t296
+  cellule: ["Autres", "Consommation (b)"]
+  imprime: "321 533 517"
+  correct: "321 533 317"
+  motif: "consommation incohérente : l'écart de la ligne (135 512 017) et le total (337 546 383) supposent 321 533 317"
+- page: 497
+  tableau: p497-t179
+  cellule: ["LPM", "Prévision LFI (a)"]
+  imprime: "26 631 215"
+  correct: "126 631 215"
+  motif: "chiffre omis : l'écart de la ligne (2 976 124) et le total (211 520 529) supposent 126 631 215"
+- page: 143
+  tableau: p143-t268
+  cellule: ["Télécommunications et transmissions", "Ecart Consommation/ LFI"]
+  imprime: "- 3 170 710"
+  correct: "- 3 107 710"
+  motif: "chiffres intervertis : - 307 710 - 2 800 000 = - 3 107 710, et le total - 8 126 297 le suppose"
+- page: 290
+  tableau: p290-t577
+  cellule: ["Total", "Consommation (b)"]
+  imprime: "1 238 682 128"
+  correct: "1 238 681 948"
+  motif: "total incohérent : 897 604 487 + 341 077 461 = 1 238 681 948"
+- page: 290
+  tableau: p290-t577
+  cellule: ["Total", "Écart (b) – (a)"]
+  imprime: "-12 237 802"
+  correct: "-12 237 982"
+  motif: "écart calculé sur le total faux : -47 670 868 + 35 432 886 = -12 237 982"
 ---
 
 <!-- p. 1 -->

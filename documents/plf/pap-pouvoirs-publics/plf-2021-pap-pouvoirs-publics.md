@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 51
+    tableau: p051-t460
+    cellule: ["01- Contrôle des normes", "Membres"]
+    imprime: "1 849 560"
+    correct: "1 848 560"
+    motif: "coquille : le total de la ligne (6 477 250) et celui de la colonne (2 362 180) supposent 1 848 560"
+  - page: 52
+    tableau: p052-t238
+    cellule: ["Frais de justice", "PLF 2020"]
+    imprime: "70 000"
+    correct: "68 000"
+    motif: "terme incohérent : le total 871 500 suppose 68 000, imprimé au PAP 2020"
 ---
 
 <!-- p. 1 -->

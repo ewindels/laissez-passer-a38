@@ -18,7 +18,25 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 320
+    tableau: p320-t267
+    cellule: ["Totaux", "Fonctionnement"]
+    imprime: "5 404"
+    correct: "19 496"
+    motif: "décalage de colonne : 14 374 + 1 348 + 3 774 = 19 496, imprimé sous Investissement"
+  - page: 320
+    tableau: p320-t267
+    cellule: ["Totaux", "Investissement"]
+    imprime: "19 496"
+    correct: "2 329"
+    motif: "décalage de colonne : 18 + 1 006 + 1 305 = 2 329, et le total 84 763 le suppose"
+  - page: 381
+    tableau: p381-t664
+    cellule: ["Accès à l’espace", "Investissement"]
+    imprime: "21 117"
+    correct: "216 117"
+    motif: "chiffre omis : le total de la ligne (453 884) et celui de la colonne (582 691) supposent 216 117"
 ---
 
 <!-- p. 1 -->

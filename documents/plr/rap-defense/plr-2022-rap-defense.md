@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 204
+    tableau: p204-t550
+    cellule: ["OB", "AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2)"]
+    imprime: "77 091"
+    correct: "-77 091"
+    motif: "signe absent : 106 179 - 183 270 = -77 091, et le total -13 256 928 le suppose"
 ---
 
 <!-- p. 1 -->

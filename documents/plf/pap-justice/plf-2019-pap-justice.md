@@ -18,7 +18,25 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 56
+    tableau: p056-t114
+    cellule: ["Total", "Titre 3 › AE"]
+    imprime: "933 008 977"
+    correct: "933 007 977"
+    motif: "total incohérent : la somme des lignes fait 933 007 977, et le total général 1 529 957 977 le suppose"
+  - page: 107
+    tableau: p107-t580
+    cellule: ["Titre 3 – Dépenses de fonctionnement", "AE"]
+    imprime: "523 464 032"
+    correct: "661 704 032"
+    motif: "total incohérent : la somme des six lignes fait 661 704 032, et le total hors titre 2 le suppose"
+  - page: 107
+    tableau: p107-t580
+    cellule: ["Titre 3 – Dépenses de fonctionnement", "CP"]
+    imprime: "778 679 352"
+    correct: "894 973 259"
+    motif: "total incohérent : la somme des six lignes fait 894 973 259, et le total hors titre 2 le suppose"
 ---
 
 <!-- p. 1 -->

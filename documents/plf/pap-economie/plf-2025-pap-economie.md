@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 45
+    tableau: p045-t127
+    cellule: ["Total", "Réalisé 2023"]
+    imprime: "2 573"
+    correct: "2 713"
+    motif: "total incohérent : 97 + 465 + 151 + 2 000 = 2 713, imprimé p. 43"
 ---
 
 <!-- p. 1 -->

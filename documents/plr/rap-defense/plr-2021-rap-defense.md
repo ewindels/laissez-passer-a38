@@ -18,7 +18,31 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 201
+    tableau: p201-t351
+    cellule: ["OB", "Ecart Utilisation / Prévisions › (3) - (1) - (2)"]
+    imprime: "560 795"
+    correct: "-560 795"
+    motif: "signe absent : 3 589 376 - 4 150 171 = -560 795, et le total 5 515 499 le suppose"
+  - page: 201
+    tableau: p201-t351
+    cellule: ["OB", "Ecart Utilisation / Prévisions › (3) - (1) - (2)"]
+    imprime: "306 381"
+    correct: "-306 381"
+    motif: "signe absent : 3 769 498 - 4 075 879 = -306 381, et le total 5 229 980 le suppose"
+  - page: 202
+    tableau: p202-t363
+    cellule: ["OB", "CP › Ecart Consommation / Prévisions (4) = (3) - (1) - (2)"]
+    imprime: "6 553 191"
+    correct: "- 6 553 191"
+    motif: "signe absent : 6 955 951 - 13 509 142 = - 6 553 191, et le total 124 777 241 le suppose"
+  - page: 202
+    tableau: p202-t154
+    cellule: ["OB", "AE › Ecart Utilisation / Prévisions (4) = (3) - (1) - (2)"]
+    imprime: "8 452"
+    correct: "84 452"
+    motif: "chiffre omis : 5 199 102 - 5 114 650 = 84 452, et le total 54 105 985 le suppose"
 ---
 
 <!-- p. 1 -->

@@ -18,7 +18,25 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 426
+    tableau: p426-t524
+    cellule: ["OB", "AE › Engagements hors TF (4)"]
+    imprime: "1 028 990 375"
+    correct: "1 028 990 775"
+    motif: "consommation incohérente : l'écart de la ligne (82 542 097) et le total (1 248 183 940) supposent 1 028 990 775"
+  - page: 638
+    tableau: p638-t358
+    cellule: ["ACT", "AE › Écart Utilisation / Prévisions (5)=(3)+(4)-(1)-(2)"]
+    imprime: "-770 085 000"
+    correct: "770 085 000"
+    motif: "signe : 1 022 500 000 - 252 415 000 = 770 085 000, et le total 788 991 722 le suppose"
+  - page: 197
+    tableau: p197-t506
+    cellule: ["OB", "AE › Engagements hors TF (3)"]
+    imprime: "353 283"
+    correct: "7 353 283"
+    motif: "chiffre omis : l'écart de la ligne (1 566 186) et le sous-total (971 816 632) supposent 7 353 283"
 ---
 
 <!-- p. 1 -->

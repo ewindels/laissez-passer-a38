@@ -15,7 +15,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 37
+    tableau: p037-t400
+    cellule: ["FSV", "Réalisé 2022"]
+    imprime: "- 1,3"
+    correct: "1,3"
+    motif: "signe : 1,1 - 1,3 = - 0,2, et les totaux - 19,7 et - 2,6 le supposent"
 ---
 
 <!-- p. 1 -->

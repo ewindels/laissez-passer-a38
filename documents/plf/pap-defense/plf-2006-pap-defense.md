@@ -18,7 +18,115 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 35
+    tableau: p035-t648
+    cellule: ["Total", "Autorisations d'engagement"]
+    imprime: "4 582 500"
+    correct: "4 585 500"
+    motif: "total incohérent : 4 249 500 + 336 000 = 4 585 500 (le total des CP a été recopié)"
+  - page: 362
+    tableau: p362-t189
+    cellule: ["investissements", "2006"]
+    imprime: "95,35"
+    correct: "105,35"
+    motif: "terme incohérent : le total 113,35, imprimé aussi au tableau suivant avec 105,35, le suppose"
+  - page: 237
+    tableau: p237-t400
+    cellule: ["MIDS et suivi en service", "Paiements sur engagements antérieurs à 2006 › Prévisions 2005"]
+    imprime: "1,3"
+    correct: "16,80"
+    motif: "terme incohérent : le total de la ligne (229,51) et celui de la colonne (23,91) supposent 16,80"
+  - page: 244
+    tableau: p244-t559
+    cellule: ["TOTAL", "Engagements envisagés en 2006 › 2006"]
+    imprime: "16,38"
+    correct: "13,66"
+    motif: "total incohérent : 13,66 + 0 = 13,66, et 13,66 + 119,03 = 132,69"
+  - page: 258
+    tableau: p258-t305
+    cellule: ["TOTAL", "Total engagements à fin 2006 › Total"]
+    imprime: "1599,31"
+    correct: "1602,31"
+    motif: "total incohérent : 264,85 + 97,09 + 1240,37 = 1458,04 + 144,27 = 1602,31"
+  - page: 266
+    tableau: p266-t284
+    cellule: ["TOTAL", "Engagements antérieurs à 2006 › Avant 2005"]
+    imprime: "85,14"
+    correct: "851,14"
+    motif: "chiffre omis : 104,58 + 746,56 = 851,14"
+  - page: 269
+    tableau: p269-t078
+    cellule: ["Autres", "Engagements antérieurs à 2006 › Prévisions 2005"]
+    imprime: "9,98"
+    correct: "91,98"
+    motif: "chiffre faux : 1447,25 - 1355,27 = 91,98, et le total 132,55 le suppose"
+  - page: 269
+    tableau: p269-t078
+    cellule: ["SIR 1", "Engagements antérieurs à 2006 › Total"]
+    imprime: "46138"
+    correct: "461,38"
+    motif: "virgule omise : 461,38 au premier volet du tableau"
+  - page: 269
+    tableau: p269-t078
+    cellule: ["TOTAL", "Engagements antérieurs à 2006 › Total"]
+    imprime: "2804,24"
+    correct: "2804,29"
+    motif: "total incohérent : la somme des lignes fait 2804,29, imprimé au premier volet"
+  - page: 271
+    tableau: p271-t078
+    cellule: ["Autres", "Engagements envisagés en 2006 › 2006"]
+    imprime: "33,91"
+    correct: "39,21"
+    motif: "terme incohérent : 705,91 - 666,70 = 39,21, et le total 97,58 le suppose"
+  - page: 271
+    tableau: p271-t078
+    cellule: ["Autres", "Engagements envisagés en 2006 › Total"]
+    imprime: "33,91"
+    correct: "39,21"
+    motif: "terme incohérent : 705,91 - 666,70 = 39,21, et le total 97,58 le suppose"
+  - page: 274
+    tableau: p274-t078
+    cellule: ["SPRAT", "Engagements antérieurs à 2006 › Prévisions 2005"]
+    imprime: "11,09"
+    correct: "11,90"
+    motif: "chiffres intervertis : le total de la ligne (81,11) et celui de la colonne (76,01) supposent 11,90"
+  - page: 274
+    tableau: p274-t078
+    cellule: ["Autres opérations", "Engagements antérieurs à 2006"]
+    imprime: "64,11"
+    correct: "45,30"
+    motif: "recopie de la colonne précédente : 573,25 - 408,82 - 64,11 - 55,02 = 45,30, comme 49,30 - 4"
+  - page: 274
+    tableau: p274-t078
+    cellule: ["TOTAL", "Engagements antérieurs à 2006"]
+    imprime: "76,01"
+    correct: "59,29"
+    motif: "recopie de la colonne précédente : 654,36 - 418,06 - 76,01 - 101,00 = 59,29, comme 66,29 - 7"
+  - page: 343
+    tableau: p343-t078
+    cellule: ["SCCOA 2", "Engagements antérieurs à 2006 › Total"]
+    imprime: "265,76"
+    correct: "305,49"
+    motif: "total incohérent : 237,06 + 28,70 + 28,00 + 11,73 = 305,49, imprimé au premier volet"
+  - page: 343
+    tableau: p343-t078
+    cellule: ["SCCOA 3", "Engagements antérieurs à 2006 › Total"]
+    imprime: "344,07"
+    correct: "670,83"
+    motif: "total incohérent : 186,82 + 157,25 + 125,70 + 201,06 = 670,83, imprimé au premier volet"
+  - page: 343
+    tableau: p343-t078
+    cellule: ["TOTAL", "Engagements antérieurs à 2006 › Total"]
+    imprime: "1217,75"
+    correct: "1652,11"
+    motif: "total incohérent : 1008,30 + 209,45 + 168,01 + 266,35 = 1652,11, imprimé au premier volet"
+  - page: 356
+    tableau: p356-t078
+    cellule: ["TOTAL", "Engagements envisagés en 2006 › Total"]
+    imprime: "269,05"
+    correct: "425,87"
+    motif: "total incohérent : 40,34 + 385,53 = 425,87, imprimé au premier volet"
 ---
 
 <!-- p. 1 -->

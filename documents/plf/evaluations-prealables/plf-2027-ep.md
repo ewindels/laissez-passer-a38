@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 165
+    tableau: p165-t379
+    cellule: ["Total pour l’ensemble des APU", "Augmentation pérenne (+) ou diminution pérenne (-)"]
+    imprime: "+335"
+    correct: "+333"
+    motif: "total incohérent : 160 + 83 + 90 = 333, comme en 2028 et 2029"
+  - page: 682
+    tableau: p682-t340
+    cellule: ["Total pour l’État : CP [4] = [1]+[3]", "2028"]
+    imprime: "-12"
+    correct: "-127"
+    motif: "chiffre omis : les CP de la ligne [3] et le total des administrations publiques donnent -127"
 ---
 
 <!-- p. 1 -->
