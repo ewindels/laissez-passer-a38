@@ -14,7 +14,7 @@ SUITE = "+"  # seul dans la première cellule : la ligne suivante d'une même ra
 # d'en-tête : la colonne continue celle de gauche (un libellé imprimé en deux colonnes sous un seul en-tête)
 
 _PAGE = re.compile(r"^<!-- p\. (\d+) -->$")
-_HORS_FLUX = re.compile(r"^<!-- (entete-page|pied-page): (.*) -->$")  # titre courant, pied de page (v1)
+_HORS_FLUX = re.compile(r"^<!-- (entete-page): (.*) -->$")  # titre courant
 _OUVRE = re.compile(
     r"^<!-- (tableau|figure|encadre|champs|sommaire)((?: [a-z_]+=(?:\"[^\"]*\"|\S+))*) -->$"
 )
@@ -22,11 +22,10 @@ _ATTR = re.compile(r" ([a-z_]+)=(?:\"([^\"]*)\"|(\S+))")
 _TITRE = re.compile(r"^(#{1,6}) (.+)$")
 _NOTE = re.compile(r"^\[\^([^\]]+)\]: (.*)$")
 _LISTE = re.compile(r"^- (.*)$")
-_CHAMP = re.compile(r"^- \*\*(.+?)\*\*(?: :(?: (.*))?| (.*))?$")
-_CHAMP_STRICT = re.compile(r"^- \*\*(.+?)\*\* :(?: (.*))?$")
+_CHAMP = re.compile(r"^- \*\*(.+?)\*\* :(?: (.*))?$")
 _ENTREE = re.compile(r"^( *)- (.*?)(?: — p\. (\d+))?$")
 ATTRIBUTS = {
-    "tableau": {"id", "pages", "feuille", "plage", "unite", "titre", "lignes"},
+    "tableau": {"id", "pages", "feuille", "plage", "lignes"},
     "figure": {"id", "pages", "feuille", "plage", "lignes"},
     "encadre": {"id", "pages"},
     "champs": {"id", "pages"},
@@ -437,19 +436,12 @@ def _lire_grille(attrs, grille, n0, suite_avec_texte=False):
 
 def _lire_region_tabulaire(sorte, attrs, contenu, n0, suite_avec_texte=False, strict=False):
     """Lit une région `tableau` (grille obligatoire) ou `figure` (grille facultative).
-    En v2, tout le texte hors grille s'écrit en champs fermés (`Titre`, `Unité` avant ; `Champ`, `Lecture`,
-    `Note`, `Source` après). Les paragraphes libres v1 restent lus sur `tableau` quand `strict=False`."""
-    if strict and sorte == "tableau":
-        for attr, nom in (("unite", "Unité"), ("titre", "Titre")):
-            if attr in attrs:
-                raise ErreurFormat(
-                    n0 - 1,
-                    f"attribut {attr} obsolète en v2 : utiliser le champ « - **{nom}** : … » dans le tableau",
-                )
+    Tout le texte hors grille s'écrit en champs fermés (`Titre`, `Unité` avant ; `Champ`, `Lecture`,
+    `Note`, `Source` après). Les paragraphes libres restants sur `tableau` ne sont tolérés que si `strict=False`."""
     avant, grille, apres_libres, etat, para = [], [], [], 0, []
     champs = {
-        "titre": attrs.get("titre"),
-        "unite": attrs.get("unite"),
+        "titre": None,
+        "unite": None,
         "champ": None,
         "lecture": None,
         "notes": [],
@@ -477,7 +469,7 @@ def _lire_region_tabulaire(sorte, attrs, contenu, n0, suite_avec_texte=False, st
         if not l.strip():
             fin_para()
             continue
-        if not para and (mc := _CHAMP_STRICT.match(l)):
+        if not para and (mc := _CHAMP.match(l)):
             cle = mc.group(1)
             val = (mc.group(2) or "").strip()
             if cle not in CHAMPS_REGION:
@@ -500,8 +492,6 @@ def _lire_region_tabulaire(sorte, attrs, contenu, n0, suite_avec_texte=False, st
             else:
                 if cle in vus_champs:
                     raise ErreurFormat(n, f"champ « {cle} » répété dans {sorte}")
-                if champs[cible] is not None:
-                    raise ErreurFormat(n, f"champ « {cle} » déjà donné en attribut dans {sorte}")
                 champs[cible] = val
                 vus_champs.add(cle)
             continue
@@ -663,8 +653,6 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                 i += 1
                 continue
             if m := _HORS_FLUX.match(l):
-                if strict and m.group(1) == "pied-page":
-                    raise ErreurFormat(n, "pied-page est obsolète en v2")
                 blocs.append({"type": m.group(1), "page": page, "texte": m.group(2)})
                 i += 1
                 continue
@@ -755,7 +743,7 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                 corps_debut = 0
                 while corps_debut < len(contenu) and not contenu[corps_debut].strip():
                     corps_debut += 1
-                if corps_debut < len(contenu) and (mc := _CHAMP_STRICT.match(contenu[corps_debut])):
+                if corps_debut < len(contenu) and (mc := _CHAMP.match(contenu[corps_debut])):
                     if mc.group(1) != "Titre":
                         raise ErreurFormat(
                             n + 1 + corps_debut,
@@ -797,21 +785,12 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, strict=False, dans_encadr
                 pages_ch = _lire_pages(attrs, n)
                 champs = []
                 for k, cl in enumerate(contenu):
-                    if strict:
-                        mc = _CHAMP_STRICT.match(cl)
-                        if not mc:
-                            raise ErreurFormat(
-                                n + 1 + k, "un champ : « - **Libellé** : valeur »"
-                            )
-                        champs.append({"libelle": mc.group(1), "valeur": mc.group(2) or ""})
-                    else:
-                        mc = _CHAMP.match(cl)
-                        if not mc:
-                            raise ErreurFormat(
-                                n + 1 + k, "un champ : « - **Libellé** : valeur »"
-                            )
-                        val = mc.group(2) if mc.group(2) is not None else (mc.group(3) or "")
-                        champs.append({"libelle": mc.group(1), "valeur": val})
+                    mc = _CHAMP.match(cl)
+                    if not mc:
+                        raise ErreurFormat(
+                            n + 1 + k, "un champ : « - **Libellé** : valeur »"
+                        )
+                    champs.append({"libelle": mc.group(1), "valeur": mc.group(2) or ""})
                 blocs.append(
                     {
                         "type": "champs",

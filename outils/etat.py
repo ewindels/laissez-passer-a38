@@ -258,14 +258,10 @@ SUIVI_CP = re.compile(r"suivi des cr[ée]dits de paiement", re.I)
 BANDEAU = re.compile(r"AUTORISATIONS D.ENGAGEMENT AE ouvertes")
 PAGE = re.compile(r"<!-- p\. (\d+) -->")
 TABLEAU = re.compile(r'<!-- tableau id=(?:"([^"]+)"|(\S+))')
-CHAMPS_OUVRE = re.compile(r'<!-- champs id=(?:"([^"]+)"|(\S+))')
-ATTR_OBSOLETE = re.compile(r"\b(?:unite|titre)=")
 CHAMP_TABLEAU = re.compile(r"^- \*\*(?:Titre|Unité|Champ|Lecture|Note|Source)\*\* :(?: .*)?$")
-CHAMP_STRICT = re.compile(r"^- \*\*.+?\*\* :(?: .*)?$")
 PIED_TABLEAU_DEHORS = re.compile(
     r"^(?:Sources?|Champs?|Lecture|Notes?|Note de lecture)\s*[:>]", re.I
 )
-PIED_PAGE = re.compile(r"^<!-- pied-page: ")
 NOTE_DEF = re.compile(r"^\[\^([^\]]+)\]: ")
 TITRE_MD = re.compile(r"^(#{1,6}) ")
 
@@ -481,7 +477,6 @@ def detecteurs_document(textes):
         vus, tableau, grille = collections.Counter(), None, []
         lignes = texte.splitlines()
         page, region, suivi = None, False, False
-        champs_id = None
         dernier_tableau = None
         apres_tableau = False
         notes_page = set()
@@ -543,30 +538,14 @@ def detecteurs_document(textes):
                 notes_page = set()
                 apres_tableau = False
                 continue
-            if PIED_PAGE.match(ligne_txt):
-                ajouter("pied-page-obsolete", page=page or 0)
-                continue
             if ligne_txt.startswith("<!--") and (m := TABLEAU.match(ligne_txt)):
                 tableau, region, suivi = m.group(1) or m.group(2), True, False
                 apres_tableau = False
-                if ATTR_OBSOLETE.search(ligne_txt):
-                    ajouter("tableau-attribut-obsolete", tableau=tableau)
                 continue
             elif ligne_txt.startswith("<!-- /tableau"):
                 fin_de_grille()
                 dernier_tableau = tableau
                 region, apres_tableau = False, True
-                continue
-            elif ligne_txt.startswith("<!--") and (m := CHAMPS_OUVRE.match(ligne_txt)):
-                champs_id = m.group(1) or m.group(2)
-                apres_tableau = False
-                continue
-            elif ligne_txt.startswith("<!-- /champs"):
-                champs_id = None
-                continue
-            elif champs_id is not None:
-                if ligne_txt.strip() and not CHAMP_STRICT.match(ligne_txt):
-                    ajouter("champs-sans-deux-points", tableau=champs_id)
                 continue
             elif region and not ligne_txt.startswith("|"):
                 if SUIVI_CP.search(ligne_txt):
