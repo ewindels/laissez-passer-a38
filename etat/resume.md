@@ -1,10 +1,10 @@
 # État du corpus
 
-*Écrit par `a38md.etat` (atelier). Ne pas modifier à la main : relancer la commande.*
+*Écrit par `python3 -m outils.etat`. Ne pas modifier à la main : relancer la commande.*
 
 ## Points
 
-- 464695 points dans 878 documents ; 348420 valeurs distinctes, dont 85366 imprimées plus d'une fois.
+- 464695 points dans 878 documents ; 348414 valeurs distinctes, dont 85368 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies

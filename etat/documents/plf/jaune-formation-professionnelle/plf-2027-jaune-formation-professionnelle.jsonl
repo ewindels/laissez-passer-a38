@@ -1,4 +1,5 @@
 {"controle": "chevron-seul", "tableau": "p037-t275"}
+{"controle": "contradiction", "tableaux": ["dares-2025-cpf#p003-t074", "plf-2027-jaune-formation-professionnelle#p156-t089"]}
 {"controle": "contradiction", "tableaux": ["plf-2027-jaune-formation-professionnelle#p156-t089", "senat-2026-r887-regulation-cpf#p009-t210", "senat-2026-r887-regulation-cpf#p033-t150"]}
 {"controle": "donnee-en-tete", "tableau": "p085-t286"}
 {"controle": "en-tete-repete", "tableau": "p023-t215"}
