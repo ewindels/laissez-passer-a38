@@ -1,4 +1,4 @@
-# Les points taggés — format v1
+# Les points taggés
 
 *Un fichier `.tsv` par document sous `points/`, qui fait foi. Le lecteur et le vérificateur sont dans
 `outils/points.py`, appelés par `outils/verifier.py`.*
@@ -110,7 +110,7 @@ Pour chaque fichier de `points/` :
    `maquette` va toujours avec une `etape` (différente de l'`exercice`).
 
 Les anomalies de fond (`hors-vocabulaire`, `cellules-indiscernables`, `contradiction`, `somme-des-actions`)
-continuent d'être suivies dans `etat/`.
+sont suivies dans `etat/`.
 
 ## 4. Ne jamais écarter un point
 

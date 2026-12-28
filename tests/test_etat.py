@@ -60,7 +60,7 @@ class TestEtat(unittest.TestCase):
         self.assertIn("cellules-indiscernables", controles)
         self.assertIn("contradiction", controles)
 
-    def test_detecteurs_v2(self):
+    def test_detecteurs_structure(self):
         md = (
             "<!-- p. 1 -->\n\n"
             "# Chapitre\n\n"
@@ -85,8 +85,8 @@ class TestEtat(unittest.TestCase):
             },
         )
 
-        # Un document v2 conforme ne déclenche aucun détecteur v2
-        md_v2 = (
+        # Un document conforme ne déclenche aucun de ces détecteurs
+        md_ok = (
             "<!-- p. 1 -->\n\n"
             "# Chapitre\n\n"
             "## Section\n\n"
@@ -103,7 +103,7 @@ class TestEtat(unittest.TestCase):
             "<!-- p. 2 -->\n\n"
             "[^1]: note page 2\n"
         )
-        self.assertEqual(etat.detecteurs_document({"doc-v2": md_v2}), [])
+        self.assertEqual(etat.detecteurs_document({"doc-ok": md_ok}), [])
 
 
 if __name__ == "__main__":

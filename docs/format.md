@@ -1,7 +1,6 @@
-# Le corpus en Markdown — format v2
+# Le corpus en Markdown
 
-*Version 2, 28 décembre 2026. Un fichier Markdown par document, qui fait foi. Le lecteur strict est
-`outils/format.py`. L'annexe dit comment la v1 a été éprouvée.*
+*Un fichier Markdown par document, qui fait foi. Le lecteur strict est `outils/format.py`.*
 
 ## 1. Principe
 
@@ -21,24 +20,23 @@
 - **Les balises HTML ne portent que des métadonnées techniques** (`id`, `pages` ou `feuille`/`plage`, `lignes`).
   Tout texte imprimé sur le PDF vit dans le corps Markdown de sa région, jamais dans un attribut HTML.
 - **Un seul lecteur**, `lire`, sert à la CI pour refuser un fichier et à tous les outils pour le lire. Un
-  fichier qu'il refuse n'entre pas. Le mode `--strict` (`lire(texte, strict=True)`) impose en outre toutes les
-  règles v2 sur les fichiers migrés ou nouveaux.
+  fichier qu'il refuse n'entre pas.
 - **Tout le reste est dérivé** (HTML, JSON, SQLite, séries), par des outils qui ne lisent que le Markdown.
 
 ## 2. Le dépôt
 
 ```
 documents/<fonds>/<série ou année>/<id>.md   un fichier par document
-referentiels/                                correspondances écrites à la main (unités, nomenclatures, émetteurs)
-docs/format.md                               cette spécification
-outils/format.py                             le lecteur strict, sans autre dépendance que PyYAML
-outils/verifier.py                           la vérification de la CI
+points/<fonds>/<série ou année>/<id>.tsv     les points numériques taggés (docs/points.md)
+referentiels/vocabulaires/                   le vocabulaire des tags
+etat/                                        les anomalies détectées sur le corpus
+docs/                                        spécifications (format.md, points.md)
+outils/                                      lecteurs, vérificateurs, état et export SQLite
 README.md  CONTRIBUTING.md  LICENSE  LICENCE-DOCUMENTS.md
 ```
 
 Les sources (PDF, tableurs) ne sont pas dans le dépôt : l'en-tête de chaque document donne leur adresse
-officielle et leur SHA-256. Les séries ne sont pas versionnées dans le dépôt : elles se calculent depuis les
-documents et se publient en versions (*releases*).
+officielle et leur SHA-256.
 
 Trois choses sont séparées : ce qu'est un document (son `id`), où on le range (son dossier), et ce qui le relie
 aux autres (`serie`, `relations`).
@@ -223,9 +221,8 @@ un paragraphe n'a pas d'identifiant.
     - `- **Note** : …` (0 à N fois) — notes et renvois de bas de tableau (`(*) …`, `(1) …`, `p : provisoire`, note méthodologique).
     - `- **Source** : …` (0 ou 1 fois) — source(s) imprimée(s).
 - Toute autre clé de champ, tout champ hors de sa position (avant/après la grille) ou dupliqué (sauf `Note`)
-  est refusé par `outils/format.py`. En mode strict (`--strict`), tout texte libre non rattaché à un champ
-  connu dans `<!-- tableau -->` est également refusé (en mode par défaut, les paragraphes libres v1 hérités
-  restent lus sans dégradation le temps de leur migration).
+  est refusé par `outils/format.py`. Les paragraphes libres dans `<!-- tableau -->` restent tolérés à la
+  lecture et sont signalés dans `etat/`.
 
 ### 5.3 Les attributs
 
@@ -419,9 +416,9 @@ change (tous, si elle change le lecteur), et les en-têtes de tout le corpus.
   répété, aucune colonne des termes, une ligne à montants sans terme dans une rangée de plusieurs lignes, des
   termes hors d'ordre ou répétés dans une rangée ; un commentaire inconnu ; un caractère de contrôle (sauf la
   tabulation), qui n'est que du bruit d'extraction.
-- **En mode strict** (`python3 -m outils.verifier --strict …`, soit `lire(texte, strict=True)`), `lire` refuse en
-  outre les écarts restants suivis dans `etat/` : texte libre non rattaché à un champ connu dans `<!-- tableau -->`,
-  définitions `[^n]:` en doublon sur une même page, et sauts de niveau dans les titres `#`.
+- **Dans `etat/`** (`python3 -m outils.etat`), sont suivis sans bloquer la CI : le texte libre non rattaché à
+  un champ connu dans `<!-- tableau -->`, les définitions `[^n]:` en doublon sur une même page, et les sauts de
+  niveau dans les titres `#`.
 - **Dans le corpus** : un fichier qui ne porte pas le nom de son `id` ou n'est pas rangé selon la section 2.2 ;
   un `id` employé deux fois ; une série dans plusieurs dossiers, ou un dossier qui mêle plusieurs séries ; deux
   éditions d'une série au même millésime ; une relation vers un `id` qui n'existe pas.
@@ -431,17 +428,15 @@ tableaux, éditions voisines, séries) sont celles des outils qui lisent le corp
 
 ## 9. L'import et les nettoyages
 
-L'import (le parseur de l'atelier, lancé une fois par document) écrit le premier état du fichier, proposé en
-*pull request*. Il applique ces règles, qui changent la mise en page sans changer le texte :
+L'import (lancé une fois par document) écrit le premier état du fichier, proposé en *pull request*. Il applique
+ces règles, qui changent la mise en page sans changer le texte :
 
 - un tableau coupé entre plusieurs pages est réuni, ses en-têtes répétés retirés ;
 - une cellule d'en-tête qui coiffe toutes les colonnes devient la légende ;
-- une colonne vide, sans en-tête ni cellule, est une colonne d'espacement de la mise en page : elle est retirée
-  (69 577 colonnes dans 24 422 tableaux à l'export du corpus) ;
+- une colonne vide, sans en-tête ni cellule, est une colonne d'espacement de la mise en page : elle est retirée ;
 - le niveau de chaque rangée vient de la structure qu'il a lue (retrait, gras, codes, totaux) ;
-- les niveaux de titre se classent dans l'ordre, et ceux au-delà du sixième se fondent dans le sixième
-  (475 documents du corpus actuel). Seul le nom dérivé d'un tableau (le chemin des titres au-dessus de lui) en
-  est raccourci ;
+- les niveaux de titre se classent dans l'ordre, et ceux au-delà du sixième se fondent dans le sixième. Seul le
+  nom dérivé d'un tableau (le chemin des titres au-dessus de lui) en est raccourci ;
 - les titres courants des pages intérieures d'un tableau sur plusieurs pages ne sont pas gardés ; le marqueur
   de la dernière page se réécrit après la région, avec ses titres courants.
 
@@ -457,38 +452,3 @@ les sources.
 | Identifiants des paragraphes | Un renvoi se fait à la page et au titre. |
 | Défauts d'extraction attachés aux cellules | Le fichier se corrige : une cellule = un montant. |
 | Plus de six niveaux de titre | Les niveaux en trop se fondent dans le sixième. |
-
-## Annexe : comment le format a été éprouvé
-
-Avant d'arrêter la v1, la sortie de l'ancien parseur (3 738 documents) a été convertie dans ce format, relue par
-le lecteur strict, puis passée par les mêmes dérivations qu'avant (valeurs, totaux, rangées, noms, schémas de
-famille, enregistrements), sans aucune géométrie. Les séries ont été recalculées des deux côtés et comparées
-point par point.
-
-Sur les 26 documents repères (5 274 tableaux, 15,1 Mo de Markdown) :
-
-| Mesure | Résultat |
-| --- | --- |
-| Documents lus sans erreur | 26 / 26 |
-| Texte des cellules | identique pour les 5 274 tableaux |
-| Étiquetages de famille identiques | 474 / 481 |
-| Série `credits-budgetaires` | 4 884 / 4 884 points identiques |
-| Série `emplois` | 612 / 612 points identiques |
-| Série `indicateurs-performance` | 3 387 / 3 412 points identiques, 25 absents (deux tableaux à en-tête coiffant) |
-| Série `chroniques` | 870 / 1 181 points identiques ; les autres sont rapprochés de la série des dépenses fiscales, absente ici |
-| Série `depenses-fiscales` | 0 / 3 548 : ses enregistrements se lisent aujourd'hui de la géométrie des fiches. Leur texte est dans le Markdown (100 % des intitulés, chiffrages et champs) ; il manque le code qui les relit. |
-
-Sur tout le corpus (3 738 documents, 446 692 tableaux, 1,55 Go de Markdown ; séries non recalculées), tous les
-documents se lisent sans erreur, et 83 911 étiquetages de famille sur 84 801 sont identiques (98,95 %). Les 890
-autres :
-
-| Cause | Étiquetages | Effet |
-| --- | --- | --- |
-| Action ou sous-action codée sans montant : la lecture actuelle en faisait un groupe sans enfant, le Markdown une action | 714 (crédits) | Amélioration ; sans effet sur la série dans les repères. |
-| En-tête qui coiffe plusieurs colonnes : le libellé de colonne devient le chemin entier | 110 lus autrement, 12 perdus | Mêlé. Les schémas doivent lire les chemins. |
-| Objectif d'un indicateur : le titre d'objectif manque à l'extraction | 42 | Mêlé : sur un échantillon, 2 mieux, 1 pire. À corriger dans le Markdown. |
-| Divers | 12 | À relire un par un. |
-
-Une première version de l'import remontait la fin d'un libellé sur la première ligne de sa rangée : elle fondait
-des rangées distinctes (« numérateur » / « dénominateur ») et faisait 408 étiquetages différents de plus. D'où la
-règle de la section 5.5.

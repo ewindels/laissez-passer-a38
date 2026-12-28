@@ -22,19 +22,13 @@ import sys
 from outils import points as op
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
+RATIO_SAUT_FACTEUR = 100.0
 
 # Unités non additives (ratios, taux, durées moyennes, indices).
 UNITES_NON_ADDITIVES = frozenset({
     "pourcentage", "pour-mille", "ratio", "point", "indice",
     "consultation-par-an-et-par-habitant", "litre-d-alcool-pur-par-habitant",
     "gramme-de-co2-par-kilometre",
-})
-
-# Clés dont la ventilation n'a pas vocation à être sommée.
-CLES_NON_SOMMABLES = frozenset({
-    "exercice", "periode", "edition", "publication", "etape", "statut", "maquette",
-    "methode", "scenario", "serie", "comparateur", "prix", "portee", "calcul",
-    "repartition", "unite", "grandeur", "indicateur", "point-de-vue", "fonds-de-concours",
 })
 
 # Partitions disjointes et complètes : si toutes les valeurs d'une partition sont présentes dans un tableau,
@@ -228,7 +222,7 @@ def _verifier_evolutions(tab, tpts):
     return anomalies
 
 
-def _verifier_sauts_facteur(compiles, ratio_min=100.0):
+def _verifier_sauts_facteur(compiles):
     """Détecte un saut >= 100x entre deux exercices consécutifs d'une même série (erreur de facteur typique)."""
     anomalies = []
     series = collections.defaultdict(dict)
@@ -253,7 +247,7 @@ def _verifier_sauts_facteur(compiles, ratio_min=100.0):
             if min(va, vb) < 100:
                 continue
             ratio = max(va / vb, vb / va)
-            if ratio >= ratio_min:
+            if ratio >= RATIO_SAUT_FACTEUR:
                 sig = (pa["tableau"], pb["tableau"], a, b, round(va, 2), round(vb, 2))
                 if sig in vus:
                     continue
@@ -276,10 +270,15 @@ def fichiers_depuis(depuis, racine=RACINE):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("fichiers", nargs="*", type=pathlib.Path)
-    ap.add_argument("--depuis", help="vérifier les .tsv modifiés depuis ce commit")
-    ap.add_argument("--tout", action="store_true", help="vérifier tous les .tsv de points/")
+    ap.add_argument("fichiers", nargs="*", type=pathlib.Path, help="fichiers .tsv à vérifier")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--depuis", help="vérifier les .tsv modifiés depuis ce commit")
+    mode.add_argument("--tout", action="store_true", help="vérifier tous les .tsv de points/")
     args = ap.parse_args(argv)
+    if (args.tout or args.depuis) and args.fichiers:
+        ap.error("ne pas combiner des fichiers avec --tout ou --depuis")
+    if not (args.tout or args.depuis or args.fichiers):
+        ap.error("indiquer des fichiers, --depuis <ref> ou --tout")
 
     if args.tout:
         cibles = sorted((RACINE / "points").rglob("*.tsv"))

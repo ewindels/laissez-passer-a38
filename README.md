@@ -7,9 +7,11 @@ fichier par document, avec leur provenance. Tout le monde peut les lire, les ré
 
 ```
 documents/<fonds>/<série ou année>/<id>.md   les documents
-referentiels/                                les correspondances qui relient les documents entre eux
-docs/format.md                               le format d'un document
-outils/                                      le lecteur du format et la vérification de la CI
+points/<fonds>/<série ou année>/<id>.tsv     les points numériques taggés
+referentiels/vocabulaires/                   le vocabulaire des tags
+etat/                                        les anomalies détectées sur le corpus
+docs/                                        le format des documents et des points
+outils/                                      lecteurs, vérificateurs, état et export SQLite
 ```
 
 Un document a un identifiant qui ne change jamais (`cour-des-comptes-2024-pinel`) : c'est aussi le nom de son
@@ -27,8 +29,8 @@ titres, ses paragraphes, ses notes et ses tableaux.
   pas dans le texte.
 - **Chaque modification se vérifie à la source,** en ouvrant le document d'origine à la page indiquée.
 - **Les tableaux sont faits pour être lus par des programmes.** Leur forme est stricte (`docs/format.md`,
-  section 5) : en-têtes sur plusieurs niveaux, rangées imbriquées, unités. Les séries se calculent à partir de
-  ces tableaux et sont publiées en versions (*releases*).
+  section 5) : en-têtes sur plusieurs niveaux, rangées imbriquées, unités. Les points extraits sont taggés dans
+  `points/` (`docs/points.md`) et compilés en SQLite via `python -m outils.exporter`.
 
 ## Lire un document dans un programme
 

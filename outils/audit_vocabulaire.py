@@ -1,28 +1,20 @@
 """Diagnostic déterministe de la santé du vocabulaire (`referentiels/vocabulaires/` et `points/`).
 
-Outil volontairement autonome et cloisonné : aucun autre module du dépôt ne l'importe, et il ne dépend que de
-la bibliothèque standard et des lecteurs existants (`outils.points`, `outils.vocabulaires`). Le supprimer ne
-casse rien ailleurs.
-
 Usage (depuis la racine du corpus) :
-    python -m outils.audit_vocabulaire                  # rapport complet en texte
+    python -m outils.audit_vocabulaire                  # rapport complet
     python -m outils.audit_vocabulaire --cle population # zoom sur une clé
-    python -m outils.audit_vocabulaire --json           # sortie JSON (comparaison avant/après)
-    python -m outils.audit_vocabulaire --sans-git       # sans l'historique de croissance git
 """
 
 import argparse
 import collections
-import json
 import pathlib
 import re
-import subprocess
 import sys
 
 from outils import points as op
-from outils import vocabulaires
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
+SEUIL_DOUBLONS = 0.6
 
 MOTS_VIDES = frozenset({
     "a", "au", "aux", "d", "dans", "de", "des", "du", "en", "et", "l", "la", "le", "les",
@@ -30,7 +22,7 @@ MOTS_VIDES = frozenset({
 })
 CONNECTEURS = frozenset({"et", "ou", "hors", "avec", "sans", "par", "dans", "en"})
 
-# Invariants documentés dans les YAML / README mais pas encore tous bloqués par la CI.
+# Paires de clés mutuellement exclusives.
 EXCLUSIONS_ATTENDUES = (
     ("exercice", "periode"),
     ("grandeur", "indicateur"),
@@ -207,7 +199,7 @@ def detecter_collisions(data):
     return {vid: infos for vid, infos in sorted(par_val.items()) if len(infos) > 1}
 
 
-def detecter_quasi_doublons(data, seuil=0.6):
+def detecter_quasi_doublons(data):
     """Paires de valeurs d'une même clé très proches lexicalement (hors variations purement numériques)."""
     out = {}
     for k, v in sorted(data["vocs"].items()):
@@ -232,7 +224,7 @@ def detecter_quasi_doublons(data, seuil=0.6):
                 if not inter:
                     continue
                 jaccard = len(inter) / len(ta | tb)
-                if jaccard >= seuil:
+                if jaccard >= SEUIL_DOUBLONS:
                     paires.append({
                         "a": a,
                         "a_docs": len(data["val_docs"][k][a]),
@@ -246,47 +238,7 @@ def detecter_quasi_doublons(data, seuil=0.6):
     return out
 
 
-def analyser_croissance_git(racine=RACINE, fenetre=20):
-    """Mesure quelles clés ont reçu le plus d'ajouts dans les derniers commits touchant le vocabulaire."""
-    try:
-        r = subprocess.run(
-            [
-                "git", "-C", str(racine), "log", f"-n{fenetre}", "--numstat",
-                "--format=COMMIT %h %cs %s", "--", vocabulaires.DOSSIER,
-            ],
-            capture_output=True, text=True, check=True,
-        )
-    except Exception:
-        return None
-
-    ajouts_par_cle = collections.Counter()
-    commits_par_cle = collections.Counter()
-    nb_commits = 0
-    dates = []
-    for ligne in r.stdout.splitlines():
-        if ligne.startswith("COMMIT "):
-            nb_commits += 1
-            parts = ligne.split(" ", 3)
-            if len(parts) >= 3:
-                dates.append(parts[2])
-        elif "\t" in ligne:
-            parts = ligne.split("\t")
-            if len(parts) == 3 and parts[0].isdigit() and parts[2].endswith(".yaml"):
-                cle = pathlib.Path(parts[2]).stem
-                ajouts_par_cle[cle] += int(parts[0])
-                commits_par_cle[cle] += 1
-
-    return {
-        "commits_analyses": nb_commits,
-        "periode": f"{dates[-1]} .. {dates[0]}" if dates else "",
-        "top_cles_lignes_ajoutees": [
-            {"cle": c, "lignes_ajoutees": n, "commits": commits_par_cle[c]}
-            for c, n in ajouts_par_cle.most_common(12)
-        ],
-    }
-
-
-def construire_rapport(racine=RACINE, avec_git=True, seuil_doublons=0.6):
+def construire_rapport(racine=RACINE):
     data = collecter_usage(racine)
     cles = analyser_cles(data)
     return {
@@ -305,7 +257,7 @@ def construire_rapport(racine=RACINE, avec_git=True, seuil_doublons=0.6):
             if c["docs"] <= 2
         ],
         "collisions_inter_cles": detecter_collisions(data),
-        "quasi_doublons_intra_cle": detecter_quasi_doublons(data, seuil=seuil_doublons),
+        "quasi_doublons_intra_cle": detecter_quasi_doublons(data),
         "hygiene": {
             "cles_hors_vocabulaire": dict(data["oov_cles"]),
             "valeurs_hors_vocabulaire": {k: dict(v) for k, v in data["oov_vals"].items()},
@@ -314,7 +266,6 @@ def construire_rapport(racine=RACINE, avec_git=True, seuil_doublons=0.6):
             "points_sans_grandeur_ni_indicateur": data["sans_grandeur_ni_indicateur"],
             "exclusions_violees": dict(data["exclusions"]),
         },
-        "croissance_git": analyser_croissance_git(racine) if avec_git else None,
     }
 
 
@@ -382,28 +333,15 @@ def afficher_texte(rapport, cle_cible=None):
     print(f"  Points sans `unite` (effectif)     : {h['points_sans_unite']}")
     print(f"  Points sans `grandeur`/`indicateur`: {h['points_sans_grandeur_ni_indicateur']}")
     print(f"  Exclusions attendues violées       : {h['exclusions_violees'] or 'aucune'}")
-
-    cg = rapport["croissance_git"]
-    if cg:
-        print(f"\n=== 6. Croissance récente ({cg['commits_analyses']} derniers commits vocabulaire, {cg['periode']}) ===")
-        for item in cg["top_cles_lignes_ajoutees"]:
-            print(f"  {item['cle']:25} +{item['lignes_ajoutees']:4} lignes ({item['commits']} commits)")
     return 0
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--cle", help="zoomer sur une seule clé")
-    ap.add_argument("--json", action="store_true", help="sortie JSON complète")
-    ap.add_argument("--sans-git", action="store_true", help="ne pas lire l'historique git")
-    ap.add_argument("--seuil-doublons", type=float, default=0.6, help="seuil Jaccard des quasi-doublons (défaut : 0.6)")
     args = ap.parse_args(argv)
 
-    rapport = construire_rapport(avec_git=not args.sans_git, seuil_doublons=args.seuil_doublons)
-    if args.json:
-        json.dump(rapport, sys.stdout, ensure_ascii=False, indent=2)
-        sys.stdout.write("\n")
-        return 0
+    rapport = construire_rapport()
     return afficher_texte(rapport, cle_cible=args.cle)
 
 
