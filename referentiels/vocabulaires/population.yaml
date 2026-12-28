@@ -211,3 +211,9 @@ valeurs:
     nom: "Patients en ALD"
   patients-sans-ald:
     nom: "Patients sans ALD"
+  agriculteurs-exploitants:
+    nom: "Agriculteurs exploitants"
+  artisans-commercants-et-chefs-d-entreprise:
+    nom: "Artisans, commerçants et chefs d'entreprise"
+  niveau-de-diplome-non-renseigne:
+    nom: "Niveau de diplôme non renseigné"

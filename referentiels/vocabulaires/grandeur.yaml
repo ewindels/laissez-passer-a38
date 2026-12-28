@@ -240,3 +240,51 @@ valeurs:
     nom: "Patients sans médecin traitant"
   taux-de-patients-sans-medecin-traitant:
     nom: "Taux de patients sans médecin traitant"
+  evolution-des-entrees-en-formation:
+    nom: "Évolution des entrées en formation"
+    # sur plusieurs années (clé periode)
+  evolution-des-beneficiaires:
+    nom: "Évolution des bénéficiaires"
+    # sur plusieurs années (clé periode)
+  evolution-annuelle-des-dossiers:
+    nom: "Évolution annuelle des dossiers"
+  evolution-mensuelle-des-dossiers:
+    nom: "Évolution mensuelle des dossiers"
+    # par rapport au mois précédent
+  evolution-mensuelle-des-entrees-en-formation:
+    nom: "Évolution mensuelle des entrées en formation"
+    # par rapport au mois précédent
+  contribution-a-l-evolution-annuelle-des-entrees-en-formation:
+    nom: "Contribution à l'évolution annuelle des entrées en formation"
+  part-des-dossiers:
+    nom: "Part des dossiers"
+  repartition-mensuelle-des-dossiers:
+    nom: "Répartition mensuelle des dossiers"
+    # la part du mois dans l'année
+  repartition-mensuelle-des-entrees-en-formation:
+    nom: "Répartition mensuelle des entrées en formation"
+    # la part du mois dans l'année
+  repartition-par-domaine-des-entrees-en-formation:
+    nom: "Répartition par domaine des entrées en formation"
+    # la part d'une formation dans les entrées du groupe que disent les autres tags
+  repartition-par-profil-des-entrees-en-formation:
+    nom: "Répartition par profil des entrées en formation"
+    # la part d'un groupe (population, situation) dans les entrées de la formation
+  repartition-par-modalite-des-entrees-en-formation:
+    nom: "Répartition par modalité des entrées en formation"
+    # la part d'une modalité pédagogique dans les entrées de la formation
+  part-dans-la-categorie-de-formation:
+    nom: "Part dans la catégorie de formation"
+    # la part d'une formation dans la catégorie qui la contient juste au-dessus : non certifiantes dans la création d'entreprise
+  part-des-entrees-sans-cofinancement:
+    nom: "Part des entrées en formation sans cofinancement"
+    # payées par les seuls droits du compte
+  part-des-entrees-avec-cofinancement:
+    nom: "Part des entrées en formation avec cofinancement"
+    # par celui que dit la clé financeur ; une entrée peut en avoir plusieurs
+  population-active:
+    nom: "Population active"
+  part-de-la-population-active:
+    nom: "Part de la population active"
+  evolution-annuelle-de-la-population-active:
+    nom: "Évolution annuelle de la population active"

@@ -1,0 +1,32 @@
+cle: mois
+sens: le mois, ou la suite de mois, de l'année `exercice` sur lequel porte la valeur
+absent: toute l'année
+valeurs:
+  janvier:
+    nom: "Janvier"
+  fevrier:
+    nom: "Février"
+  mars:
+    nom: "Mars"
+  avril:
+    nom: "Avril"
+  mai:
+    nom: "Mai"
+  juin:
+    nom: "Juin"
+  juillet:
+    nom: "Juillet"
+  aout:
+    nom: "Août"
+  septembre:
+    nom: "Septembre"
+  octobre:
+    nom: "Octobre"
+  novembre:
+    nom: "Novembre"
+  decembre:
+    nom: "Décembre"
+  janvier-a-mai:
+    nom: "De janvier à mai"
+  juin-a-decembre:
+    nom: "De juin à décembre"

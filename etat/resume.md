@@ -4,22 +4,22 @@
 
 ## Points
 
-- 461100 points dans 876 documents ; 345310 valeurs distinctes, dont 85008 imprimées plus d'une fois.
+- 464695 points dans 878 documents ; 348420 valeurs distinctes, dont 85366 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-61024 anomalies dans 3118 documents.
+61028 anomalies dans 3120 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
 | `caractere-prive` | 160 | 68 |
 | `cascade-de-niveaux` | 473 | 260 |
-| `cellules-indiscernables` | 44 | 23 |
+| `cellules-indiscernables` | 46 | 24 |
 | `chevron-seul` | 15860 | 2146 |
 | `contradiction` | 89 | 71 |
 | `donnee-en-tete` | 208 | 35 |
-| `en-tete-repete` | 26006 | 2365 |
+| `en-tete-repete` | 26008 | 2366 |
 | `hors-vocabulaire` | 141 | 31 |
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1161 | 547 |
