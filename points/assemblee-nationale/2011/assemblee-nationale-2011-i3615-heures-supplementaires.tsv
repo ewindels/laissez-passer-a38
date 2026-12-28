@@ -19,7 +19,7 @@ p058-t107	3	4	1360000000	1000000000	exercice:2010
 p073-t206	*	*			statut:realisation
 p073-t206	*	2			exercice:2008
 p073-t206	*	3			exercice:2009
-p073-t206	0	*			dispositif:heures-supplementaires grandeur:nombre-d-heures unite:heure
+p073-t206	0	*			dispositif:heures-supplementaires grandeur:duree unite:heure
 p073-t206	1	*			dispositif:exoneration-heures-supplementaires-tepa grandeur:beneficiaires unite:salarie
 p073-t206	0	1	730000000		exercice:2007
 p073-t206	0	2	727746544		

@@ -106,19 +106,18 @@ valeurs:
   entrees-en-formation:
     nom: Entrées en formation
     # les dossiers validés, annulations déduites ; `dossiers` compte les dossiers acceptés
-  duree-moyenne-de-formation:
-    nom: Durée moyenne d'une formation
+  duree:
+    nom: Durée
+    # quand l'objet est déjà porté par un autre tag (formation, dispositif…), combiné à `calcul:moyenne` si besoin
   organismes-de-formation:
     nom: Organismes de formation
   formations-proposees:
     nom: Formations proposées
   certifications-proposees:
     nom: Certifications proposées
-  nombre-d-heures:
-    nom: Nombre d'heures
-  nombre-moyen-d-heures-supplementaires:
-    nom: Nombre moyen d'heures supplémentaires
-    # par agent ou salarié, sur l'année, rémunérées ou non
+  heures-supplementaires:
+    nom: Heures supplémentaires
+    # par agent ou salarié, sur l'année, rémunérées ou non (combiné à `calcul:moyenne` si besoin)
   duree-annuelle-du-travail:
     nom: Durée annuelle du travail
   duree-hebdomadaire-habituelle-du-travail:

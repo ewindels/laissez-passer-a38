@@ -52,13 +52,13 @@ p132-t293	14	2	1.5
 p132-t293	14	3	1.7		
 p132-t293	16	3	19		calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires unite:pourcentage
 p132-t293	17	3	81		calcul:part categorie-sociale:non-cadres grandeur:beneficiaires unite:pourcentage
-p133-t577	*	*			dispositif:compte-personnel-de-formation statut:realisation
-p133-t577	*	1			calcul:moyenne exercice:2021 grandeur:montant unite:euro
-p133-t577	*	2			exercice:2021 grandeur:duree-moyenne-de-formation unite:heure
-p133-t577	*	3			calcul:moyenne exercice:2022 grandeur:montant unite:euro
-p133-t577	*	4			exercice:2022 grandeur:duree-moyenne-de-formation unite:heure
-p133-t577	*	5			calcul:moyenne exercice:2023 grandeur:montant unite:euro
-p133-t577	*	6			exercice:2023 grandeur:duree-moyenne-de-formation unite:heure
+p133-t577	*	*			calcul:moyenne dispositif:compte-personnel-de-formation statut:realisation
+p133-t577	*	1			exercice:2021 grandeur:montant unite:euro
+p133-t577	*	2			exercice:2021 grandeur:duree unite:heure
+p133-t577	*	3			exercice:2022 grandeur:montant unite:euro
+p133-t577	*	4			exercice:2022 grandeur:duree unite:heure
+p133-t577	*	5			exercice:2023 grandeur:montant unite:euro
+p133-t577	*	6			exercice:2023 grandeur:duree unite:heure
 p133-t577	0	*			situation:inscrits-a-france-travail
 p133-t577	1	*			situation:non-inscrits-a-france-travail
 p133-t577	0	1	1235		

@@ -50,11 +50,11 @@ p011-t244	13	6	40.8
 p011-t244	14	2	1.6		
 p011-t244	14	4	1.5		
 p011-t244	14	6	1.7		
-p011-t682	*	*			dispositif:compte-personnel-de-formation statut:realisation
-p011-t682	*	1			calcul:moyenne exercice:2022 grandeur:montant unite:euro
-p011-t682	*	2			exercice:2022 grandeur:duree-moyenne-de-formation unite:heure
-p011-t682	*	3			calcul:moyenne exercice:2023 grandeur:montant unite:euro
-p011-t682	*	4			exercice:2023 grandeur:duree-moyenne-de-formation unite:heure
+p011-t682	*	*			calcul:moyenne dispositif:compte-personnel-de-formation statut:realisation
+p011-t682	*	1			exercice:2022 grandeur:montant unite:euro
+p011-t682	*	2			exercice:2022 grandeur:duree unite:heure
+p011-t682	*	3			exercice:2023 grandeur:montant unite:euro
+p011-t682	*	4			exercice:2023 grandeur:duree unite:heure
 p011-t682	0	*			situation:inscrits-a-france-travail
 p011-t682	1	*			situation:non-inscrits-a-france-travail
 p011-t682	0	1	1310		

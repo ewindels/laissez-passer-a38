@@ -52,11 +52,11 @@ p134-t115	15	4	0.2
 p134-t115	15	6	0.2		
 p134-t115	17	6	14.9		calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires unite:pourcentage
 p134-t115	18	6	85.1		calcul:part categorie-sociale:non-cadres grandeur:beneficiaires unite:pourcentage
-p135-t255	*	*			dispositif:compte-personnel-de-formation statut:realisation
-p135-t255	*	1			calcul:moyenne exercice:2021 grandeur:montant unite:euro
-p135-t255	*	2			exercice:2021 grandeur:duree-moyenne-de-formation unite:heure
-p135-t255	*	3			calcul:moyenne exercice:2022 grandeur:montant unite:euro
-p135-t255	*	4			exercice:2022 grandeur:duree-moyenne-de-formation unite:heure
+p135-t255	*	*			calcul:moyenne dispositif:compte-personnel-de-formation statut:realisation
+p135-t255	*	1			exercice:2021 grandeur:montant unite:euro
+p135-t255	*	2			exercice:2021 grandeur:duree unite:heure
+p135-t255	*	3			exercice:2022 grandeur:montant unite:euro
+p135-t255	*	4			exercice:2022 grandeur:duree unite:heure
 p135-t255	0	*			situation:inscrits-a-france-travail
 p135-t255	1	*			situation:non-inscrits-a-france-travail
 p135-t255	0	1	1235		

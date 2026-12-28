@@ -7,7 +7,7 @@ p150-t369	*	4			employeur:fonction-publique-hors-enseignants
 p150-t369	*	5			employeur:secteur-prive
 p150-t369	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p150-t369	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
-p150-t369	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p150-t369	2	*			calcul:moyenne exercice:2019 grandeur:heures-supplementaires unite:heure
 p150-t369	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
 p150-t369	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
 p150-t369	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
@@ -50,7 +50,7 @@ p153-t135	*	5			employeur:secteur-prive sexe:femmes
 p153-t135	*	6			employeur:secteur-prive
 p153-t135	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p153-t135	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
-p153-t135	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p153-t135	2	*			calcul:moyenne exercice:2019 grandeur:heures-supplementaires unite:heure
 p153-t135	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
 p153-t135	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
 p153-t135	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
@@ -99,7 +99,7 @@ p153-t480	*	5			employeur:fonction-publique-hospitaliere sexe:hommes
 p153-t480	*	6			employeur:fonction-publique-hospitaliere sexe:femmes
 p153-t480	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p153-t480	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
-p153-t480	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p153-t480	2	*			calcul:moyenne exercice:2019 grandeur:heures-supplementaires unite:heure
 p153-t480	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
 p153-t480	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
 p153-t480	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
@@ -145,7 +145,7 @@ p154-t329	*	2			categorie-sociale:professions-intermediaires
 p154-t329	*	3			categorie-sociale:employes-et-ouvriers
 p154-t329	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p154-t329	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
-p154-t329	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p154-t329	2	*			calcul:moyenne exercice:2019 grandeur:heures-supplementaires unite:heure
 p154-t329	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
 p154-t329	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
 p154-t329	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
@@ -176,7 +176,7 @@ p154-t329	6	4	0.1
 p155-t248	*	*			employeur:fonction-publique-hors-enseignants statut:realisation temps-de-travail:temps-complet
 p155-t248	*	1			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p155-t248	*	2			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
-p155-t248	*	3			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p155-t248	*	3			calcul:moyenne exercice:2019 grandeur:heures-supplementaires unite:heure
 p155-t248	*	4			exercice:2019 grandeur:jours-de-conges unite:jour
 p155-t248	*	5			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
 p155-t248	*	6			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
@@ -270,7 +270,7 @@ p156-t390	*	2			age:30-49
 p156-t390	*	3			age:50-et-plus
 p156-t390	0	*			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p156-t390	1	*			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
-p156-t390	2	*			exercice:2019 grandeur:nombre-moyen-d-heures-supplementaires unite:heure
+p156-t390	2	*			calcul:moyenne exercice:2019 grandeur:heures-supplementaires unite:heure
 p156-t390	3	*			exercice:2019 grandeur:jours-de-conges unite:jour
 p156-t390	5	*			calcul:variation grandeur:duree-annuelle-du-travail periode:2013-2019 unite:heure
 p156-t390	6	*			calcul:variation grandeur:duree-hebdomadaire-habituelle-du-travail periode:2013-2019 unite:heure
