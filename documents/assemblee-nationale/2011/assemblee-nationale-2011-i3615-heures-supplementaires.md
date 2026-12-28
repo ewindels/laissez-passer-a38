@@ -1293,7 +1293,7 @@ VOLET FISCAL DE L’EXONÉRATION DE L’IMPÔT SUR LE REVENU DES HEURES COMPLÉM
 | --- | --- | --- | --- | --- |
 | Nombre de salariés déclarants des heures supplémentaires, en millions (1) | 4,453 | 9,477 | 9,258 | ND |
 | Nombre de foyers fiscaux concernés (2), en millions | ND | ND | 8,638 dont - 5,7 de foyers imposables - 2,9 de foyers non imposables | ND |
-| › Assiette d’exonération, en milliards d’euros | 1,9 | 11,6 | 11,6 | ND |
+| Assiette d’exonération, en milliards d’euros | 1,9 | 11,6 | 11,6 | ND |
 | Total de la dépense fiscale en milliards d’euros | 0,220 | 1,290 | 1,390 (3) | 1,360 |
 <!-- /tableau -->
 
@@ -1643,7 +1643,7 @@ Une publication de la Dares a estimé le nombre d’heures supplémentaires pour
 |  | 2007 (estimation) | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
 | Nombre d’heures supplémentaires sur le champ Acoss | 730 000 000 | 727 746 544 | 677 508 794 | 704 024 920 |
-| Nombre de salariés concernés par la mesure (champ Direction de la sécurité sociale), en millions | ND | (1) 6 | 5,160 | ND |
+| Nombre de salariés concernés par la mesure (champ Direction de la sécurité sociale), en millions | ND | 6 (1) | 5,160 | ND |
 <!-- /tableau -->
 
 Source : Dares (estimation 2007), Acoss (2008-2010)

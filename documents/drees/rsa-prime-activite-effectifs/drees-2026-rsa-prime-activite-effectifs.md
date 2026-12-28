@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: Tableau 3
+    tableau: p004-t005
+    cellule: [dont majoré, "2010 (1)"]
+    imprime: "4 924 500"
+    correct: "541 400"
+    motif: "reprend l'erreur du RSA socle seul majoré (4 870 100 + 54 400) ; le tableau 7 du fichier départemental du même jeu de données de la Drees donne 541 400 pour la métropole fin 2010"
+  - feuille: Tableau 3
+    tableau: p004-t005
+    cellule: [dont majoré, "2010 (1)"]
+    imprime: "4 870 100"
+    correct: "487 000"
+    motif: "un chiffre de trop, soit plus que le total de la ligne RSA socle seul ; 541 400 moins les 54 400 du RSA socle et activité majoré"
 ---
 
 # Sommaire
