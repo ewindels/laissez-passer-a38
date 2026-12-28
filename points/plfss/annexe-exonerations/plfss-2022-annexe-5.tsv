@@ -376,3 +376,15 @@ p016-t094	69	1	76000000	1000000
 p016-t094	69	2	76000000	1000000	
 p016-t094	70	1	37000000	1000000	
 p016-t094	70	2	37000000	1000000	
+p062-t069	*	*			dispositif:reduction-generale exercice:2020
+p062-t069	2	0	12270000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p062-t069	3	0	1860000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p062-t069	4	0	17389000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p073-t149	*	*			dispositif:deductions-heures-supplementaires exercice:2020
+p073-t149	2	0	2053841		grandeur:beneficiaires statut:realisation unite:salarie
+p073-t149	3	0	506000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p073-t149	4	0	755409		grandeur:beneficiaires statut:realisation unite:etablissement
+p075-t149	*	*			dispositif:heures-supplementaires-part-salariale exercice:2020
+p075-t149	2	0	5380981		grandeur:beneficiaires statut:realisation unite:salarie
+p075-t149	3	0	1613000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p075-t149	4	0	1100000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement

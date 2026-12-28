@@ -1,4 +1,10 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p035-t230	*	*			dispositif:reduction-generale exercice:2008 grandeur:beneficiaires statut:realisation
+p035-t230	3	0	10514900		unite:salarie
+p035-t230	4	0	1851496		unite:etablissement
+p038-t085	*	*			dispositif:exoneration-heures-supplementaires-tepa exercice:2008 grandeur:beneficiaires statut:realisation
+p038-t085	3	0	6035065		unite:salarie
+p038-t085	4	0	1052965		unite:etablissement
 p198-t162	*	*			administration:robss grandeur:cout unite:euro
 p198-t162	*	2			etape:execution exercice:2008
 p198-t162	*	3			edition:2010 exercice:2009 publication:plfss scenario:tendanciel statut:prevision

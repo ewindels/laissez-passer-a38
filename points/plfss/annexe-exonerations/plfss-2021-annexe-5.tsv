@@ -335,3 +335,13 @@ p013-t054	67	1	51000000	1000000
 p013-t054	67	2	51000000	1000000	
 p013-t054	68	1	37000000	1000000	
 p013-t054	68	2	37000000	1000000	
+p058-t069	*	*			dispositif:reduction-generale exercice:2019
+p058-t069	2	0	12490000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p058-t069	3	0	1870000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p058-t069	4	0	20809000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p069-t149	*	*			dispositif:deductions-heures-supplementaires exercice:2019
+p069-t149	2	0	2155050		grandeur:beneficiaires statut:realisation unite:salarie
+p069-t149	3	0	595000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p071-t149	*	*			dispositif:heures-supplementaires-part-salariale exercice:2019
+p071-t149	2	0	5555367		grandeur:beneficiaires statut:realisation unite:salarie
+p071-t149	3	0	1715000000	1000000	administration:robss etape:execution grandeur:cout unite:euro

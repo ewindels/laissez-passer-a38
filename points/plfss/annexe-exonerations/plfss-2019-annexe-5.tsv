@@ -200,3 +200,11 @@ p012-t071	5	5	50600000	1000000
 p012-t071	6	2	30200000	1000000	
 p012-t071	6	3	28700000	1000000	
 p012-t071	6	5	27200000	1000000	
+p058-t270	*	*			dispositif:reduction-generale exercice:2017
+p058-t270	2	0	9800000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p058-t270	3	0	1600000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p058-t270	4	0	22343000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p066-t224	*	*			dispositif:deductions-heures-supplementaires exercice:2017
+p066-t224	2	0	1638635		grandeur:beneficiaires statut:realisation unite:salarie
+p066-t224	3	0	614301		grandeur:beneficiaires statut:realisation unite:etablissement
+p066-t224	4	0	522000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
