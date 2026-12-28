@@ -14,7 +14,15 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 69
+    imprime: "611 0000 salariés"
+    correct: "611 000 salariés"
+    motif: "un zéro de trop : les tranches de taille font alors les 5,5 millions de salariés du total"
+  - page: 69
+    imprime: "950 millions de salariés"
+    correct: "950 000 salariés"
+    motif: "le total est de 5,5 millions de salariés, et 637 millions d'euros font 670 euros pour chacun de 950 000 salariés"
 ---
 
 <!-- p. 1 -->
@@ -1554,33 +1562,12 @@ Son montant peut être modulé pour les salariés en fonction de plusieurs crit�
 
 Au total, plus de 8 milliards d’euros56 ont été versés au titre des différentes PEPA entre décembre 2018 et mars 2022, à plusieurs millions de salariés.
 
-Nombre d’établissements
-
-Nombre de bénéficiaires d’une
-
-Montant moyen de
-
-Année Montant de PEPA
-
-PEPA par bénéficiaire
-
-versé
-
-ayant versé une
-
-PEPA
-
-PEPA
-
 [^55]: 55 Article 1er de la Loi n° 2022-1158 du 16 août 2022 portant mesures d'urgence pour la protection du pouvoir d'achat
 
 [^56]: 56 Source : URSSAF caisse nationale
 
-<!-- p. 69 -->
-<!-- pied-page: 69 -->
-
-<!-- tableau id=p069-t071 pages=69 -->
-|  |  |  |  |  |
+<!-- tableau id=p069-t071 pages=68-69 -->
+| Année | Montant de PEPA versé | Nombre d’établissements ayant versé une PEPA | Nombre de bénéficiaires d’une PEPA | Montant moyen de PEPA par bénéficiaire |
 | --- | --- | --- | --- | --- |
 | 2019 | 2,26 Md€ | 470 158 | 4 907 813 | 402 € |
 | 2020 | 3,21 Md€ | 585 806 | 5 214 619 | 593 € |
@@ -1588,6 +1575,9 @@ PEPA
 | 2022 | 0,89 Md€ | 145 742 | 1 800 694 | 494 € |
 | Total | 8,3 Md€ | 1 633 491 | 15 307 184 | 542 € |
 <!-- /tableau -->
+
+<!-- p. 69 -->
+<!-- pied-page: 69 -->
 
 La prime de partage de la valeur a quant à elle bénéficié à 5,5 millions de salariés en 2022 pour un montant total de près de 4,4 milliards d'euros. Le montant moyen de prime versée était de 789 euros, en augmentation par rapport aux années précédentes.
 
